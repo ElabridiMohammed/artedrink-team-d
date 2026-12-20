@@ -1,0 +1,36 @@
+{
+ "source": "Run by the model teammate on 19 December, 10,000 recent rows, on a laptop. Not rerun by us.",
+ "cases": 4752,
+ "rule_error": 1.1794,
+ "score": {
+  "name": "TabICL v2",
+  "error": 1.2142,
+  "error_90": [
+   1.1289,
+   1.3126
+  ],
+  "bias": 0.0844,
+  "bias_90": [
+   -0.0126,
+   0.1893
+  ],
+  "by_fold": {
+   "1": [
+    1.121,
+    -0.1057
+   ],
+   "2": [
+    1.1185,
+    0.0441
+   ],
+   "3": [
+    1.4876,
+    0.3851
+   ]
+  },
+  "error_minus_rule_90": [
+   -0.013,
+   0.0891
+  ]
+ }
+}
