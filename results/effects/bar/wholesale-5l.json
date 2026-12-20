@@ -1,0 +1,288 @@
+{
+ "deal_id": "wholesale-5l",
+ "unit": "packs",
+ "current": 11,
+ "usual": null,
+ "orders": [
+  {
+   "size": 1,
+   "count": 4
+  },
+  {
+   "size": 2,
+   "count": 12
+  },
+  {
+   "size": 3,
+   "count": 30
+  },
+  {
+   "size": 4,
+   "count": 20
+  },
+  {
+   "size": 5,
+   "count": 138
+  },
+  {
+   "size": 6,
+   "count": 35
+  },
+  {
+   "size": 7,
+   "count": 2
+  },
+  {
+   "size": 8,
+   "count": 15
+  },
+  {
+   "size": 9,
+   "count": 2
+  },
+  {
+   "size": 10,
+   "count": 240
+  },
+  {
+   "size": 11,
+   "count": 163
+  },
+  {
+   "size": 12,
+   "count": 14
+  },
+  {
+   "size": 13,
+   "count": 3
+  },
+  {
+   "size": 14,
+   "count": 2
+  },
+  {
+   "size": 15,
+   "count": 26
+  },
+  {
+   "size": 16,
+   "count": 9
+  },
+  {
+   "size": 17,
+   "count": 3
+  },
+  {
+   "size": 19,
+   "count": 2
+  },
+  {
+   "size": 20,
+   "count": 28
+  },
+  {
+   "size": 21,
+   "count": 1
+  },
+  {
+   "size": 22,
+   "count": 31
+  },
+  {
+   "size": 24,
+   "count": 4
+  },
+  {
+   "size": 25,
+   "count": 3
+  },
+  {
+   "size": 26,
+   "count": 1
+  },
+  {
+   "size": 28,
+   "count": 2
+  },
+  {
+   "size": 30,
+   "count": 7
+  },
+  {
+   "size": 32,
+   "count": 5
+  },
+  {
+   "size": 33,
+   "count": 3
+  },
+  {
+   "size": 38,
+   "count": 1
+  },
+  {
+   "size": 39,
+   "count": 1
+  },
+  {
+   "size": 40,
+   "count": 8
+  },
+  {
+   "size": 44,
+   "count": 1
+  },
+  {
+   "size": 46,
+   "count": 1
+  },
+  {
+   "size": 50,
+   "count": 2
+  },
+  {
+   "size": 55,
+   "count": 3
+  },
+  {
+   "size": 56,
+   "count": 2
+  },
+  {
+   "size": 64,
+   "count": 1
+  },
+  {
+   "size": 112,
+   "count": 2
+  }
+ ],
+ "options": [
+  {
+   "bar": 5,
+   "qualifying": 761,
+   "total": 827,
+   "discount_paid": 14838,
+   "impact": {
+    "value": -5814,
+    "low": -7499,
+    "high": -4258
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Gives the deal to 432 more orders that already happen."
+  },
+  {
+   "bar": 8,
+   "qualifying": 586,
+   "total": 827,
+   "discount_paid": 13407,
+   "impact": {
+    "value": -4382,
+    "low": -5927,
+    "high": -2968
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Gives the deal to 257 more orders that already happen."
+  },
+  {
+   "bar": 10,
+   "qualifying": 569,
+   "total": 827,
+   "discount_paid": 13151,
+   "impact": {
+    "value": -4126,
+    "low": -5679,
+    "high": -2736
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Gives the deal to 240 more orders that already happen."
+  },
+  {
+   "bar": 11,
+   "qualifying": 329,
+   "total": 827,
+   "discount_paid": 9025,
+   "impact": {
+    "value": 0.0,
+    "low": 0.0,
+    "high": 0.0
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Today's minimum."
+  },
+  {
+   "bar": 12,
+   "qualifying": 166,
+   "total": 827,
+   "discount_paid": 5663,
+   "impact": {
+    "value": 3362,
+    "low": 2611,
+    "high": 4124
+   },
+   "break_even_drop": 0.091,
+   "verdict": "modify",
+   "advice": "156 orders lose the deal, 156 of them within a quarter of the new minimum. Pays unless they shrink by more than 9%."
+  },
+  {
+   "bar": 15,
+   "qualifying": 147,
+   "total": 827,
+   "discount_paid": 5395,
+   "impact": {
+    "value": 3629,
+    "low": 2801,
+    "high": 4484
+   },
+   "break_even_drop": 0.091,
+   "verdict": "modify",
+   "advice": "167 orders lose the deal, 11 of them within a quarter of the new minimum. Pays unless they shrink by more than 9%."
+  },
+  {
+   "bar": 18,
+   "qualifying": 109,
+   "total": 827,
+   "discount_paid": 4787,
+   "impact": {
+    "value": 4238,
+    "low": 3388,
+    "high": 5094
+   },
+   "break_even_drop": 0.092,
+   "verdict": "modify",
+   "advice": "184 orders lose the deal, 18 of them within a quarter of the new minimum. Pays unless they shrink by more than 9%."
+  },
+  {
+   "bar": 20,
+   "qualifying": 107,
+   "total": 827,
+   "discount_paid": 4710,
+   "impact": {
+    "value": 4314,
+    "low": 3429,
+    "high": 5218
+   },
+   "break_even_drop": 0.092,
+   "verdict": "modify",
+   "advice": "186 orders lose the deal, 19 of them within a quarter of the new minimum. Pays unless they shrink by more than 9%."
+  },
+  {
+   "bar": 22,
+   "qualifying": 78,
+   "total": 827,
+   "discount_paid": 4181,
+   "impact": {
+    "value": 4843,
+    "low": 3805,
+    "high": 5925
+   },
+   "break_even_drop": 0.093,
+   "verdict": "modify",
+   "advice": "197 orders lose the deal, 14 of them within a quarter of the new minimum. Pays unless they shrink by more than 9%."
+  }
+ ]
+}
