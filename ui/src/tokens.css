@@ -1,0 +1,37 @@
+/* ArteDrink look: carton print and delivery notes. One blue ink on white and water grey, yellow shelf labels.
+   The slides use this file too. The fonts sit next to it in fonts/ (Sofia Sans, Open Font License). */
+@font-face { font-family: 'Sofia Sans'; src: url('./fonts/sofia-sans.woff2') format('woff2'); font-weight: 1 1000; font-display: swap }
+@font-face { font-family: 'Sofia Sans Condensed'; src: url('./fonts/sofia-sans-condensed.woff2') format('woff2'); font-weight: 1 1000; font-display: swap }
+
+:root {
+  /* surfaces */
+  --white: #ffffff;
+  --water: #e2edf1;          /* the band behind the main drawing */
+  --plastic: #c3dbe3;        /* bottles */
+  --rule: #a9bccb;
+
+  /* ink */
+  --ink: #1b2f6e;            /* all text, the needle, what is selected */
+  --ink-soft: #46557f;       /* second line of text, 7:1 on white */
+
+  /* fixed meanings, always with a pattern or a side as well */
+  --created: #00785a;        /* sales the deal created: solid, right of zero */
+  --given: #c7351b;          /* money given away, sales taken back: striped, left of zero */
+  --anyway: #8a9db6;         /* sales that would happen anyway */
+  --bar: #ffd21f;            /* the bar, the minimum order. Nothing else is yellow */
+  --stripes: repeating-linear-gradient(135deg, var(--given) 0 6px, #e9a89b 6px 10px);
+
+  /* type */
+  --text: 'Sofia Sans', 'Segoe UI', sans-serif;
+  --display: 'Sofia Sans Condensed', 'Arial Narrow', sans-serif;
+  --size-small: 1rem;        /* 16 px, nothing smaller */
+  --size-body: 1.125rem;
+  --size-lead: 1.375rem;
+  --size-h2: 2rem;
+  --size-h1: clamp(1.75rem, 1.1rem + 2vw, 2.75rem);
+  --size-figure: clamp(4rem, 3rem + 4.2vw, 7rem);
+
+  /* space */
+  --s1: .5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: 4rem;
+  --page: 84rem;
+}
