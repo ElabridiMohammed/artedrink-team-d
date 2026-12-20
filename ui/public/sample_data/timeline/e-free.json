@@ -1,0 +1,435 @@
+{
+ "deal_id": "e-free",
+ "weeks": [
+  {
+   "week": "2017-03-06",
+   "actual": 6518,
+   "expected": 5101,
+   "expected_low": 3061,
+   "expected_high": 7396,
+   "state": "on"
+  },
+  {
+   "week": "2017-03-13",
+   "actual": 5168,
+   "expected": 5242,
+   "expected_low": 3145,
+   "expected_high": 7601,
+   "state": "on"
+  },
+  {
+   "week": "2017-03-20",
+   "actual": 6245,
+   "expected": 5376,
+   "expected_low": 3226,
+   "expected_high": 7796,
+   "state": "on"
+  },
+  {
+   "week": "2017-03-27",
+   "actual": 7105,
+   "expected": 5502,
+   "expected_low": 3301,
+   "expected_high": 7978,
+   "state": "on"
+  },
+  {
+   "week": "2017-04-03",
+   "actual": 3354,
+   "expected": 5617,
+   "expected_low": 3370,
+   "expected_high": 8145,
+   "state": "after"
+  },
+  {
+   "week": "2017-04-10",
+   "actual": 3101,
+   "expected": 5720,
+   "expected_low": 3432,
+   "expected_high": 8295,
+   "state": "after"
+  },
+  {
+   "week": "2017-04-17",
+   "actual": 5253,
+   "expected": 5810,
+   "expected_low": 3486,
+   "expected_high": 8424,
+   "state": "after"
+  },
+  {
+   "week": "2017-04-24",
+   "actual": 5132,
+   "expected": 5884,
+   "expected_low": 3530,
+   "expected_high": 8531,
+   "state": "off"
+  },
+  {
+   "week": "2017-05-01",
+   "actual": 5832,
+   "expected": 5941,
+   "expected_low": 3565,
+   "expected_high": 8615,
+   "state": "off"
+  },
+  {
+   "week": "2017-05-08",
+   "actual": 6915,
+   "expected": 5982,
+   "expected_low": 3589,
+   "expected_high": 8674,
+   "state": "off"
+  },
+  {
+   "week": "2017-05-15",
+   "actual": 7315,
+   "expected": 6004,
+   "expected_low": 3603,
+   "expected_high": 8707,
+   "state": "off"
+  },
+  {
+   "week": "2017-05-22",
+   "actual": 5569,
+   "expected": 6009,
+   "expected_low": 3605,
+   "expected_high": 8713,
+   "state": "off"
+  },
+  {
+   "week": "2017-05-29",
+   "actual": 8132,
+   "expected": 5995,
+   "expected_low": 3597,
+   "expected_high": 8693,
+   "state": "on"
+  },
+  {
+   "week": "2017-06-05",
+   "actual": 6767,
+   "expected": 5964,
+   "expected_low": 3578,
+   "expected_high": 8647,
+   "state": "on"
+  },
+  {
+   "week": "2017-06-12",
+   "actual": 10454,
+   "expected": 5915,
+   "expected_low": 3549,
+   "expected_high": 8576,
+   "state": "on"
+  },
+  {
+   "week": "2017-06-19",
+   "actual": 8230,
+   "expected": 5849,
+   "expected_low": 3509,
+   "expected_high": 8480,
+   "state": "on"
+  },
+  {
+   "week": "2017-06-26",
+   "actual": 3208,
+   "expected": 5767,
+   "expected_low": 3460,
+   "expected_high": 8362,
+   "state": "after"
+  },
+  {
+   "week": "2017-07-03",
+   "actual": 6709,
+   "expected": 5671,
+   "expected_low": 3402,
+   "expected_high": 8222,
+   "state": "after"
+  },
+  {
+   "week": "2017-07-10",
+   "actual": 6342,
+   "expected": 5561,
+   "expected_low": 3337,
+   "expected_high": 8064,
+   "state": "after"
+  },
+  {
+   "week": "2017-07-17",
+   "actual": 3292,
+   "expected": 5440,
+   "expected_low": 3264,
+   "expected_high": 7889,
+   "state": "off"
+  },
+  {
+   "week": "2017-07-24",
+   "actual": 6558,
+   "expected": 5310,
+   "expected_low": 3186,
+   "expected_high": 7700,
+   "state": "off"
+  },
+  {
+   "week": "2017-07-31",
+   "actual": 4450,
+   "expected": 5172,
+   "expected_low": 3103,
+   "expected_high": 7499,
+   "state": "off"
+  },
+  {
+   "week": "2017-08-07",
+   "actual": 3043,
+   "expected": 5029,
+   "expected_low": 3017,
+   "expected_high": 7291,
+   "state": "off"
+  },
+  {
+   "week": "2017-08-14",
+   "actual": 6254,
+   "expected": 4882,
+   "expected_low": 2929,
+   "expected_high": 7078,
+   "state": "off"
+  },
+  {
+   "week": "2017-08-21",
+   "actual": 4106,
+   "expected": 4734,
+   "expected_low": 2840,
+   "expected_high": 6864,
+   "state": "on"
+  },
+  {
+   "week": "2017-08-28",
+   "actual": 7202,
+   "expected": 4587,
+   "expected_low": 2752,
+   "expected_high": 6651,
+   "state": "on"
+  },
+  {
+   "week": "2017-09-04",
+   "actual": 3889,
+   "expected": 4443,
+   "expected_low": 2666,
+   "expected_high": 6443,
+   "state": "on"
+  },
+  {
+   "week": "2017-09-11",
+   "actual": 7572,
+   "expected": 4305,
+   "expected_low": 2583,
+   "expected_high": 6243,
+   "state": "on"
+  },
+  {
+   "week": "2017-09-18",
+   "actual": 5061,
+   "expected": 4175,
+   "expected_low": 2505,
+   "expected_high": 6054,
+   "state": "after"
+  },
+  {
+   "week": "2017-09-25",
+   "actual": 4466,
+   "expected": 4054,
+   "expected_low": 2433,
+   "expected_high": 5879,
+   "state": "after"
+  },
+  {
+   "week": "2017-10-02",
+   "actual": 3338,
+   "expected": 3945,
+   "expected_low": 2367,
+   "expected_high": 5720,
+   "state": "after"
+  },
+  {
+   "week": "2017-10-09",
+   "actual": 2404,
+   "expected": 3849,
+   "expected_low": 2309,
+   "expected_high": 5580,
+   "state": "off"
+  },
+  {
+   "week": "2017-10-16",
+   "actual": 3575,
+   "expected": 3767,
+   "expected_low": 2260,
+   "expected_high": 5462,
+   "state": "off"
+  },
+  {
+   "week": "2017-10-23",
+   "actual": 2372,
+   "expected": 3701,
+   "expected_low": 2221,
+   "expected_high": 5366,
+   "state": "off"
+  },
+  {
+   "week": "2017-10-30",
+   "actual": 4241,
+   "expected": 3652,
+   "expected_low": 2191,
+   "expected_high": 5295,
+   "state": "off"
+  },
+  {
+   "week": "2017-11-06",
+   "actual": 4339,
+   "expected": 3620,
+   "expected_low": 2172,
+   "expected_high": 5249,
+   "state": "off"
+  },
+  {
+   "week": "2017-11-13",
+   "actual": 5420,
+   "expected": 3606,
+   "expected_low": 2164,
+   "expected_high": 5229,
+   "state": "on"
+  },
+  {
+   "week": "2017-11-20",
+   "actual": 5197,
+   "expected": 3611,
+   "expected_low": 2167,
+   "expected_high": 5236,
+   "state": "on"
+  },
+  {
+   "week": "2017-11-27",
+   "actual": 3303,
+   "expected": 3634,
+   "expected_low": 2180,
+   "expected_high": 5269,
+   "state": "on"
+  },
+  {
+   "week": "2017-12-04",
+   "actual": 5108,
+   "expected": 3674,
+   "expected_low": 2204,
+   "expected_high": 5327,
+   "state": "on"
+  },
+  {
+   "week": "2017-12-11",
+   "actual": 4546,
+   "expected": 3732,
+   "expected_low": 2239,
+   "expected_high": 5411,
+   "state": "after"
+  },
+  {
+   "week": "2017-12-18",
+   "actual": 3047,
+   "expected": 3806,
+   "expected_low": 2283,
+   "expected_high": 5518,
+   "state": "after"
+  },
+  {
+   "week": "2017-12-25",
+   "actual": 4770,
+   "expected": 3895,
+   "expected_low": 2337,
+   "expected_high": 5648,
+   "state": "after"
+  },
+  {
+   "week": "2018-01-01",
+   "actual": 3315,
+   "expected": 3998,
+   "expected_low": 2399,
+   "expected_high": 5797,
+   "state": "off"
+  },
+  {
+   "week": "2018-01-08",
+   "actual": 5660,
+   "expected": 4113,
+   "expected_low": 2468,
+   "expected_high": 5964,
+   "state": "off"
+  },
+  {
+   "week": "2018-01-15",
+   "actual": 3185,
+   "expected": 4239,
+   "expected_low": 2543,
+   "expected_high": 6147,
+   "state": "off"
+  },
+  {
+   "week": "2018-01-22",
+   "actual": 3244,
+   "expected": 4374,
+   "expected_low": 2624,
+   "expected_high": 6342,
+   "state": "off"
+  },
+  {
+   "week": "2018-01-29",
+   "actual": 3731,
+   "expected": 4515,
+   "expected_low": 2709,
+   "expected_high": 6546,
+   "state": "off"
+  },
+  {
+   "week": "2018-02-05",
+   "actual": 7361,
+   "expected": 4660,
+   "expected_low": 2796,
+   "expected_high": 6757,
+   "state": "on"
+  },
+  {
+   "week": "2018-02-12",
+   "actual": 4097,
+   "expected": 4808,
+   "expected_low": 2885,
+   "expected_high": 6971,
+   "state": "on"
+  },
+  {
+   "week": "2018-02-19",
+   "actual": 8457,
+   "expected": 4955,
+   "expected_low": 2973,
+   "expected_high": 7185,
+   "state": "on"
+  }
+ ],
+ "during": {
+  "value": 5600,
+  "low": -32000,
+  "high": 80500
+ },
+ "after": {
+  "value": -3000,
+  "low": -7000,
+  "high": 1500
+ },
+ "sister_brands": {
+  "value": -1600,
+  "low": -12000,
+  "high": 2000
+ },
+ "total": {
+  "value": 1000,
+  "low": -40000,
+  "high": 45000
+ },
+ "model_explained": "The model looks at what each customer bought in earlier weeks with no deal, the season and Ramadan. It then estimates what they would have bought this week without the deal.",
+ "typical_error": 0.5
+}
