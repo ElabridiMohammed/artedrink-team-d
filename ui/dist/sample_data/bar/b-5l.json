@@ -1,0 +1,468 @@
+{
+ "deal_id": "b-5l",
+ "unit": "packs",
+ "current": 10,
+ "usual": 16,
+ "orders": [
+  {
+   "size": 5,
+   "count": 1
+  },
+  {
+   "size": 6,
+   "count": 6
+  },
+  {
+   "size": 7,
+   "count": 7
+  },
+  {
+   "size": 8,
+   "count": 2
+  },
+  {
+   "size": 9,
+   "count": 2
+  },
+  {
+   "size": 10,
+   "count": 20
+  },
+  {
+   "size": 11,
+   "count": 17
+  },
+  {
+   "size": 12,
+   "count": 14
+  },
+  {
+   "size": 13,
+   "count": 12
+  },
+  {
+   "size": 14,
+   "count": 8
+  },
+  {
+   "size": 15,
+   "count": 8
+  },
+  {
+   "size": 16,
+   "count": 7
+  },
+  {
+   "size": 17,
+   "count": 3
+  },
+  {
+   "size": 18,
+   "count": 6
+  },
+  {
+   "size": 19,
+   "count": 5
+  },
+  {
+   "size": 20,
+   "count": 6
+  },
+  {
+   "size": 21,
+   "count": 3
+  },
+  {
+   "size": 22,
+   "count": 12
+  },
+  {
+   "size": 23,
+   "count": 6
+  },
+  {
+   "size": 24,
+   "count": 2
+  },
+  {
+   "size": 25,
+   "count": 6
+  },
+  {
+   "size": 26,
+   "count": 2
+  },
+  {
+   "size": 27,
+   "count": 3
+  },
+  {
+   "size": 29,
+   "count": 2
+  },
+  {
+   "size": 30,
+   "count": 2
+  },
+  {
+   "size": 31,
+   "count": 2
+  },
+  {
+   "size": 32,
+   "count": 3
+  },
+  {
+   "size": 33,
+   "count": 1
+  },
+  {
+   "size": 34,
+   "count": 3
+  },
+  {
+   "size": 35,
+   "count": 2
+  },
+  {
+   "size": 36,
+   "count": 3
+  },
+  {
+   "size": 37,
+   "count": 1
+  },
+  {
+   "size": 38,
+   "count": 1
+  },
+  {
+   "size": 41,
+   "count": 1
+  },
+  {
+   "size": 42,
+   "count": 2
+  },
+  {
+   "size": 43,
+   "count": 4
+  },
+  {
+   "size": 49,
+   "count": 1
+  },
+  {
+   "size": 51,
+   "count": 1
+  },
+  {
+   "size": 53,
+   "count": 1
+  },
+  {
+   "size": 55,
+   "count": 1
+  },
+  {
+   "size": 60,
+   "count": 1
+  }
+ ],
+ "options": [
+  {
+   "bar": 5,
+   "qualifying": 190,
+   "total": 190,
+   "discount_paid": 12431,
+   "impact": {
+    "value": -431,
+    "low": -733,
+    "high": -151
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Pays for more orders that would happen anyway."
+  },
+  {
+   "bar": 6,
+   "qualifying": 189,
+   "total": 190,
+   "discount_paid": 12413,
+   "impact": {
+    "value": -413,
+    "low": -702,
+    "high": -145
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Pays for more orders that would happen anyway."
+  },
+  {
+   "bar": 7,
+   "qualifying": 183,
+   "total": 190,
+   "discount_paid": 12288,
+   "impact": {
+    "value": -288,
+    "low": -490,
+    "high": -101
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Pays for more orders that would happen anyway."
+  },
+  {
+   "bar": 8,
+   "qualifying": 176,
+   "total": 190,
+   "discount_paid": 12118,
+   "impact": {
+    "value": -118,
+    "low": -201,
+    "high": -41
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Pays for more orders that would happen anyway."
+  },
+  {
+   "bar": 9,
+   "qualifying": 174,
+   "total": 190,
+   "discount_paid": 12063,
+   "impact": {
+    "value": -63,
+    "low": -107,
+    "high": -22
+   },
+   "break_even_drop": null,
+   "verdict": "modify",
+   "advice": "Pays for more orders that would happen anyway."
+  },
+  {
+   "bar": 10,
+   "qualifying": 172,
+   "total": 190,
+   "discount_paid": 12000,
+   "impact": {
+    "value": 0,
+    "low": 0,
+    "high": 0
+   },
+   "break_even_drop": null,
+   "verdict": "end",
+   "advice": "This is the bar today."
+  },
+  {
+   "bar": 11,
+   "qualifying": 152,
+   "total": 190,
+   "discount_paid": 11305,
+   "impact": {
+    "value": 695,
+    "low": 243,
+    "high": 1182
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 12,
+   "qualifying": 135,
+   "total": 190,
+   "discount_paid": 10655,
+   "impact": {
+    "value": 1345,
+    "low": 471,
+    "high": 2286
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 13,
+   "qualifying": 121,
+   "total": 190,
+   "discount_paid": 10072,
+   "impact": {
+    "value": 1928,
+    "low": 675,
+    "high": 3278
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 14,
+   "qualifying": 109,
+   "total": 190,
+   "discount_paid": 9530,
+   "impact": {
+    "value": 2470,
+    "low": 864,
+    "high": 4199
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 15,
+   "qualifying": 101,
+   "total": 190,
+   "discount_paid": 9141,
+   "impact": {
+    "value": 2859,
+    "low": 1001,
+    "high": 4860
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 16,
+   "qualifying": 93,
+   "total": 190,
+   "discount_paid": 8724,
+   "impact": {
+    "value": 3276,
+    "low": 1147,
+    "high": 5569
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 17,
+   "qualifying": 86,
+   "total": 190,
+   "discount_paid": 8335,
+   "impact": {
+    "value": 3665,
+    "low": 1283,
+    "high": 6230
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 18,
+   "qualifying": 83,
+   "total": 190,
+   "discount_paid": 8157,
+   "impact": {
+    "value": 3843,
+    "low": 1345,
+    "high": 6533
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 19,
+   "qualifying": 77,
+   "total": 190,
+   "discount_paid": 7782,
+   "impact": {
+    "value": 4218,
+    "low": 1476,
+    "high": 7171
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 20,
+   "qualifying": 72,
+   "total": 190,
+   "discount_paid": 7452,
+   "impact": {
+    "value": 4548,
+    "low": 1592,
+    "high": 7732
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 21,
+   "qualifying": 66,
+   "total": 190,
+   "discount_paid": 7035,
+   "impact": {
+    "value": 4965,
+    "low": 1738,
+    "high": 8440
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 22,
+   "qualifying": 63,
+   "total": 190,
+   "discount_paid": 6816,
+   "impact": {
+    "value": 5184,
+    "low": 1814,
+    "high": 8813
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 23,
+   "qualifying": 51,
+   "total": 190,
+   "discount_paid": 5899,
+   "impact": {
+    "value": 6101,
+    "low": 2135,
+    "high": 10372
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 24,
+   "qualifying": 45,
+   "total": 190,
+   "discount_paid": 5420,
+   "impact": {
+    "value": 6580,
+    "low": 2303,
+    "high": 11186
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  },
+  {
+   "bar": 25,
+   "qualifying": 43,
+   "total": 190,
+   "discount_paid": 5253,
+   "impact": {
+    "value": 6747,
+    "low": 2361,
+    "high": 11470
+   },
+   "break_even_drop": 0.12,
+   "verdict": "modify",
+   "advice": "Saves discount. Test it on some accounts first."
+  }
+ ]
+}
