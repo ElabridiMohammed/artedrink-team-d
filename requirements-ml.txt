@@ -1,0 +1,6 @@
+# Only to rerun the models of Test 2 (about 1 GB). The tool itself does not need this file.
+-r requirements.txt
+torch==2.16.0
+tabicl==2.2.0
+scikit-learn==1.9.1
+scipy==1.17.1
