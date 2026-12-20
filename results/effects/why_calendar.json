@@ -1,0 +1,20 @@
+{
+ "total_all_parts": {
+  "value": 6548.941789507315,
+  "low": -9831.810846471775,
+  "high": 21766.994420323113
+ },
+ "deal_days_only_5l": {
+  "value": -18559.878437892465,
+  "low": -27167.0126312379,
+  "high": -10273.026187497791
+ },
+ "share_of_days": {
+  "last_year": {
+   "BRZ_500": 0.5055390113162597,
+   "MNT_500": 0.3690291840381179
+  },
+  "real_calendar": 0.2222222222222222
+ },
+ "note": "deal_days_only_5l = the deal-day gain lost under the real calendar, if nothing comes back. total_all_parts should match lead.json example_calendar each_day_counts."
+}

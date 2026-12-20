@@ -1,0 +1,83 @@
+{
+ "test1_5l_half_days": {
+  "recommendation": "Cut the wholesalers' Bryza and Monta 5L deals to half as many days: both together, 2 weeks on, then 7 weeks off.",
+  "alternative": "Sales after a deal are normal sales, not a dip that the deal caused.",
+  "assumption": "What counts as a normal day: any day without the deal, or only days that are also clear of the five weeks after one.",
+  "comparisons": [
+   {
+    "label": "Against any day without the deal",
+    "nir": {
+     "value": -10234,
+     "low": -16529,
+     "high": -3940
+    },
+    "decision": "Keep the days"
+   },
+   {
+    "label": "Against days clear of the deal and the five weeks after",
+    "nir": {
+     "value": 5794,
+     "low": -12128,
+     "high": 23716
+    },
+    "decision": "Cannot tell"
+   }
+  ],
+  "outcome": "uncertain",
+  "sentence": "Against any day without the deal, cutting deal days loses sales. But most of those days come just after a deal, so they are not normal days. Against days clear of the deal and the five weeks after, the range includes zero: we cannot tell."
+ },
+ "test1": {
+  "recommendation": "Lift the minimum of the standing single-product deals from 10-11 to 12 packs, as a test",
+  "alternative": "Sales after past raises moved with the season or the market, not with the minimum.",
+  "assumption": "Compare with the same accounts one year earlier, then take away the change on their other drinks.",
+  "comparisons": [
+   {
+    "label": "Same accounts, same season a year before",
+    "nir": {
+     "value": -41887,
+     "low": -128974,
+     "high": 24577
+    },
+    "decision": "Cannot tell"
+   },
+   {
+    "label": "The same, minus the change on their other drinks",
+    "nir": {
+     "value": -52671,
+     "low": -133770,
+     "high": 11351
+    },
+    "decision": "Cannot tell"
+   }
+  ],
+  "outcome": "uncertain",
+  "sentence": "Past raises do not tell us what a raise does. Next to other drinks, a period with no raise shows an even larger drop."
+ },
+ "test1_rotation_5l": {
+  "recommendation": "End the Bryza and Monta 5L rotation for wholesalers",
+  "alternative": "The 5L deals ran in weak weeks, so sister brands fell for another reason.",
+  "assumption": "Compare with the customer's own deal-free days, then take away what Oujda wholesalers did on the same days.",
+  "comparisons": [
+   {
+    "label": "Own deal-free days, Sel Va 2L counted",
+    "nir": {
+     "value": 11588,
+     "low": -24255,
+     "high": 47432
+    },
+    "decision": "Cannot tell"
+   },
+   {
+    "label": "The same, against Oujda wholesalers",
+    "nir": {
+     "value": -2921,
+     "low": -148931,
+     "high": 143090
+    },
+    "decision": "Cannot tell"
+   }
+  ],
+  "outcome": "uncertain",
+  "sentence": "Ending the rotation looks slightly good on own days, but no comparison is precise enough to act on."
+ }
+}

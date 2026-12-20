@@ -1,0 +1,412 @@
+{
+ "net_sales_year": 3871222,
+ "A_basket_bar_140_to_200": {
+  "before_reaction": {
+   "value": 12160,
+   "low": 4063,
+   "high": 21397
+  },
+  "share_of_net_sales": {
+   "value": 0.0031,
+   "low": 0.001,
+   "high": 0.0055
+  },
+  "break_even_drop_of_affected_orders": 0.042,
+  "if_fallback_deals_are_ignored": {
+   "value": 41205,
+   "low": 16169,
+   "high": 70814
+  },
+  "break_even_if_ignored": 0.1293,
+  "by_bar": {
+   "160": {
+    "orders_lose": 20,
+    "accounts": 7,
+    "sales_affected": 54356,
+    "gross": {
+     "value": 7948,
+     "low": 2531,
+     "high": 15350
+    },
+    "after_fallback": {
+     "value": 1954,
+     "low": 252,
+     "high": 4240
+    },
+    "break_even": 0.0347,
+    "break_even_gross": 0.1276
+   },
+   "180": {
+    "orders_lose": 62,
+    "accounts": 10,
+    "sales_affected": 172602,
+    "gross": {
+     "value": 25546,
+     "low": 8584,
+     "high": 46447
+    },
+    "after_fallback": {
+     "value": 7114,
+     "low": 2054,
+     "high": 13379
+    },
+    "break_even": 0.0396,
+    "break_even_gross": 0.1289
+   },
+   "200": {
+    "orders_lose": 95,
+    "accounts": 12,
+    "sales_affected": 277396,
+    "gross": {
+     "value": 41205,
+     "low": 16169,
+     "high": 70814
+    },
+    "after_fallback": {
+     "value": 11721,
+     "low": 4326,
+     "high": 20767
+    },
+    "break_even": 0.0405,
+    "break_even_gross": 0.1293
+   },
+   "240": {
+    "orders_lose": 116,
+    "accounts": 12,
+    "sales_affected": 362735,
+    "gross": {
+     "value": 53957,
+     "low": 20787,
+     "high": 91209
+    },
+    "after_fallback": {
+     "value": 15525,
+     "low": 5834,
+     "high": 26708
+    },
+    "break_even": 0.041,
+    "break_even_gross": 0.1295
+   },
+   "300": {
+    "orders_lose": 133,
+    "accounts": 12,
+    "sales_affected": 455839,
+    "gross": {
+     "value": 67869,
+     "low": 32804,
+     "high": 107040
+    },
+    "after_fallback": {
+     "value": 19563,
+     "low": 8887,
+     "high": 31436
+    },
+    "break_even": 0.0412,
+    "break_even_gross": 0.1296
+   },
+   "1000000": {
+    "orders_lose": 175,
+    "accounts": 13,
+    "sales_affected": 792000,
+    "gross": {
+     "value": 119509,
+     "low": 67077,
+     "high": 174371
+    },
+    "after_fallback": {
+     "value": 35626,
+     "low": 19469,
+     "high": 52563
+    },
+    "break_even": 0.043,
+    "break_even_gross": 0.1311
+   }
+  },
+  "basket_discount": 119509,
+  "same_orders_on_the_standing_deals": 83882,
+  "extra_cost_of_the_basket": {
+   "value": 35626,
+   "low": 19469,
+   "high": 52563
+  },
+  "five_changes": [
+   {
+    "date": "2016-12-27",
+    "bar_before": 120,
+    "bar_after": 180,
+    "window_days": 28,
+    "own_past": {
+     "value": 0.57,
+     "low": 0.182,
+     "high": 1.358
+    },
+    "vs_other_products": {
+     "value": -0.071,
+     "low": -0.631,
+     "high": 1.364
+    }
+   },
+   {
+    "date": "2017-01-27",
+    "bar_before": 180,
+    "bar_after": 140,
+    "window_days": 28,
+    "own_past": {
+     "value": -0.041,
+     "low": -0.305,
+     "high": 0.368
+    },
+    "vs_other_products": {
+     "value": 0.621,
+     "low": -0.158,
+     "high": 2.354
+    }
+   },
+   {
+    "date": "2017-05-13",
+    "bar_before": 140,
+    "bar_after": 160,
+    "window_days": 56,
+    "own_past": {
+     "value": 0.284,
+     "low": -0.106,
+     "high": 1.014
+    },
+    "vs_other_products": {
+     "value": 0.272,
+     "low": -0.268,
+     "high": 1.085
+    }
+   },
+   {
+    "date": "2017-11-07",
+    "bar_before": 160,
+    "bar_after": 180,
+    "window_days": 28,
+    "own_past": {
+     "value": -0.021,
+     "low": -0.497,
+     "high": 0.544
+    },
+    "vs_other_products": {
+     "value": -0.13,
+     "low": -0.616,
+     "high": 0.782
+    }
+   },
+   {
+    "date": "2017-12-05",
+    "bar_before": 180,
+    "bar_after": 140,
+    "window_days": 28,
+    "own_past": {
+     "value": 0.365,
+     "low": -0.149,
+     "high": 1.709
+    },
+    "vs_other_products": {
+     "value": 1.181,
+     "low": 0.118,
+     "high": 3.602
+    }
+   }
+  ],
+  "pooled_sales_change_for_140_to_200": {
+   "raw": {
+    "value": 0.1753,
+    "low": -0.1606,
+    "high": 0.6337
+   },
+   "vs_ref": {
+    "value": -0.3071,
+    "low": -0.6379,
+    "high": 0.2958
+   }
+  },
+  "placebo_sd_log_28_days": {
+   "own_past": 0.3187,
+   "vs_other_products": 0.4613
+  },
+  "eligible_net_sales_of_these_accounts": 1157731,
+  "sales_drop_that_cancels_it": 0.0105,
+  "passes": false
+ },
+ "B_double_perlis_1l_days": {
+  "first_comparison": {
+   "value": 38286,
+   "low": -27023,
+   "high": 123859
+  },
+  "with_reference": {
+   "value": 38506,
+   "low": -26818,
+   "high": 127023
+  },
+  "own_brand_only": {
+   "value": -1573,
+   "low": -23153,
+   "high": 20008
+  },
+  "share_of_net_sales": {
+   "value": 0.0099,
+   "low": -0.007,
+   "high": 0.032
+  },
+  "break_even": "Pays only if extra days work like today's, and if the Perlis 25cl gain is real.",
+  "passes": false
+ },
+ "C_end_5l_rotation": {
+  "first_comparison": {
+   "value": 11588,
+   "low": -24255,
+   "high": 47432
+  },
+  "against_oujda": {
+   "value": -2921,
+   "low": -148931,
+   "high": 143090
+  },
+  "against_perlis": {
+   "value": -131987,
+   "low": -251509,
+   "high": -12464
+  },
+  "own_brand_only": {
+   "value": -14629,
+   "low": -41926,
+   "high": 12668
+  },
+  "sister_brand": {
+   "value": 26217,
+   "low": 5133,
+   "high": 50126
+  },
+  "share_of_net_sales": {
+   "value": 0.003,
+   "low": -0.0063,
+   "high": 0.0123
+  },
+  "passes": false
+ },
+ "RULE_single_product_bars_to_12_packs": {
+  "before_reaction": {
+   "value": 23104,
+   "low": 18745,
+   "high": 27896
+  },
+  "share_of_net_sales": {
+   "value": 0.006,
+   "low": 0.0048,
+   "high": 0.0072
+  },
+  "break_even_drop_of_affected_orders": 0.0946,
+  "break_even_drop_of_all_sales_of_these_products": 0.0162,
+  "orders": 857,
+  "accounts": 57,
+  "sales_affected": 221192,
+  "sales_of_these_products": 1422785,
+  "by_deal": {
+   "direct-selva-2l": 5706,
+   "direct-selva-small": 3460,
+   "direct-monta-5l": 5534,
+   "direct-bryza-5l": 2612,
+   "wholesale-selva-small": 4170,
+   "wholesale-monta-small": 1622
+  },
+  "other_bars": {
+   "12": {
+    "value": 23104,
+    "low": 18745,
+    "high": 27896
+   },
+   "15": {
+    "value": 24560,
+    "low": 20101,
+    "high": 29458
+   },
+   "20": {
+    "value": 30570,
+    "low": 25353,
+    "high": 36388
+   }
+  },
+  "stress": {
+   "largest account in these deals out": 21334,
+   "first half, doubled": 26353,
+   "second half, doubled": 19854,
+   "sold-out lines out": 23032,
+   "missing invoices put back": 24374
+  },
+  "after_reaction_from_past_raises": [
+   {
+    "value": -41887,
+    "low": -128974,
+    "high": 24577
+   },
+   {
+    "value": -52671,
+    "low": -133770,
+    "high": 11351
+   }
+  ],
+  "after_reaction_stress": {
+   "every raise counts the same": [
+    {
+     "value": -86386,
+     "low": -373501,
+     "high": -30995
+    },
+    {
+     "value": -68823,
+     "low": -355489,
+     "high": -14335
+    }
+   ],
+   "without Oujda": [
+    {
+     "value": -17393,
+     "low": -56182,
+     "high": 12495
+    },
+    {
+     "value": -44353,
+     "low": -85132,
+     "high": -2844
+    }
+   ],
+   "missing invoices put back": [
+    {
+     "value": -36811,
+     "low": -81874,
+     "high": -3621
+    },
+    {
+     "value": -48633,
+     "low": -92979,
+     "high": -11976
+    }
+   ]
+  },
+  "pilot_power": {
+   "56": {
+    "days": 56,
+    "sd_log": 0.2255,
+    "smallest_drop_seen": 0.4296
+   },
+   "182": {
+    "days": 182,
+    "sd_log": 0.1966,
+    "smallest_drop_seen": 0.3871
+   }
+  },
+  "passes": false
+ },
+ "missing_invoices_share_of_value_year": 0.105,
+ "choice": {
+  "rule": "Largest move above zero under both comparisons. A only if past bar changes rule out a loss beyond its break-even. Otherwise the bar rule itself.",
+  "passed": [],
+  "lead": "RULE_single_product_bars_to_12_packs",
+  "status": "pilot only: no move passed",
+  "final": "Not followed. The team leads with the wholesalers' 5L deals on fewer days: see lead.json. Chosen after seeing results."
+ }
+}

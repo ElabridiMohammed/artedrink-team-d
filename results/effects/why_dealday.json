@@ -1,0 +1,128 @@
+{
+ "day_of_run": {
+  "days 1 to 3": {
+   "mad_per_wholesaler_per_deal_day": {
+    "value": 3.8719257472539406,
+    "low": 0.9902211361549336,
+    "high": 6.998943684184173
+   },
+   "customer_days_last_year": 1386.0
+  },
+  "days 4 to 7": {
+   "mad_per_wholesaler_per_deal_day": {
+    "value": 7.263673553509761,
+    "low": 3.1550117485818547,
+    "high": 11.915256813376928
+   },
+   "customer_days_last_year": 1912.0
+  },
+  "days 8 to 14": {
+   "mad_per_wholesaler_per_deal_day": {
+    "value": 6.000281089381191,
+    "low": 3.3738226816738535,
+    "high": 8.881782416418126
+   },
+   "customer_days_last_year": 2995.0
+  },
+  "day 15 and later": {
+   "mad_per_wholesaler_per_deal_day": {
+    "value": 9.010064766687874,
+    "low": 4.308541816266376,
+    "high": 13.984241455447254
+   },
+   "customer_days_last_year": 1049.0
+  }
+ },
+ "days_1_to_3_minus_days_8_to_14": {
+  "value": -2.12835534212725,
+  "low": -6.235911230820387,
+  "high": 1.6828250989221314
+ },
+ "straight_line_mad_per_wholesaler_per_deal_day": {
+  "value": 5.099154530198358,
+  "low": 2.8447245305988513,
+  "high": 7.401885231933419
+ },
+ "hidden_weeks": {
+  "by_customer_week": {
+   "split_minus_straight_percent": 0.035460283347174396,
+   "standard_error_percent": 0.08278814668787322
+  },
+  "all_customers": {
+   "split_minus_straight_percent": 0.36245983061365833,
+   "standard_error_percent": 1.3421202442575149
+  }
+ },
+ "run_length_last_year_days": {
+  "count": 188.0,
+  "mean": 26.94148936170213,
+  "std": 13.42524487333386,
+  "min": 5.0,
+  "25%": 15.0,
+  "50%": 23.0,
+  "75%": 34.0,
+  "max": 68.0
+ },
+ "example_calendar_keeps": {
+  "straight line": {
+   "deal_day_gain_last_year": 37437.99256071634,
+   "deal_day_gain_example_calendar": 18878.114122823863,
+   "share_kept": 0.5042501702570628
+  },
+  "split by day of run": {
+   "deal_day_gain_last_year": 46677.03272295687,
+   "deal_day_gain_example_calendar": 21497.572407851767,
+   "share_kept": 0.46055996180062986
+  }
+ },
+ "references": {
+  "Perlis (published reference)": {
+   "sales_last_year": 223650.36299599998,
+   "move_half_the_days": {
+    "value": -65993.37689088364,
+    "low": -95047.77028854603,
+    "high": -35659.98226417798
+   }
+  },
+  "Sel Va, other sizes": {
+   "sales_last_year": 560312.3623650001,
+   "move_half_the_days": {
+    "value": -5229.986982088907,
+    "low": -28427.386413918022,
+    "high": 17123.2806889409
+   }
+  },
+  "Monta, other sizes": {
+   "sales_last_year": 174318.5661,
+   "move_half_the_days": {
+    "value": -7824.210530953555,
+    "low": -46007.008346992145,
+    "high": 39296.86409277476
+   }
+  },
+  "Vivra": {
+   "sales_last_year": 58213.54599,
+   "move_half_the_days": {
+    "value": 50129.20410830079,
+    "low": -13182.73589269404,
+    "high": 91553.57418424885
+   }
+  },
+  "Zesta": {
+   "sales_last_year": 27024.692548999996,
+   "move_half_the_days": {
+    "value": 1946.272295108452,
+    "low": -34707.873034124575,
+    "high": 47857.5615480393
+   }
+  },
+  "all other drinks": {
+   "sales_last_year": 1055022.573692,
+   "move_half_the_days": {
+    "value": -14881.141107206126,
+    "low": -30324.11646204665,
+    "high": 1695.9393763631813
+   }
+  }
+ }
+}

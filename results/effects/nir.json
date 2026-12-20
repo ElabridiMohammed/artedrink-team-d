@@ -1,0 +1,1367 @@
+{
+ "method": "Same customer and quarter, days without the deal; after-window 35 days. Range = wider of customer resampling and shifted calendars.",
+ "scope": "Mohammedia wholesalers, 23 customers, largest account apart",
+ "deals": {
+  "wholesale-bryza-5l": {
+   "during": {
+    "value": 28331,
+    "low": 17567,
+    "high": 41040
+   },
+   "after": {
+    "value": -18799,
+    "low": -30771,
+    "high": -7804
+   },
+   "sister_brands": {
+    "value": -27861,
+    "low": -51315,
+    "high": -6490
+   },
+   "total": {
+    "value": -18329,
+    "low": -44170,
+    "high": 7000
+   },
+   "total_vs_reference": {
+    "value": -26770,
+    "low": -143353,
+    "high": 112853
+   },
+   "own_brand": {
+    "value": 9532,
+    "low": -2158,
+    "high": 21369
+   },
+   "two_way": {
+    "total": {
+     "value": -18329,
+     "low": -94250,
+     "high": 48739
+    },
+    "total_vs_reference": {
+     "value": -26770,
+     "low": -266412,
+     "high": 142150
+    },
+    "own_brand": {
+     "value": 9532,
+     "low": -20413,
+     "high": 40547
+    },
+    "sister_brands": {
+     "value": -27861,
+     "low": -83775,
+     "high": 16114
+    }
+   },
+   "placebo": {
+    "during": {
+     "share_as_large": 0.0,
+     "mean": 157,
+     "sd": 2821
+    },
+    "after": {
+     "share_as_large": 0.025,
+     "mean": 139,
+     "sd": 8835
+    },
+    "sister_brands": {
+     "share_as_large": 0.055,
+     "mean": 2594,
+     "sd": 13408
+    },
+    "total": {
+     "share_as_large": 0.34,
+     "mean": 2890,
+     "sd": 20181
+    },
+    "total_vs_reference": {
+     "share_as_large": 0.73,
+     "mean": 3120,
+     "sd": 78955
+    },
+    "own_brand": {
+     "share_as_large": 0.285,
+     "mean": 296,
+     "sd": 9413
+    }
+   },
+   "live_share_year": 0.5055,
+   "customers": 23,
+   "pulses_year": {
+    "BRZ_500": 12
+   },
+   "pulses_all": {
+    "BRZ_500": 39
+   },
+   "sales_year": 71565,
+   "sister_sales_year": 226639,
+   "published": {
+    "during": {
+     "value": 28331,
+     "low": 17567,
+     "high": 41040
+    },
+    "after": {
+     "value": -18799,
+     "low": -33332,
+     "high": -4265
+    },
+    "sister_brands": {
+     "value": -27861,
+     "low": -51315,
+     "high": -5805
+    },
+    "total": {
+     "value": -18329,
+     "low": -51526,
+     "high": 14868
+    },
+    "total_vs_reference": {
+     "value": -26770,
+     "low": -156651,
+     "high": 112853
+    },
+    "own_brand": {
+     "value": 9532,
+     "low": -5952,
+     "high": 25016
+    },
+    "total_vs_oujda": {
+     "value": 43735,
+     "low": -108872,
+     "high": 196342
+    }
+   }
+  },
+  "wholesale-monta-5l": {
+   "during": {
+    "value": 17471,
+    "low": 9741,
+    "high": 27058
+   },
+   "after": {
+    "value": 272,
+    "low": -10261,
+    "high": 11287
+   },
+   "sister_brands": {
+    "value": -11002,
+    "low": -32882,
+    "high": 10374
+   },
+   "total": {
+    "value": 6741,
+    "low": -15599,
+    "high": 29822
+   },
+   "total_vs_reference": {
+    "value": 158757,
+    "low": 6793,
+    "high": 289066
+   },
+   "own_brand": {
+    "value": 17743,
+    "low": 5418,
+    "high": 31291
+   },
+   "two_way": {
+    "total": {
+     "value": 6741,
+     "low": -32912,
+     "high": 42764
+    },
+    "total_vs_reference": {
+     "value": 158757,
+     "low": -17497,
+     "high": 485500
+    },
+    "own_brand": {
+     "value": 17743,
+     "low": -1210,
+     "high": 37447
+    },
+    "sister_brands": {
+     "value": -11002,
+     "low": -44116,
+     "high": 17667
+    }
+   },
+   "placebo": {
+    "during": {
+     "share_as_large": 0.0,
+     "mean": 100,
+     "sd": 2271
+    },
+    "after": {
+     "share_as_large": 0.9725,
+     "mean": -144,
+     "sd": 6916
+    },
+    "sister_brands": {
+     "share_as_large": 0.305,
+     "mean": -453,
+     "sd": 10539
+    },
+    "total": {
+     "share_as_large": 0.65,
+     "mean": -496,
+     "sd": 15305
+    },
+    "total_vs_reference": {
+     "share_as_large": 0.0025,
+     "mean": -12125,
+     "sd": 61687
+    },
+    "own_brand": {
+     "share_as_large": 0.0225,
+     "mean": -43.3245,
+     "sd": 7081
+    }
+   },
+   "live_share_year": 0.369,
+   "customers": 23,
+   "pulses_year": {
+    "MNT_500": 10
+   },
+   "pulses_all": {
+    "MNT_500": 38
+   },
+   "sales_year": 84682,
+   "sister_sales_year": 213521,
+   "published": {
+    "during": {
+     "value": 17471,
+     "low": 9741,
+     "high": 27058
+    },
+    "after": {
+     "value": 272,
+     "low": -11104,
+     "high": 11648
+    },
+    "sister_brands": {
+     "value": -11002,
+     "low": -32882,
+     "high": 10374
+    },
+    "total": {
+     "value": 6741,
+     "low": -18436,
+     "high": 31918
+    },
+    "total_vs_reference": {
+     "value": 158757,
+     "low": 6793,
+     "high": 289066
+    },
+    "own_brand": {
+     "value": 17743,
+     "low": 5418,
+     "high": 31291
+    },
+    "total_vs_oujda": {
+     "value": -40815,
+     "low": -183779,
+     "high": 102150
+    }
+   }
+  },
+  "wholesale-perlis-1l": {
+   "during": {
+    "value": 13216,
+    "low": 7840,
+    "high": 19946
+   },
+   "after": {
+    "value": -14789,
+    "low": -24524,
+    "high": -5898
+   },
+   "sister_brands": {
+    "value": 39859,
+    "low": -9423,
+    "high": 127105
+   },
+   "total": {
+    "value": 38286,
+    "low": -12882,
+    "high": 123859
+   },
+   "total_vs_reference": {
+    "value": 38506,
+    "low": -12781,
+    "high": 127023
+   },
+   "own_brand": {
+    "value": -1573,
+    "low": -6838,
+    "high": 3809
+   },
+   "two_way": {
+    "total": {
+     "value": 38286,
+     "low": -25313,
+     "high": 182876
+    },
+    "total_vs_reference": {
+     "value": 38506,
+     "low": -27370,
+     "high": 186969
+    },
+    "own_brand": {
+     "value": -1573,
+     "low": -17560,
+     "high": 11543
+    },
+    "sister_brands": {
+     "value": 39859,
+     "low": -15661,
+     "high": 188967
+    }
+   },
+   "placebo": {
+    "during": {
+     "share_as_large": 0.005,
+     "mean": -291,
+     "sd": 3763
+    },
+    "after": {
+     "share_as_large": 0.135,
+     "mean": -2900,
+     "sd": 12066
+    },
+    "sister_brands": {
+     "share_as_large": 0.255,
+     "mean": -551,
+     "sd": 40881
+    },
+    "total": {
+     "share_as_large": 0.25,
+     "mean": -3742,
+     "sd": 39702
+    },
+    "total_vs_reference": {
+     "share_as_large": 0.2475,
+     "mean": -2319,
+     "sd": 39710
+    },
+    "own_brand": {
+     "share_as_large": 0.9075,
+     "mean": -3191,
+     "sd": 13119
+    }
+   },
+   "live_share_year": 0.2071,
+   "customers": 23,
+   "pulses_year": {
+    "PRL_100": 6
+   },
+   "pulses_all": {
+    "PRL_100": 19
+   },
+   "sales_year": 60909,
+   "sister_sales_year": 181893,
+   "published": {
+    "during": {
+     "value": 13216,
+     "low": 7026,
+     "high": 19946
+    },
+    "after": {
+     "value": -14789,
+     "low": -34638,
+     "high": 5060
+    },
+    "sister_brands": {
+     "value": 39859,
+     "low": -27390,
+     "high": 127105
+    },
+    "total": {
+     "value": 38286,
+     "low": -27023,
+     "high": 123859
+    },
+    "total_vs_reference": {
+     "value": 38506,
+     "low": -26818,
+     "high": 127023
+    },
+    "own_brand": {
+     "value": -1573,
+     "low": -23153,
+     "high": 20008
+    }
+   }
+  },
+  "rotation-5l": {
+   "during": {
+    "value": 37438,
+    "low": 21129,
+    "high": 55534
+   },
+   "after": {
+    "value": -22809,
+    "low": -49078,
+    "high": 2050
+   },
+   "sister_brands": {
+    "value": -26217,
+    "low": -50126,
+    "high": -5133
+   },
+   "total": {
+    "value": -11588,
+    "low": -43765,
+    "high": 20890
+   },
+   "total_vs_reference": {
+    "value": 131987,
+    "low": 68668,
+    "high": 189558
+   },
+   "own_brand": {
+    "value": 14629,
+    "low": -5438,
+    "high": 35244
+   },
+   "two_way": {
+    "total": {
+     "value": -11588,
+     "low": -95645,
+     "high": 52791
+    },
+    "total_vs_reference": {
+     "value": 131987,
+     "low": -12516,
+     "high": 306049
+    },
+    "own_brand": {
+     "value": 14629,
+     "low": -50217,
+     "high": 61854
+    },
+    "sister_brands": {
+     "value": -26217,
+     "low": -66026,
+     "high": 6925
+    }
+   },
+   "placebo": {
+    "during": {
+     "share_as_large": 0.0,
+     "mean": 887,
+     "sd": 6254
+    },
+    "after": {
+     "share_as_large": 0.1225,
+     "mean": 38.097,
+     "sd": 15465
+    },
+    "sister_brands": {
+     "share_as_large": 0.0075,
+     "mean": 1469,
+     "sd": 10170
+    },
+    "total": {
+     "share_as_large": 0.61,
+     "mean": 2394,
+     "sd": 21789
+    },
+    "total_vs_reference": {
+     "share_as_large": 0.1,
+     "mean": -9005,
+     "sd": 72658
+    },
+    "own_brand": {
+     "share_as_large": 0.345,
+     "mean": 925,
+     "sd": 16594
+    }
+   },
+   "live_share_year": 0.4373,
+   "customers": 23,
+   "pulses_year": {
+    "BRZ_500": 12,
+    "MNT_500": 10
+   },
+   "pulses_all": {
+    "BRZ_500": 39,
+    "MNT_500": 38
+   },
+   "sales_year": 156247,
+   "sister_sales_year": 141956,
+   "published": {
+    "during": {
+     "value": 37438,
+     "low": 21129,
+     "high": 55534
+    },
+    "after": {
+     "value": -22809,
+     "low": -49078,
+     "high": 2632
+    },
+    "sister_brands": {
+     "value": -26217,
+     "low": -50126,
+     "high": -5133
+    },
+    "total": {
+     "value": -11588,
+     "low": -47432,
+     "high": 24255
+    },
+    "total_vs_reference": {
+     "value": 131987,
+     "low": 12464,
+     "high": 251509
+    },
+    "own_brand": {
+     "value": 14629,
+     "low": -12668,
+     "high": 41926
+    },
+    "total_vs_oujda": {
+     "value": 2921,
+     "low": -143090,
+     "high": 148931
+    }
+   }
+  }
+ },
+ "stress": {
+  "wholesale-bryza-5l": {
+   "main": {
+    "own_brand": {
+     "value": 9532,
+     "low": -2144,
+     "high": 21387
+    },
+    "sister_brands": {
+     "value": -27861,
+     "low": -52406,
+     "high": -6268
+    },
+    "total": {
+     "value": -18329,
+     "low": -45938,
+     "high": 6329
+    },
+    "total_vs_reference": {
+     "value": -26770,
+     "low": -137964,
+     "high": 113276
+    }
+   },
+   "after-window 28 days": {
+    "own_brand": {
+     "value": 20279,
+     "low": 8051,
+     "high": 32021
+    },
+    "sister_brands": {
+     "value": -6638,
+     "low": -29766,
+     "high": 13016
+    },
+    "total": {
+     "value": 13641,
+     "low": -14567,
+     "high": 38795
+    },
+    "total_vs_reference": {
+     "value": 10959,
+     "low": -62393,
+     "high": 107344
+    }
+   },
+   "after-window 42 days": {
+    "own_brand": {
+     "value": 6522,
+     "low": -7791,
+     "high": 21726
+    },
+    "sister_brands": {
+     "value": -32647,
+     "low": -57082,
+     "high": -11088
+    },
+    "total": {
+     "value": -26126,
+     "low": -54425,
+     "high": -2081
+    },
+    "total_vs_reference": {
+     "value": 31803,
+     "low": -22177,
+     "high": 101498
+    }
+   },
+   "largest account out": {
+    "own_brand": {
+     "value": 7845,
+     "low": -2159,
+     "high": 19798
+    },
+    "sister_brands": {
+     "value": -20196,
+     "low": -38762,
+     "high": -3185
+    },
+    "total": {
+     "value": -12350,
+     "low": -32964,
+     "high": 10336
+    },
+    "total_vs_reference": {
+     "value": -36209,
+     "low": -136547,
+     "high": 105556
+    }
+   },
+   "sold-out lines out": {
+    "own_brand": {
+     "value": 7372,
+     "low": -2378,
+     "high": 17661
+    },
+    "sister_brands": {
+     "value": -30385,
+     "low": -54663,
+     "high": -9584
+    },
+    "total": {
+     "value": -23013,
+     "low": -48985,
+     "high": -498
+    },
+    "total_vs_reference": {
+     "value": 8626,
+     "low": -75466,
+     "high": 125443
+    }
+   },
+   "missing invoices put back": {
+    "own_brand": {
+     "value": 8838,
+     "low": -6256,
+     "high": 25215
+    },
+    "sister_brands": {
+     "value": -39521,
+     "low": -71588,
+     "high": -11914
+    },
+    "total": {
+     "value": -30683,
+     "low": -71529,
+     "high": 2906
+    },
+    "total_vs_reference": {
+     "value": -26470,
+     "low": -145633,
+     "high": 120184
+    }
+   },
+   "before December 2016 only": {
+    "own_brand": {
+     "value": 7478,
+     "low": -7383,
+     "high": 24458
+    },
+    "sister_brands": {
+     "value": -15560,
+     "low": -35765,
+     "high": 3050
+    },
+    "total": {
+     "value": -8082,
+     "low": -35434,
+     "high": 20184
+    },
+    "total_vs_reference": {
+     "value": 40556,
+     "low": -12953,
+     "high": 90788
+    }
+   },
+   "after December 2016 only": {
+    "own_brand": {
+     "value": 7526,
+     "low": -7835,
+     "high": 24896
+    },
+    "sister_brands": {
+     "value": -26495,
+     "low": -81545,
+     "high": 21288
+    },
+    "total": {
+     "value": -18968,
+     "low": -76126,
+     "high": 35113
+    },
+    "total_vs_reference": {
+     "value": -111197,
+     "low": -274966,
+     "high": 87498
+    }
+   },
+   "customer level every 60 days": {
+    "own_brand": {
+     "value": 2217,
+     "low": -13289,
+     "high": 17433
+    },
+    "sister_brands": {
+     "value": -19245,
+     "low": -55792,
+     "high": 14563
+    },
+    "total": {
+     "value": -17028,
+     "low": -64450,
+     "high": 28395
+    },
+    "total_vs_reference": {
+     "value": -65577,
+     "low": -165380,
+     "high": 60945
+    }
+   }
+  },
+  "wholesale-monta-5l": {
+   "main": {
+    "own_brand": {
+     "value": 17743,
+     "low": 4962,
+     "high": 31530
+    },
+    "sister_brands": {
+     "value": -11002,
+     "low": -32248,
+     "high": 10165
+    },
+    "total": {
+     "value": 6741,
+     "low": -14662,
+     "high": 28648
+    },
+    "total_vs_reference": {
+     "value": 158757,
+     "low": 10772,
+     "high": 276398
+    }
+   },
+   "after-window 28 days": {
+    "own_brand": {
+     "value": 14942,
+     "low": 3783,
+     "high": 28777
+    },
+    "sister_brands": {
+     "value": -19696,
+     "low": -39645,
+     "high": 463
+    },
+    "total": {
+     "value": -4755,
+     "low": -25467,
+     "high": 18656
+    },
+    "total_vs_reference": {
+     "value": 100505,
+     "low": 4228,
+     "high": 176788
+    }
+   },
+   "after-window 42 days": {
+    "own_brand": {
+     "value": 18861,
+     "low": 7032,
+     "high": 32955
+    },
+    "sister_brands": {
+     "value": -10515,
+     "low": -39341,
+     "high": 15006
+    },
+    "total": {
+     "value": 8346,
+     "low": -20769,
+     "high": 33125
+    },
+    "total_vs_reference": {
+     "value": 131080,
+     "low": 32240,
+     "high": 207066
+    }
+   },
+   "largest account out": {
+    "own_brand": {
+     "value": 15990,
+     "low": 4850,
+     "high": 28518
+    },
+    "sister_brands": {
+     "value": -10879,
+     "low": -33693,
+     "high": 9434
+    },
+    "total": {
+     "value": 5112,
+     "low": -17412,
+     "high": 27772
+    },
+    "total_vs_reference": {
+     "value": 155591,
+     "low": 11976,
+     "high": 263959
+    }
+   },
+   "sold-out lines out": {
+    "own_brand": {
+     "value": 16055,
+     "low": 3497,
+     "high": 30286
+    },
+    "sister_brands": {
+     "value": -9193,
+     "low": -30856,
+     "high": 10223
+    },
+    "total": {
+     "value": 6863,
+     "low": -14799,
+     "high": 28144
+    },
+    "total_vs_reference": {
+     "value": 166921,
+     "low": 22264,
+     "high": 276363
+    }
+   },
+   "missing invoices put back": {
+    "own_brand": {
+     "value": 24813,
+     "low": 8465,
+     "high": 43431
+    },
+    "sister_brands": {
+     "value": -3443,
+     "low": -29478,
+     "high": 22845
+    },
+    "total": {
+     "value": 21370,
+     "low": -6037,
+     "high": 49773
+    },
+    "total_vs_reference": {
+     "value": 181881,
+     "low": 13858,
+     "high": 324301
+    }
+   },
+   "before December 2016 only": {
+    "own_brand": {
+     "value": 16823,
+     "low": 218,
+     "high": 34920
+    },
+    "sister_brands": {
+     "value": -29287,
+     "low": -60741,
+     "high": 847
+    },
+    "total": {
+     "value": -12464,
+     "low": -47811,
+     "high": 21491
+    },
+    "total_vs_reference": {
+     "value": 70466,
+     "low": 17842,
+     "high": 131090
+    }
+   },
+   "after December 2016 only": {
+    "own_brand": {
+     "value": -2497,
+     "low": -15780,
+     "high": 12486
+    },
+    "sister_brands": {
+     "value": -1297,
+     "low": -23693,
+     "high": 25103
+    },
+    "total": {
+     "value": -3794,
+     "low": -34776,
+     "high": 29688
+    },
+    "total_vs_reference": {
+     "value": 312806,
+     "low": -44372,
+     "high": 634005
+    }
+   },
+   "customer level every 60 days": {
+    "own_brand": {
+     "value": 3362,
+     "low": -9258,
+     "high": 15065
+    },
+    "sister_brands": {
+     "value": -24749,
+     "low": -64265,
+     "high": 7058
+    },
+    "total": {
+     "value": -21387,
+     "low": -58781,
+     "high": 13546
+    },
+    "total_vs_reference": {
+     "value": 74778,
+     "low": -44733,
+     "high": 158003
+    }
+   }
+  },
+  "wholesale-perlis-1l": {
+   "main": {
+    "own_brand": {
+     "value": -1573,
+     "low": -7705,
+     "high": 3790
+    },
+    "sister_brands": {
+     "value": 39859,
+     "low": -9535,
+     "high": 124047
+    },
+    "total": {
+     "value": 38286,
+     "low": -13938,
+     "high": 121514
+    },
+    "total_vs_reference": {
+     "value": 38506,
+     "low": -13330,
+     "high": 124723
+    }
+   },
+   "after-window 28 days": {
+    "own_brand": {
+     "value": 5885,
+     "low": -585,
+     "high": 13940
+    },
+    "sister_brands": {
+     "value": 1045,
+     "low": -7733,
+     "high": 9695
+    },
+    "total": {
+     "value": 6930,
+     "low": -3855,
+     "high": 16994
+    },
+    "total_vs_reference": {
+     "value": 4369,
+     "low": -6398,
+     "high": 17410
+    }
+   },
+   "after-window 42 days": {
+    "own_brand": {
+     "value": -8133,
+     "low": -19674,
+     "high": 868
+    },
+    "sister_brands": {
+     "value": 91032,
+     "low": -14327,
+     "high": 285732
+    },
+    "total": {
+     "value": 82899,
+     "low": -28810,
+     "high": 275075
+    },
+    "total_vs_reference": {
+     "value": 78765,
+     "low": -33043,
+     "high": 267516
+    }
+   },
+   "largest account out": {
+    "own_brand": {
+     "value": 5.2488,
+     "low": -6583,
+     "high": 6742
+    },
+    "sister_brands": {
+     "value": 66313,
+     "low": -5539,
+     "high": 190423
+    },
+    "total": {
+     "value": 66319,
+     "low": -7269,
+     "high": 190069
+    },
+    "total_vs_reference": {
+     "value": 67553,
+     "low": -8454,
+     "high": 195433
+    }
+   },
+   "sold-out lines out": {
+    "own_brand": {
+     "value": -4412,
+     "low": -11539,
+     "high": 1770
+    },
+    "sister_brands": {
+     "value": 38658,
+     "low": -9007,
+     "high": 119193
+    },
+    "total": {
+     "value": 34246,
+     "low": -15086,
+     "high": 112656
+    },
+    "total_vs_reference": {
+     "value": 36228,
+     "low": -13773,
+     "high": 118575
+    }
+   },
+   "missing invoices put back": {
+    "own_brand": {
+     "value": -1771,
+     "low": -10619,
+     "high": 6845
+    },
+    "sister_brands": {
+     "value": 40777,
+     "low": -12395,
+     "high": 126351
+    },
+    "total": {
+     "value": 39006,
+     "low": -18229,
+     "high": 121886
+    },
+    "total_vs_reference": {
+     "value": 43073,
+     "low": -14421,
+     "high": 130198
+    }
+   },
+   "before December 2016 only": {
+    "own_brand": {
+     "value": -6691,
+     "low": -20410,
+     "high": 6757
+    },
+    "sister_brands": {
+     "value": 7287,
+     "low": -14357,
+     "high": 29398
+    },
+    "total": {
+     "value": 595,
+     "low": -30458,
+     "high": 30680
+    },
+    "total_vs_reference": {
+     "value": 3365,
+     "low": -24396,
+     "high": 28885
+    }
+   },
+   "after December 2016 only": {
+    "own_brand": {
+     "value": 880,
+     "low": -7471,
+     "high": 8719
+    },
+    "sister_brands": {
+     "value": 166994,
+     "low": -19089,
+     "high": 510304
+    },
+    "total": {
+     "value": 167874,
+     "low": -22001,
+     "high": 508864
+    },
+    "total_vs_reference": {
+     "value": 160524,
+     "low": -27108,
+     "high": 511279
+    }
+   },
+   "customer level every 60 days": {
+    "own_brand": {
+     "value": -4560,
+     "low": -10792,
+     "high": 1086
+    },
+    "sister_brands": {
+     "value": 36470,
+     "low": -5164,
+     "high": 107159
+    },
+    "total": {
+     "value": 31910,
+     "low": -12290,
+     "high": 101000
+    },
+    "total_vs_reference": {
+     "value": 41601,
+     "low": -5666,
+     "high": 117096
+    }
+   },
+   "sisters one by one": {
+    "PRL_25": {
+     "value": 35768,
+     "low": -6568,
+     "high": 111223
+    },
+    "PRL_33": {
+     "value": 5996,
+     "low": -1088,
+     "high": 16030
+    },
+    "PRL_50": {
+     "value": -1614,
+     "low": -5482,
+     "high": 1910
+    },
+    "ZST_100": {
+     "value": -291,
+     "low": -2217,
+     "high": 1487
+    }
+   }
+  },
+  "rotation-5l": {
+   "main": {
+    "own_brand": {
+     "value": 14629,
+     "low": -5160,
+     "high": 34906
+    },
+    "sister_brands": {
+     "value": -26217,
+     "low": -50771,
+     "high": -5009
+    },
+    "total": {
+     "value": -11588,
+     "low": -43878,
+     "high": 21021
+    },
+    "total_vs_reference": {
+     "value": 131987,
+     "low": 71320,
+     "high": 190096
+    }
+   },
+   "after-window 28 days": {
+    "own_brand": {
+     "value": 24818,
+     "low": 7193,
+     "high": 43826
+    },
+    "sister_brands": {
+     "value": -15933,
+     "low": -38914,
+     "high": 3581
+    },
+    "total": {
+     "value": 8886,
+     "low": -20930,
+     "high": 36924
+    },
+    "total_vs_reference": {
+     "value": 111463,
+     "low": 60947,
+     "high": 158487
+    }
+   },
+   "after-window 42 days": {
+    "own_brand": {
+     "value": 16454,
+     "low": -6856,
+     "high": 39207
+    },
+    "sister_brands": {
+     "value": -34234,
+     "low": -60017,
+     "high": -11200
+    },
+    "total": {
+     "value": -17780,
+     "low": -50889,
+     "high": 16781
+    },
+    "total_vs_reference": {
+     "value": 162883,
+     "low": 86058,
+     "high": 230307
+    }
+   },
+   "largest account out": {
+    "own_brand": {
+     "value": 15415,
+     "low": -3668,
+     "high": 35611
+    },
+    "sister_brands": {
+     "value": -22653,
+     "low": -45984,
+     "high": -3543
+    },
+    "total": {
+     "value": -7239,
+     "low": -37874,
+     "high": 25003
+    },
+    "total_vs_reference": {
+     "value": 119382,
+     "low": 51525,
+     "high": 175285
+    }
+   },
+   "sold-out lines out": {
+    "own_brand": {
+     "value": 7312,
+     "low": -13984,
+     "high": 28405
+    },
+    "sister_brands": {
+     "value": -23463,
+     "low": -46240,
+     "high": -3103
+    },
+    "total": {
+     "value": -16151,
+     "low": -47626,
+     "high": 16455
+    },
+    "total_vs_reference": {
+     "value": 175547,
+     "low": 99038,
+     "high": 236200
+    }
+   },
+   "missing invoices put back": {
+    "own_brand": {
+     "value": 21681,
+     "low": -534,
+     "high": 43481
+    },
+    "sister_brands": {
+     "value": -30994,
+     "low": -56768,
+     "high": -6566
+    },
+    "total": {
+     "value": -9313,
+     "low": -46401,
+     "high": 27179
+    },
+    "total_vs_reference": {
+     "value": 155411,
+     "low": 77743,
+     "high": 220087
+    }
+   },
+   "before December 2016 only": {
+    "own_brand": {
+     "value": 2793,
+     "low": -20354,
+     "high": 25014
+    },
+    "sister_brands": {
+     "value": -23338,
+     "low": -40528,
+     "high": -5688
+    },
+    "total": {
+     "value": -20546,
+     "low": -53845,
+     "high": 10941
+    },
+    "total_vs_reference": {
+     "value": 111023,
+     "low": 54324,
+     "high": 175804
+    }
+   },
+   "after December 2016 only": {
+    "own_brand": {
+     "value": 2534,
+     "low": -37701,
+     "high": 42302
+    },
+    "sister_brands": {
+     "value": -25296,
+     "low": -70266,
+     "high": 11343
+    },
+    "total": {
+     "value": -22762,
+     "low": -89444,
+     "high": 44678
+    },
+    "total_vs_reference": {
+     "value": 201609,
+     "low": -44131,
+     "high": 395866
+    }
+   },
+   "customer level every 60 days": {
+    "own_brand": {
+     "value": -20497,
+     "low": -53028,
+     "high": 10712
+    },
+    "sister_brands": {
+     "value": -17919,
+     "low": -55091,
+     "high": 14976
+    },
+    "total": {
+     "value": -38415,
+     "low": -100746,
+     "high": 14412
+    },
+    "total_vs_reference": {
+     "value": 9201,
+     "low": -76602,
+     "high": 95766
+    }
+   },
+   "reference = all other drinks": {
+    "total_vs_reference": {
+     "value": 29760,
+     "low": -3396,
+     "high": 60645
+    },
+    "placebo_sd": 29034
+   }
+  }
+ }
+}

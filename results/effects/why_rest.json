@@ -1,0 +1,116 @@
+{
+ "total": 406989.694062,
+ "never_stops": 317847.30115,
+ "stop_and_start": 77791.557532,
+ "cannot_judge": 11350.83538,
+ "offers_in_rest": 191,
+ "offers_over_2000_mad": 13,
+ "money_in_offers_under_2000_mad": 37068.944549,
+ "biggest": [
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_150|11",
+   "mad": 7065.2274,
+   "customers": 20,
+   "share_of_days_on": 0.25726027397260276
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "BRZ_500|11",
+   "mad": 6286.083452,
+   "customers": 26,
+   "share_of_days_on": 0.6842992623814541
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_33|9",
+   "mad": 5895.6,
+   "customers": 1,
+   "share_of_days_on": 0.3452054794520548
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_33|11",
+   "mad": 4766.0012400000005,
+   "customers": 15,
+   "share_of_days_on": 0.22995433789954337
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "MNT_500|11",
+   "mad": 4631.76,
+   "customers": 24,
+   "share_of_days_on": 0.46289954337899547
+  },
+  {
+   "market": "INDIRECT_MOH_CAFE",
+   "offer": "SLV_33|9",
+   "mad": 3855.3776399999997,
+   "customers": 1,
+   "share_of_days_on": null
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "BRZ_500|9",
+   "mad": 3270.761826,
+   "customers": 21,
+   "share_of_days_on": 0.46901500326157863
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "MNT_500|9",
+   "mad": 3059.98488,
+   "customers": 20,
+   "share_of_days_on": 0.516027397260274
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_50|11",
+   "mad": 2856.5303249999997,
+   "customers": 17,
+   "share_of_days_on": 0.14133763094278806
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "MNT_33|21",
+   "mad": 2854.37,
+   "customers": 2,
+   "share_of_days_on": 0.5356164383561643
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "BRZ_150|17",
+   "mad": 2804.5779199999997,
+   "customers": 17,
+   "share_of_days_on": 0.7753424657534246
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_200|9",
+   "mad": 2496.06648,
+   "customers": 20,
+   "share_of_days_on": 0.23164383561643836
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "MNT_150|17",
+   "mad": 2231.1072,
+   "customers": 9,
+   "share_of_days_on": 0.18691019786910198
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "MNT_150|11",
+   "mad": 1820.8179,
+   "customers": 16,
+   "share_of_days_on": 0.14657534246575343
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "ZST_25|17",
+   "mad": 1742.6000000000001,
+   "customers": 1,
+   "share_of_days_on": null
+  }
+ ]
+}

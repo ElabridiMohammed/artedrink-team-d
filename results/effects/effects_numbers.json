@@ -1,0 +1,163 @@
+{
+ "numbers": {
+  "net_sales_year": {
+   "value": 3871222,
+   "unit": "MAD",
+   "label": "Net sales, last 12 months, VAT included"
+  },
+  "spend_year": {
+   "value": 409236,
+   "unit": "MAD",
+   "label": "Discounts given, last 12 months (REMISE)"
+  },
+  "hidden_share": {
+   "value": 52,
+   "unit": "%",
+   "label": "Discount value with no promo code in the sales file, all years"
+  },
+  "hidden_share_year": {
+   "value": 49,
+   "unit": "%",
+   "label": "The same, last 12 months"
+  },
+  "lead_impact": {
+   "value": 5794,
+   "low": -12128,
+   "high": 23716,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, average effect 2015 to 2018, applied to last year's deal days"
+  },
+  "lead_impact_share": {
+   "value": 0.15,
+   "low": -0.31,
+   "high": 0.61,
+   "unit": "%",
+   "label": "The same, as a share of net sales"
+  },
+  "lead_bar_now": {
+   "value": 11,
+   "unit": "packs",
+   "label": "Minimums to 12 packs (not the lead): minimum today"
+  },
+  "lead_bar_new": {
+   "value": 12,
+   "unit": "packs",
+   "label": "Minimums to 12 packs (not the lead): minimum to test"
+  },
+  "lead_break_even": {
+   "value": 76,
+   "unit": "%",
+   "label": "Share of the dip and Sel Va 2L loss that must come back for the move to pay"
+  },
+  "bar_rule_impact": {
+   "value": 23104,
+   "low": 18745,
+   "high": 27896,
+   "unit": "MAD",
+   "label": "Minimums to 12 packs (not the lead): discount no longer paid, before customers react"
+  },
+  "bar_rule_break_even": {
+   "value": 9.5,
+   "unit": "%",
+   "label": "Minimums to 12 packs (not the lead): drop in affected orders at which it stops paying"
+  },
+  "reset_bar_before": {
+   "value": 10,
+   "unit": "bottles",
+   "label": "Monta 5L, wholesalers: bar before"
+  },
+  "reset_bar_after": {
+   "value": 22,
+   "unit": "bottles",
+   "label": "Monta 5L, wholesalers: bar after"
+  },
+  "reset_anyway_before": {
+   "value": 80,
+   "low": 63,
+   "high": 97,
+   "unit": "%",
+   "label": "Monta 5L: orders that would happen anyway, before"
+  },
+  "reset_anyway_after": {
+   "value": 15,
+   "low": 7,
+   "high": 22,
+   "unit": "%",
+   "label": "Monta 5L: the same, after"
+  },
+  "case_own_brand": {
+   "value": 281,
+   "low": -244,
+   "high": 806,
+   "unit": "MAD",
+   "label": "5L rotation: weekly effect on Bryza and Monta 5L, weeks after included"
+  },
+  "case_sister_brand": {
+   "value": -504,
+   "low": -964,
+   "high": -99,
+   "unit": "MAD",
+   "label": "5L rotation: weekly effect on Sel Va 2L"
+  },
+  "test1_first": {
+   "value": -10234,
+   "low": -16529,
+   "high": -3940,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days. Against any day without the deal"
+  },
+  "test1_second": {
+   "value": 5794,
+   "low": -12128,
+   "high": 23716,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days. Against days clear of the deal and the five weeks after"
+  },
+  "basket_cost_on_paper": {
+   "value": 119509,
+   "unit": "MAD",
+   "label": "13% basket: discount invoiced"
+  },
+  "basket_extra_cost": {
+   "value": 35626,
+   "low": 19469,
+   "high": 52563,
+   "unit": "MAD",
+   "label": "13% basket: cost above the standing deals"
+  },
+  "move_a_impact": {
+   "value": 12160,
+   "low": 4063,
+   "high": 21397,
+   "unit": "MAD",
+   "label": "Basket minimum 140 to 200 packs, before customers react"
+  },
+  "move_a_break_even": {
+   "value": 4.2,
+   "unit": "%",
+   "label": "Its break-even"
+  },
+  "move_b_impact": {
+   "value": 38286,
+   "low": -27023,
+   "high": 123859,
+   "unit": "MAD",
+   "label": "Twice as many Perlis 1L deal days"
+  },
+  "move_c_impact": {
+   "value": 11588,
+   "low": -24255,
+   "high": 47432,
+   "unit": "MAD",
+   "label": "End the 5L rotation"
+  }
+ },
+ "words": {
+  "lead_action": {
+   "value": "Cut the wholesalers' Bryza and Monta 5L deals to half as many days: both together, 2 weeks on, then 7 weeks off."
+  },
+  "test1_outcome": {
+   "value": "uncertain"
+  }
+ }
+}

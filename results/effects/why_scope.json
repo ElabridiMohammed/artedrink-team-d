@@ -1,0 +1,605 @@
+{
+ "facts": {
+  "march_2018": {
+   "days_with_sales": 7,
+   "last_day": "2018-03-09",
+   "net_sales": 42720.363659999995,
+   "average_month_last_year": 322601.86024483334
+  },
+  "pack_price_5l": {
+   "BRZ_500": {
+    "2015-H1": 9.7,
+    "2015-H2": 10.5,
+    "2016-H1": 10.5,
+    "2016-H2": 10.5,
+    "2017-H1": 21.0,
+    "2017-H2": 21.0,
+    "2018-H1": 21.0
+   },
+   "MNT_500": {
+    "2015-H1": 11.61,
+    "2015-H2": 11.604000000000001,
+    "2016-H1": 11.604000000000001,
+    "2016-H2": 11.604000000000001,
+    "2017-H1": 23.2,
+    "2017-H2": 23.2,
+    "2018-H1": 23.2
+   }
+  },
+  "bottles_per_pack_5l": {
+   "BRZ_500": {
+    "2015-H1": 1.0,
+    "2015-H2": 1.0,
+    "2016-H1": 1.0,
+    "2016-H2": 1.0,
+    "2017-H1": 2.0,
+    "2017-H2": 2.0,
+    "2018-H1": 2.0
+   },
+   "MNT_500": {
+    "2015-H1": 1.0,
+    "2015-H2": 1.0,
+    "2016-H1": 1.0,
+    "2016-H2": 1.0,
+    "2017-H1": 2.0,
+    "2017-H2": 2.0,
+    "2018-H1": 2.0
+   }
+  },
+  "two_price_lists": {
+   "customers": 15,
+   "their_net_sales_on_the_other_list_share": 0.12918690304902208,
+   "share_of_all_net_sales": 0.22239872863317403
+  },
+  "markets": [
+   {
+    "market": "DIRECT_CASA",
+    "customers": 30,
+    "customers_last_year": 30,
+    "net_sales_last_year": 1801167.164725,
+    "net_5l_last_year": 181404.652427,
+    "discount_5l_last_year": 20139.103573
+   },
+   {
+    "market": "INDIRECT_MOH",
+    "customers": 24,
+    "customers_last_year": 24,
+    "net_sales_last_year": 1769500.406414,
+    "net_5l_last_year": 156247.478294,
+    "discount_5l_last_year": 7156.649706
+   },
+   {
+    "market": "INDIRECT_OUJDA",
+    "customers": 4,
+    "customers_last_year": 4,
+    "net_sales_last_year": 185040.416,
+    "net_5l_last_year": 29045.934,
+    "discount_5l_last_year": 2932.77
+   },
+   {
+    "market": "INDIRECT_MOH_CAFE",
+    "customers": 2,
+    "customers_last_year": 2,
+    "net_sales_last_year": 115514.335799,
+    "net_5l_last_year": 12955.717104,
+    "discount_5l_last_year": 411.002896
+   }
+  ],
+  "largest_account": {
+   "market": "INDIRECT_MOH",
+   "share_of_mohammedia_wholesale_net_sales_last_year": 0.2352494632943343,
+   "share_of_mohammedia_5l_net_sales_last_year": 0.0,
+   "its_50cl_lines_discounted_from_8_feb_2017": 0.5783132530120482,
+   "largest_overall": true
+  },
+  "days_between_order_days": {
+   "gaps": 3650,
+   "p50": 7.0,
+   "p90": 14.0,
+   "p99": 35.0,
+   "share_over_60_days": 0.0016438356164383563
+  }
+ },
+ "all_23": {
+  "customers": 23,
+  "deal_days_only": {
+   "value": 37437.99256071635,
+   "low": 21499.901127910234,
+   "high": 56075.15983646229
+  },
+  "plus_weeks_after": {
+   "value": 14629.023185582613,
+   "low": -4461.235289230133,
+   "high": 35071.753903450095
+  },
+  "plus_sel_va_2l": {
+   "value": -11588.229100227076,
+   "low": -44458.32900815315,
+   "high": 19912.41191870448
+  },
+  "move_half_the_days": {
+   "value": 5794.114550113538,
+   "low": -9956.20595935224,
+   "high": 22229.164504076576
+  }
+ },
+ "leave_one_out": [
+  {
+   "size_rank_of_customer_left_out": 1,
+   "share_of_net_sales_last_year": 0.23876983617059933,
+   "deal_days_only": {
+    "value": 34395.28373236381,
+    "low": 18324.68815570253,
+    "high": 49699.423132277465
+   },
+   "plus_sel_va_2l": {
+    "value": -7238.885645151826,
+    "low": -37771.91285964862,
+    "high": 24741.48302062939
+   },
+   "move_half_the_days": {
+    "value": 3619.442822575913,
+    "low": -12370.741510314694,
+    "high": 18885.95642982431
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 2,
+   "share_of_net_sales_last_year": 0.10980417919241137,
+   "deal_days_only": {
+    "value": 36334.1378772162,
+    "low": 20243.527868025358,
+    "high": 54388.08798635145
+   },
+   "plus_sel_va_2l": {
+    "value": -2678.056449327363,
+    "low": -32637.598561484952,
+    "high": 26005.293496714356
+   },
+   "move_half_the_days": {
+    "value": 1339.0282246636816,
+    "low": -13002.646748357178,
+    "high": 16318.799280742476
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 3,
+   "share_of_net_sales_last_year": 0.082430414915602,
+   "deal_days_only": {
+    "value": 35573.447922714186,
+    "low": 18941.297856518493,
+    "high": 52875.645217943194
+   },
+   "plus_sel_va_2l": {
+    "value": -4683.6282544784335,
+    "low": -39644.750233241924,
+    "high": 29166.915937599333
+   },
+   "move_half_the_days": {
+    "value": 2341.8141272392168,
+    "low": -14583.457968799667,
+    "high": 19822.375116620962
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 4,
+   "share_of_net_sales_last_year": 0.08149980724087129,
+   "deal_days_only": {
+    "value": 27661.454644403813,
+    "low": 13869.645954451338,
+    "high": 41724.2777564331
+   },
+   "plus_sel_va_2l": {
+    "value": -13364.944883867629,
+    "low": -40904.6169836051,
+    "high": 17459.405467024695
+   },
+   "move_half_the_days": {
+    "value": 6682.4724419338145,
+    "low": -8729.702733512348,
+    "high": 20452.30849180255
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 5,
+   "share_of_net_sales_last_year": 0.06971284763245676,
+   "deal_days_only": {
+    "value": 30369.493962657965,
+    "low": 16307.391317757161,
+    "high": 44187.21181745664
+   },
+   "plus_sel_va_2l": {
+    "value": -2646.433557457416,
+    "low": -34665.68377068389,
+    "high": 28497.784368788933
+   },
+   "move_half_the_days": {
+    "value": 1323.216778728708,
+    "low": -14248.892184394466,
+    "high": 17332.841885341946
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 6,
+   "share_of_net_sales_last_year": 0.06788711792199432,
+   "deal_days_only": {
+    "value": 38940.98205212348,
+    "low": 20109.0990005763,
+    "high": 57580.1296402395
+   },
+   "plus_sel_va_2l": {
+    "value": -9283.528326627064,
+    "low": -39205.755082807445,
+    "high": 19830.181178987288
+   },
+   "move_half_the_days": {
+    "value": 4641.764163313532,
+    "low": -9915.090589493644,
+    "high": 19602.877541403723
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 7,
+   "share_of_net_sales_last_year": 0.055914735412661294,
+   "deal_days_only": {
+    "value": 31710.61467446068,
+    "low": 17335.555694682553,
+    "high": 45725.895173538316
+   },
+   "plus_sel_va_2l": {
+    "value": -24026.31383921572,
+    "low": -53357.72666991724,
+    "high": 5227.316807511251
+   },
+   "move_half_the_days": {
+    "value": 12013.15691960786,
+    "low": -2613.6584037556254,
+    "high": 26678.86333495862
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 8,
+   "share_of_net_sales_last_year": 0.031303135184702006,
+   "deal_days_only": {
+    "value": 37748.382220884094,
+    "low": 21618.916092816955,
+    "high": 56131.45339551592
+   },
+   "plus_sel_va_2l": {
+    "value": -9941.577655826757,
+    "low": -42875.13212609031,
+    "high": 22568.4795152285
+   },
+   "move_half_the_days": {
+    "value": 4970.788827913379,
+    "low": -11284.23975761425,
+    "high": 21437.566063045157
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 9,
+   "share_of_net_sales_last_year": 0.028374302174608127,
+   "deal_days_only": {
+    "value": 32451.800522954178,
+    "low": 15394.500601384856,
+    "high": 48057.49092464498
+   },
+   "plus_sel_va_2l": {
+    "value": -17499.39779345848,
+    "low": -52825.748451877305,
+    "high": 14213.721031399382
+   },
+   "move_half_the_days": {
+    "value": 8749.69889672924,
+    "low": -7106.860515699691,
+    "high": 26412.874225938653
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 10,
+   "share_of_net_sales_last_year": 0.028123783007504212,
+   "deal_days_only": {
+    "value": 34918.23910377893,
+    "low": 18861.83718483216,
+    "high": 53776.58316216604
+   },
+   "plus_sel_va_2l": {
+    "value": -16641.15582248089,
+    "low": -39639.86024222083,
+    "high": 6871.568537959171
+   },
+   "move_half_the_days": {
+    "value": 8320.577911240445,
+    "low": -3435.7842689795857,
+    "high": 19819.930121110414
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 11,
+   "share_of_net_sales_last_year": 0.02296105475979298,
+   "deal_days_only": {
+    "value": 35103.9404825559,
+    "low": 18378.492163362767,
+    "high": 52912.99357844696
+   },
+   "plus_sel_va_2l": {
+    "value": -12114.475969815234,
+    "low": -44172.80001667743,
+    "high": 20024.29169124642
+   },
+   "move_half_the_days": {
+    "value": 6057.237984907617,
+    "low": -10012.14584562321,
+    "high": 22086.400008338715
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 12,
+   "share_of_net_sales_last_year": 0.02225611787176201,
+   "deal_days_only": {
+    "value": 38639.46002289797,
+    "low": 21053.70509950797,
+    "high": 56405.29920193389
+   },
+   "plus_sel_va_2l": {
+    "value": -4391.990464524053,
+    "low": -33953.30033300233,
+    "high": 25774.265146525453
+   },
+   "move_half_the_days": {
+    "value": 2195.9952322620265,
+    "low": -12887.132573262727,
+    "high": 16976.650166501164
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 13,
+   "share_of_net_sales_last_year": 0.022210244172678917,
+   "deal_days_only": {
+    "value": 30656.03571670141,
+    "low": 15066.273202697528,
+    "high": 47514.635572631574
+   },
+   "plus_sel_va_2l": {
+    "value": -10364.877189106292,
+    "low": -40152.60950327099,
+    "high": 18931.322464931116
+   },
+   "move_half_the_days": {
+    "value": 5182.438594553146,
+    "low": -9465.661232465558,
+    "high": 20076.304751635496
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 14,
+   "share_of_net_sales_last_year": 0.020571911638857535,
+   "deal_days_only": {
+    "value": 35136.53548765034,
+    "low": 17946.232866526265,
+    "high": 52554.30318736878
+   },
+   "plus_sel_va_2l": {
+    "value": -12461.419185881332,
+    "low": -44340.8427578834,
+    "high": 19509.975454141997
+   },
+   "move_half_the_days": {
+    "value": 6230.709592940666,
+    "low": -9754.987727070999,
+    "high": 22170.4213789417
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 15,
+   "share_of_net_sales_last_year": 0.019170151105426383,
+   "deal_days_only": {
+    "value": 37758.63048961561,
+    "low": 21922.368840525643,
+    "high": 52470.53299099584
+   },
+   "plus_sel_va_2l": {
+    "value": -14349.631683549913,
+    "low": -47142.63212271717,
+    "high": 15055.220981526643
+   },
+   "move_half_the_days": {
+    "value": 7174.815841774956,
+    "low": -7527.610490763322,
+    "high": 23571.316061358586
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 16,
+   "share_of_net_sales_last_year": 0.014897842303349477,
+   "deal_days_only": {
+    "value": 37362.86964686376,
+    "low": 20604.561649233037,
+    "high": 56096.997234069684
+   },
+   "plus_sel_va_2l": {
+    "value": -9453.467951401912,
+    "low": -42744.56593131664,
+    "high": 20311.380580726163
+   },
+   "move_half_the_days": {
+    "value": 4726.733975700956,
+    "low": -10155.690290363082,
+    "high": 21372.28296565832
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 17,
+   "share_of_net_sales_last_year": 0.013995582540993857,
+   "deal_days_only": {
+    "value": 36610.383403256,
+    "low": 19598.45848454102,
+    "high": 53312.38554651898
+   },
+   "plus_sel_va_2l": {
+    "value": -7250.668515223839,
+    "low": -41349.659336553115,
+    "high": 23254.261209532997
+   },
+   "move_half_the_days": {
+    "value": 3625.3342576119194,
+    "low": -11627.130604766498,
+    "high": 20674.829668276558
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 18,
+   "share_of_net_sales_last_year": 0.013364898418114538,
+   "deal_days_only": {
+    "value": 37365.77638710848,
+    "low": 20368.26683542369,
+    "high": 52750.80198235498
+   },
+   "plus_sel_va_2l": {
+    "value": -14603.745525417733,
+    "low": -47387.067534831076,
+    "high": 14706.737080215635
+   },
+   "move_half_the_days": {
+    "value": 7301.8727627088665,
+    "low": -7353.368540107817,
+    "high": 23693.533767415538
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 19,
+   "share_of_net_sales_last_year": 0.013081356003401328,
+   "deal_days_only": {
+    "value": 37490.122950065714,
+    "low": 20803.76801005226,
+    "high": 54984.178818269684
+   },
+   "plus_sel_va_2l": {
+    "value": -8055.320520243171,
+    "low": -40881.104828887044,
+    "high": 23291.10263373643
+   },
+   "move_half_the_days": {
+    "value": 4027.6602601215855,
+    "low": -11645.551316868216,
+    "high": 20440.552414443522
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 20,
+   "share_of_net_sales_last_year": 0.012721425024950982,
+   "deal_days_only": {
+    "value": 36198.86369058133,
+    "low": 19238.759748407803,
+    "high": 51681.96629733761
+   },
+   "plus_sel_va_2l": {
+    "value": -14606.862008921686,
+    "low": -48221.56020170378,
+    "high": 15454.368097145265
+   },
+   "move_half_the_days": {
+    "value": 7303.431004460843,
+    "low": -7727.1840485726325,
+    "high": 24110.78010085189
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 21,
+   "share_of_net_sales_last_year": 0.012074308210366735,
+   "deal_days_only": {
+    "value": 36939.018441712586,
+    "low": 21200.13621485623,
+    "high": 53942.657508936376
+   },
+   "plus_sel_va_2l": {
+    "value": -13351.102896342338,
+    "low": -44544.88005138343,
+    "high": 19145.25161488815
+   },
+   "move_half_the_days": {
+    "value": 6675.551448171169,
+    "low": -9572.625807444076,
+    "high": 22272.440025691714
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 22,
+   "share_of_net_sales_last_year": 0.01170096509393682,
+   "deal_days_only": {
+    "value": 35048.36022077979,
+    "low": 19067.153740424375,
+    "high": 52100.70195004906
+   },
+   "plus_sel_va_2l": {
+    "value": -18354.047522325956,
+    "low": -49183.33528481519,
+    "high": 10906.945430507289
+   },
+   "move_half_the_days": {
+    "value": 9177.023761162978,
+    "low": -5453.472715253644,
+    "high": 24591.667642407596
+   }
+  },
+  {
+   "size_rank_of_customer_left_out": 23,
+   "share_of_net_sales_last_year": 0.007173984002957466,
+   "deal_days_only": {
+    "value": 39084.26692979165,
+    "low": 23681.96430604472,
+    "high": 54305.275551832485
+   },
+   "plus_sel_va_2l": {
+    "value": -9197.11006743996,
+    "low": -45003.94853857159,
+    "high": 21690.457874975546
+   },
+   "move_half_the_days": {
+    "value": 4598.55503371998,
+    "low": -10845.228937487773,
+    "high": 22501.974269285794
+   }
+  }
+ ],
+ "leave_one_out_summary": {
+  "deal_days_only": {
+   "min": 27661.454644403813,
+   "max": 39084.26692979165,
+   "above_zero": 23
+  },
+  "plus_sel_va_2l": {
+   "min": -24026.31383921572,
+   "max": -2646.433557457416,
+   "above_zero": 0
+  },
+  "move_half_the_days": {
+   "min": 1323.216778728708,
+   "max": 12013.15691960786,
+   "above_zero": 23
+  }
+ },
+ "largest_account_in": {
+  "customers": 24,
+  "deal_days_only": {
+   "value": 37410.87102924001,
+   "low": 21641.754055458194,
+   "high": 55514.130537949706
+  },
+  "plus_weeks_after": {
+   "value": 14591.031824150796,
+   "low": -4210.410251153592,
+   "high": 35162.6458649792
+  },
+  "plus_sel_va_2l": {
+   "value": -11606.654057282616,
+   "low": -42567.05202805795,
+   "high": 20363.080091358257
+  },
+  "move_half_the_days": {
+   "value": 5803.327028641308,
+   "low": -10181.540045679129,
+   "high": 21283.526014028976
+  }
+ }
+}

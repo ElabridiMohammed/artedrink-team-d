@@ -1,0 +1,48 @@
+{
+ "free_units_or_percent": {
+  "spend_free": 82423,
+  "share_free": 0.2014,
+  "lift_free": {
+   "value": 0.45,
+   "low": 0.196,
+   "high": 0.778
+  },
+  "lift_percent": {
+   "value": 0.581,
+   "low": 0.214,
+   "high": 1.071
+  },
+  "lift_difference": {
+   "value": -0.131,
+   "low": -0.437,
+   "high": 0.171
+  },
+  "live_customer_days": {
+   "free": 9708,
+   "percent": 1671
+  },
+  "line": "Free units hold 20% of discount value. Sales rose +45% [+20, +78] on free-unit days and +58% [+21, +107] on % off days. The gap, -13% [-44, +17], is too wide to name a winner."
+ },
+ "returns": {
+  "share_of_sales": 0.0018,
+  "lines": 421,
+  "matched": 328,
+  "after_full_price": 0.0019,
+  "after_deal": 0.0009,
+  "line": "Returns are 0.2% of sales: 0.09% after a deal, 0.19% after full price. They change no result."
+ },
+ "deal_dependent_accounts": {
+  "direct": {
+   "median": 0.9029,
+   "accounts": 30,
+   "over_80": 26
+  },
+  "wholesale": {
+   "median": 0.6203,
+   "accounts": 30,
+   "over_80": 5
+  },
+  "share_of_list_sales_in_over_80": 0.7054,
+  "line": "The median direct account buys 90% of its value on a deal, the median wholesaler 62%. 26 of 30 direct accounts are above 80%."
+ }
+}

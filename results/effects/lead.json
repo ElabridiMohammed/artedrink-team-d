@@ -1,0 +1,562 @@
+{
+ "label": "Average effect 2015 to 2018, applied to last year's deal days",
+ "scope": "Mohammedia wholesalers, 23 customers, largest account apart",
+ "advice_rule": "Range wholly above zero: keep the days. Wholly below: cut the days. Zero inside: cannot tell.",
+ "three_ways_of_counting": [
+  {
+   "id": "deal_days_only",
+   "label": "Deal days only",
+   "nir": {
+    "value": 37438,
+    "low": 21129,
+    "high": 55534
+   },
+   "advice": "Keep the days",
+   "last_year_alone": {
+    "value": 11766,
+    "low": -5723,
+    "high": 29255
+   },
+   "advice_last_year_alone": "Cannot tell",
+   "fake_calendars_as_large": 0.0
+  },
+  {
+   "id": "plus_weeks_after",
+   "label": "Plus the 5 weeks after",
+   "nir": {
+    "value": 14629,
+    "low": -12668,
+    "high": 41926
+   },
+   "advice": "Cannot tell",
+   "last_year_alone": {
+    "value": -17666,
+    "low": -71761,
+    "high": 36429
+   },
+   "advice_last_year_alone": "Cannot tell",
+   "fake_calendars_as_large": 0.345
+  },
+  {
+   "id": "plus_sel_va_2l",
+   "label": "Plus Sel Va 2L",
+   "nir": {
+    "value": -11588,
+    "low": -47432,
+    "high": 24255
+   },
+   "advice": "Cannot tell",
+   "last_year_alone": {
+    "value": -15379,
+    "low": -100360,
+    "high": 74769
+   },
+   "advice_last_year_alone": "Cannot tell",
+   "fake_calendars_as_large": 0.61
+  }
+ ],
+ "move": {
+  "before": "Deals as they ran last year",
+  "after": "Half as many deal days, with breaks of more than 35 days for both deals at once",
+  "half_the_days": {
+   "value": 5794,
+   "low": -12128,
+   "high": 23716
+  },
+  "share_of_net_sales": {
+   "value": 0.0015,
+   "low": -0.0031,
+   "high": 0.0061
+  },
+  "stop_completely": {
+   "value": 11588,
+   "low": -24255,
+   "high": 47432
+  },
+  "stop_share_of_net_sales": {
+   "value": 0.003,
+   "low": -0.0063,
+   "high": 0.0123
+  },
+  "last_year_alone": {
+   "half_the_days": {
+    "value": 7690,
+    "low": -37384,
+    "high": 50180
+   },
+   "stop_completely": {
+    "value": 15379,
+    "low": -74769,
+    "high": 100360
+   }
+  },
+  "link": "Each deal day taken away takes its own share with it: what it added that day, the dip after, and the Sel Va 2L drop. Half the days means half the effect.",
+  "discounts": {
+   "given_last_year": 7157,
+   "no_longer_given": 3578,
+   "note": "Paid only if no order moves into the remaining deal days. Already inside the net sales figure: do not add it."
+  },
+  "break_even": {
+   "sales_given_up": 18719,
+   "sales_that_should_come_back": 24513,
+   "share_that_must_come_back": 0.7636,
+   "line": "The move pays if at least this share of the estimated dip and Sel Va 2L drop really comes back."
+  },
+  "if_we_are_wrong": {
+   "low_end": -12128,
+   "nothing_comes_back": {
+    "value": -18719,
+    "low": -27767,
+    "high": -10565
+   },
+   "stop_and_nothing_comes_back": {
+    "value": -37438,
+    "low": -55534,
+    "high": -21129
+   }
+  },
+  "example_calendar": {
+   "days_on": 14,
+   "days_off": 49,
+   "share_of_days": 0.2222,
+   "each_day_counts": {
+    "value": 6549,
+    "low": -9832,
+    "high": 21767
+   },
+   "dip_once_per_break": {
+    "value": 6546,
+    "low": -9510,
+    "high": 22602
+   },
+   "note": "Both deals together, 2 weeks on and 7 weeks off: 22% of days each, against 51% and 37% last year. Two ways to link fewer days to the effect."
+  }
+ },
+ "parts": {
+  "during": {
+   "value": 37438,
+   "low": 21129,
+   "high": 55534
+  },
+  "after": {
+   "value": -22809,
+   "low": -49078,
+   "high": 2632
+  },
+  "sister_brands": {
+   "value": -26217,
+   "low": -50126,
+   "high": -5133
+  }
+ },
+ "by_deal": {
+  "bryza": {
+   "deal_days_only": {
+    "value": 28331,
+    "low": 17567,
+    "high": 41040,
+    "advice": "Keep the days"
+   },
+   "plus_weeks_after": {
+    "value": 9532,
+    "low": -5952,
+    "high": 25016,
+    "advice": "Cannot tell"
+   },
+   "plus_sister_brands": {
+    "value": -18329,
+    "low": -51526,
+    "high": 14868,
+    "advice": "Cannot tell"
+   }
+  },
+  "monta": {
+   "deal_days_only": {
+    "value": 17471,
+    "low": 9741,
+    "high": 27058,
+    "advice": "Keep the days"
+   },
+   "plus_weeks_after": {
+    "value": 17743,
+    "low": 5418,
+    "high": 31291,
+    "advice": "Keep the days"
+   },
+   "plus_sister_brands": {
+    "value": 6741,
+    "low": -18436,
+    "high": 31918,
+    "advice": "Cannot tell"
+   }
+  }
+ },
+ "monta_minus_bryza": {
+  "all_years": {
+   "deal_days_only": {
+    "value": -10860,
+    "low": -17336,
+    "high": -4861,
+    "fake_calendars_as_large": 0.0,
+    "quarters_resampled_too": {
+     "value": -10860,
+     "low": -26195,
+     "high": 2060
+    }
+   },
+   "plus_weeks_after": {
+    "value": 8211,
+    "low": -12136,
+    "high": 28558,
+    "fake_calendars_as_large": 0.4867,
+    "quarters_resampled_too": {
+     "value": 8211,
+     "low": -24450,
+     "high": 44521
+    }
+   },
+   "plus_sister_brands": {
+    "value": 25070,
+    "low": -25585,
+    "high": 75725,
+    "fake_calendars_as_large": 0.3667,
+    "quarters_resampled_too": {
+     "value": 25070,
+     "low": -58187,
+     "high": 110640
+    }
+   }
+  },
+  "last_year_alone": {
+   "deal_days_only": {
+    "value": -4945,
+    "low": -15411,
+    "high": 5521,
+    "fake_calendars_as_large": 0.4733,
+    "quarters_resampled_too": {
+     "value": -4945,
+     "low": -22979,
+     "high": 9518
+    }
+   },
+   "plus_weeks_after": {
+    "value": -25926,
+    "low": -61445,
+    "high": 9592,
+    "fake_calendars_as_large": 0.22,
+    "quarters_resampled_too": {
+     "value": -25926,
+     "low": -121337,
+     "high": 77993
+    }
+   },
+   "plus_sister_brands": {
+    "value": -14443,
+    "low": -99732,
+    "high": 70847,
+    "fake_calendars_as_large": 0.84,
+    "quarters_resampled_too": {
+     "value": -14443,
+     "low": -196465,
+     "high": 176715
+    }
+   }
+  }
+ },
+ "last_year_alone": {
+  "both": {
+   "deal_days_only": {
+    "value": 11766,
+    "low": -5723,
+    "high": 29255,
+    "fake_calendars_as_large": 0.28,
+    "quarters_resampled_too": {
+     "value": 11766,
+     "low": -78435,
+     "high": 41564
+    }
+   },
+   "plus_weeks_after": {
+    "value": -17666,
+    "low": -71761,
+    "high": 36429,
+    "fake_calendars_as_large": 0.56,
+    "quarters_resampled_too": {
+     "value": -17666,
+     "low": -230271,
+     "high": 101986
+    }
+   },
+   "plus_sel_va_2l": {
+    "value": -15379,
+    "low": -100360,
+    "high": 74769,
+    "fake_calendars_as_large": 0.78,
+    "quarters_resampled_too": {
+     "value": -15379,
+     "low": -279791,
+     "high": 176570
+    }
+   }
+  },
+  "bryza": {
+   "deal_days_only": {
+    "value": 18691,
+    "low": 10293,
+    "high": 28104,
+    "fake_calendars_as_large": 0.0,
+    "quarters_resampled_too": {
+     "value": 18691,
+     "low": -2821,
+     "high": 32098
+    }
+   },
+   "plus_weeks_after": {
+    "value": 12876,
+    "low": -12795,
+    "high": 38546,
+    "fake_calendars_as_large": 0.42,
+    "quarters_resampled_too": {
+     "value": 12876,
+     "low": -61603,
+     "high": 79510
+    }
+   },
+   "plus_sister_brands": {
+    "value": -468,
+    "low": -61819,
+    "high": 66365,
+    "fake_calendars_as_large": 0.9867,
+    "quarters_resampled_too": {
+     "value": -468,
+     "low": -173370,
+     "high": 162173
+    }
+   }
+  },
+  "monta": {
+   "deal_days_only": {
+    "value": 13746,
+    "low": 5552,
+    "high": 22980,
+    "fake_calendars_as_large": 0.0133,
+    "quarters_resampled_too": {
+     "value": 13746,
+     "low": -8233,
+     "high": 24344
+    }
+   },
+   "plus_weeks_after": {
+    "value": -13051,
+    "low": -38562,
+    "high": 12461,
+    "fake_calendars_as_large": 0.4133,
+    "quarters_resampled_too": {
+     "value": -13051,
+     "low": -71780,
+     "high": 45251
+    }
+   },
+   "plus_sister_brands": {
+    "value": -14911,
+    "low": -68292,
+    "high": 38470,
+    "fake_calendars_as_large": 0.6467,
+    "quarters_resampled_too": {
+     "value": -14911,
+     "low": -135795,
+     "high": 71475
+    }
+   }
+  },
+  "monta_minus_bryza": {
+   "deal_days_only": {
+    "value": -4945,
+    "low": -15411,
+    "high": 5521,
+    "fake_calendars_as_large": 0.4733,
+    "quarters_resampled_too": {
+     "value": -4945,
+     "low": -22979,
+     "high": 9518
+    }
+   },
+   "plus_weeks_after": {
+    "value": -25926,
+    "low": -61445,
+    "high": 9592,
+    "fake_calendars_as_large": 0.22,
+    "quarters_resampled_too": {
+     "value": -25926,
+     "low": -121337,
+     "high": 77993
+    }
+   },
+   "plus_sister_brands": {
+    "value": -14443,
+    "low": -99732,
+    "high": 70847,
+    "fake_calendars_as_large": 0.84,
+    "quarters_resampled_too": {
+     "value": -14443,
+     "low": -196465,
+     "high": 176715
+    }
+   }
+  },
+  "parts": {
+   "after": {
+    "value": -32612,
+    "low": -67651,
+    "high": 2427,
+    "fake_calendars_as_large": 0.12,
+    "quarters_resampled_too": {
+     "value": -32612,
+     "low": -101410,
+     "high": 65245
+    }
+   },
+   "other_5l_brand": {
+    "value": -17491,
+    "low": -52187,
+    "high": 17205,
+    "fake_calendars_as_large": 0.4267,
+    "quarters_resampled_too": {
+     "value": -17491,
+     "low": -157957,
+     "high": 38693
+    }
+   },
+   "sel_va_2l": {
+    "value": 2287,
+    "low": -46884,
+    "high": 54087,
+    "fake_calendars_as_large": 0.9467,
+    "quarters_resampled_too": {
+     "value": 2287,
+     "low": -115712,
+     "high": 153243
+    }
+   }
+  }
+ },
+ "halves": {
+  "before December 2016": {
+   "value": -20546,
+   "low": -65527,
+   "high": 24436,
+   "fake_calendars_as_large": 0.3833,
+   "quarters_resampled_too": {
+    "value": -20546,
+    "low": -119755,
+    "high": 45975
+   }
+  },
+  "from December 2016": {
+   "value": -22762,
+   "low": -88419,
+   "high": 44366,
+   "fake_calendars_as_large": 0.5333,
+   "quarters_resampled_too": {
+    "value": -22762,
+    "low": -159356,
+    "high": 129393
+   }
+  }
+ },
+ "customer_days_free": {
+  "bryza": {
+   "deal_days_last_year": 0.5055,
+   "deal_days_all_years": 0.3476,
+   "free_last_year": 0.0071,
+   "free_all_years": 0.0838,
+   "longest_break_last_year_days": 37
+  },
+  "monta": {
+   "deal_days_last_year": 0.369,
+   "deal_days_all_years": 0.2764,
+   "free_last_year": 0.0764,
+   "free_all_years": 0.1097,
+   "longest_break_last_year_days": 63
+  },
+  "either": {
+   "deal_days_last_year": 0.7463,
+   "deal_days_all_years": 0.533,
+   "free_last_year": 0.0,
+   "free_all_years": 0.0171,
+   "longest_break_last_year_days": 32
+  }
+ },
+ "quarters_resampled_too": {
+  "value": -11588,
+  "low": -95645,
+  "high": 52791
+ },
+ "one_year_test": {
+  "smallest_yearly_total_one_year_can_show": 44631,
+  "smallest_deal_day_gain_one_year_can_show": 15571,
+  "tries": 21,
+  "basis": "5% one-sided test, 80% power"
+ },
+ "other_references": {
+  "move_against_oujda": {
+   "value": -1460,
+   "low": -74466,
+   "high": 71545
+  },
+  "move_against_perlis": {
+   "value": -65993,
+   "low": -125755,
+   "high": -6232
+  },
+  "move_against_all_other_drinks": {
+   "value": -14880,
+   "low": -38760,
+   "high": 9000
+  },
+  "reading": "Next to other drinks, the 5L deals look better and the move worse. Other drinks sold less on deal days: either the deals ran in weak weeks, or they also take from other drinks. The data cannot separate the two."
+ },
+ "move_under_other_choices": {
+  "after-window 28 days": {
+   "value": -4443,
+   "low": -18462,
+   "high": 10465
+  },
+  "after-window 42 days": {
+   "value": 8890,
+   "low": -8390,
+   "high": 25444
+  },
+  "largest account out": {
+   "value": 3619,
+   "low": -12502,
+   "high": 18937
+  },
+  "sold-out lines out": {
+   "value": 8075,
+   "low": -8228,
+   "high": 23813
+  },
+  "missing invoices put back": {
+   "value": 4656,
+   "low": -13589,
+   "high": 23200
+  },
+  "before December 2016 only": {
+   "value": 10273,
+   "low": -5471,
+   "high": 26923
+  },
+  "after December 2016 only": {
+   "value": 11381,
+   "low": -22339,
+   "high": 44722
+  },
+  "customer level every 60 days": {
+   "value": 19208,
+   "low": -7206,
+   "high": 50373
+  }
+ },
+ "test1": "test1_5l_half_days in test1.json"
+}

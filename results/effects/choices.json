@@ -1,0 +1,336 @@
+{
+ "window": {
+  "best": {
+   "by_customer_week": 14,
+   "all_customers": 14
+  },
+  "rows": [
+   {
+    "choice": 0,
+    "by_customer_week": {
+     "root_mean_square_error": 211.7358200050258,
+     "gap_to_best_percent": 0.0004692201875547406,
+     "standard_error_percent": 0.06788090901579463,
+     "supported": true
+    },
+    "all_customers": {
+     "root_mean_square_error": 1137.4050774459547,
+     "gap_to_best_percent": 0.08909694076113482,
+     "standard_error_percent": 1.2680868645340226,
+     "supported": true
+    }
+   },
+   {
+    "choice": 14,
+    "by_customer_week": {
+     "root_mean_square_error": 211.73532325316805,
+     "gap_to_best_percent": 0.0,
+     "standard_error_percent": 0.0,
+     "supported": true
+    },
+    "all_customers": {
+     "root_mean_square_error": 1136.8987192190773,
+     "gap_to_best_percent": 0.0,
+     "standard_error_percent": 0.0,
+     "supported": true
+    }
+   },
+   {
+    "choice": 21,
+    "by_customer_week": {
+     "root_mean_square_error": 212.02584482617726,
+     "gap_to_best_percent": 0.27460782693155267,
+     "standard_error_percent": 0.0434289070137333,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1164.2244705940584,
+     "gap_to_best_percent": 4.8648384978270505,
+     "standard_error_percent": 0.7649301435592629,
+     "supported": false
+    }
+   },
+   {
+    "choice": 28,
+    "by_customer_week": {
+     "root_mean_square_error": 212.03648295060407,
+     "gap_to_best_percent": 0.2846703786623093,
+     "standard_error_percent": 0.03430063165986014,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1164.2660245669088,
+     "gap_to_best_percent": 4.872324388267762,
+     "standard_error_percent": 0.60446440246108,
+     "supported": false
+    }
+   },
+   {
+    "choice": 35,
+    "by_customer_week": {
+     "root_mean_square_error": 211.9021166808322,
+     "gap_to_best_percent": 0.1576110404622585,
+     "standard_error_percent": 0.07284681657096748,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1152.8084760844542,
+     "gap_to_best_percent": 2.8183825237309534,
+     "standard_error_percent": 1.3546982450316185,
+     "supported": false
+    }
+   },
+   {
+    "choice": 42,
+    "by_customer_week": {
+     "root_mean_square_error": 211.89095808052917,
+     "gap_to_best_percent": 0.14706287473420365,
+     "standard_error_percent": 0.05864139508942985,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1151.343146534564,
+     "gap_to_best_percent": 2.557164699777439,
+     "standard_error_percent": 1.122022522207711,
+     "supported": false
+    }
+   },
+   {
+    "choice": 49,
+    "by_customer_week": {
+     "root_mean_square_error": 211.9142104439365,
+     "gap_to_best_percent": 0.16904383788203026,
+     "standard_error_percent": 0.06384835229514484,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1154.0732836767738,
+     "gap_to_best_percent": 3.044121340633062,
+     "standard_error_percent": 1.2367759560545906,
+     "supported": false
+    }
+   },
+   {
+    "choice": 56,
+    "by_customer_week": {
+     "root_mean_square_error": 211.93508866389143,
+     "gap_to_best_percent": 0.188782526926444,
+     "standard_error_percent": 0.05103946300750989,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1153.9918695314466,
+     "gap_to_best_percent": 3.029583350232177,
+     "standard_error_percent": 0.8795683728598471,
+     "supported": false
+    }
+   }
+  ]
+ },
+ "level": {
+  "best": {
+   "by_customer_week": "customer only",
+   "all_customers": "customer x 60 days"
+  },
+  "rows": [
+   {
+    "choice": "customer only",
+    "by_customer_week": {
+     "root_mean_square_error": 207.70031106561265,
+     "gap_to_best_percent": 0.0,
+     "standard_error_percent": 0.0,
+     "supported": true
+    },
+    "all_customers": {
+     "root_mean_square_error": 1121.3829649665213,
+     "gap_to_best_percent": 3.4873664346287954,
+     "standard_error_percent": 4.980041265072182,
+     "supported": true
+    }
+   },
+   {
+    "choice": "customer x quarter",
+    "by_customer_week": {
+     "root_mean_square_error": 211.9021166808322,
+     "gap_to_best_percent": 4.086953114056053,
+     "standard_error_percent": 1.180955795822209,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1152.8084760844542,
+     "gap_to_best_percent": 9.368875855038524,
+     "standard_error_percent": 4.133223685924744,
+     "supported": false
+    }
+   },
+   {
+    "choice": "customer x month",
+    "by_customer_week": {
+     "root_mean_square_error": 232.2693268729713,
+     "gap_to_best_percent": 25.057409639565194,
+     "standard_error_percent": 2.5466037779119315,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1230.40319811309,
+     "gap_to_best_percent": 24.58745914706648,
+     "standard_error_percent": 4.7879837423454745,
+     "supported": false
+    }
+   },
+   {
+    "choice": "customer x 60 days",
+    "by_customer_week": {
+     "root_mean_square_error": 216.1734259906799,
+     "gap_to_best_percent": 8.32540389510158,
+     "standard_error_percent": 1.6559360632309716,
+     "supported": false
+    },
+    "all_customers": {
+     "root_mean_square_error": 1102.3265986275078,
+     "gap_to_best_percent": 0.0,
+     "standard_error_percent": 0.0,
+     "supported": true
+    }
+   }
+  ]
+ },
+ "days_between_5l_orders": {
+  "all_orders": {
+   "orders": 1686,
+   "p50": 7.0,
+   "p75": 15.0,
+   "p80": 21.0,
+   "p90": 33.5,
+   "share_within_35_days": 0.9258600237247924,
+   "share_within_28_days": 0.8902728351126927
+  },
+  "after_an_order_on_the_deal": {
+   "orders": 619,
+   "p50": 7.0,
+   "p75": 15.0,
+   "p80": 19.0,
+   "p90": 28.0,
+   "share_within_35_days": 0.9369951534733441,
+   "share_within_28_days": 0.9143780290791599
+  }
+ },
+ "week_by_week_mad_a_year": [
+  {
+   "week_after": 0,
+   "value": 23810.401012213042,
+   "low": 8324.521925767249,
+   "high": 40962.49066547483
+  },
+  {
+   "week_after": 1,
+   "value": 23608.938138476366,
+   "low": -4215.268842435111,
+   "high": 60728.532448464335
+  },
+  {
+   "week_after": 2,
+   "value": -33102.893746411486,
+   "low": -64289.99693767959,
+   "high": -8906.406149442075
+  },
+  {
+   "week_after": 3,
+   "value": 21245.884983305226,
+   "low": 2588.1314859616573,
+   "high": 41070.74543647948
+  },
+  {
+   "week_after": 4,
+   "value": -19950.428215514243,
+   "low": -42259.389982703484,
+   "high": -1167.5128996530384
+  },
+  {
+   "week_after": 5,
+   "value": -8684.655978472741,
+   "low": -20897.615142239927,
+   "high": 3585.672730328958
+  },
+  {
+   "week_after": 6,
+   "value": 19511.733053823424,
+   "low": 6962.833899497116,
+   "high": 33170.70739913246
+  },
+  {
+   "week_after": 7,
+   "value": -23571.672498118074,
+   "low": -35276.00283628215,
+   "high": -12841.413640985213
+  },
+  {
+   "week_after": 8,
+   "value": 7945.693470786847,
+   "low": -9171.025520275656,
+   "high": 25279.139534353842
+  }
+ ],
+ "running_total_mad_a_year": [
+  {
+   "weeks_counted": 0,
+   "value": 23810.401012213042,
+   "low": 8324.521925767249,
+   "high": 40962.49066547483
+  },
+  {
+   "weeks_counted": 1,
+   "value": 47419.33915068941,
+   "low": 22609.30040330815,
+   "high": 82133.05860012751
+  },
+  {
+   "weeks_counted": 2,
+   "value": 14316.445404277925,
+   "low": 830.7421077408308,
+   "high": 27713.133370923388
+  },
+  {
+   "weeks_counted": 3,
+   "value": 35562.33038758315,
+   "low": 17083.589789800655,
+   "high": 58989.96599934973
+  },
+  {
+   "weeks_counted": 4,
+   "value": 15611.902172068905,
+   "low": -808.2090194567934,
+   "high": 32922.58547623774
+  },
+  {
+   "weeks_counted": 5,
+   "value": 6927.246193596164,
+   "low": -9303.079945115313,
+   "high": 23207.197221789087
+  },
+  {
+   "weeks_counted": 6,
+   "value": 26438.979247419586,
+   "low": 2979.7676180151193,
+   "high": 48457.78558670212
+  },
+  {
+   "weeks_counted": 7,
+   "value": 2867.3067493015114,
+   "low": -17154.5417314712,
+   "high": 20668.67294485771
+  },
+  {
+   "weeks_counted": 8,
+   "value": 10813.000220088357,
+   "low": -14316.712158122424,
+   "high": 34574.6139712273
+  }
+ ],
+ "poisson_deal_day_effect_percent": {
+  "BRZ_500": 28.934601615688216,
+  "MNT_500": 26.540975462201445
+ },
+ "days_with_no_5l_sale": 0.9344794282402936,
+ "days_below_zero": 0
+}

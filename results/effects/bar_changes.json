@@ -1,0 +1,513 @@
+{
+ "december_2016": {
+  "eras": [
+   {
+    "product": "Bryza 5L",
+    "era": "before",
+    "bar_bottles": 10,
+    "usual_order_bottles": 10.0,
+    "usual_order_all_orders_bottles": 18.0,
+    "bar_over_usual": 1.0,
+    "bar_over_usual_all_orders": 0.5556,
+    "off_orders_already_at_bar": 0.873,
+    "orders_off": 441,
+    "orders_live": 191,
+    "accounts": 23,
+    "happen_anyway": {
+     "value": 0.802,
+     "low": 0.684,
+     "high": 0.909
+    },
+    "sales_lift": {
+     "value": 0.719,
+     "low": 0.363,
+     "high": 1.228
+    }
+   },
+   {
+    "product": "Bryza 5L",
+    "era": "after",
+    "bar_bottles": 20,
+    "usual_order_bottles": 15.0,
+    "usual_order_all_orders_bottles": 16.0,
+    "bar_over_usual": 1.3333,
+    "bar_over_usual_all_orders": 1.25,
+    "off_orders_already_at_bar": 0.4874,
+    "orders_off": 199,
+    "orders_live": 224,
+    "accounts": 23,
+    "happen_anyway": {
+     "value": 0.477,
+     "low": 0.331,
+     "high": 0.589
+    },
+    "sales_lift": {
+     "value": 0.684,
+     "low": 0.319,
+     "high": 1.469
+    }
+   },
+   {
+    "product": "Monta 5L",
+    "era": "before",
+    "bar_bottles": 10,
+    "usual_order_bottles": 10.0,
+    "usual_order_all_orders_bottles": 20.0,
+    "bar_over_usual": 1.0,
+    "bar_over_usual_all_orders": 0.5,
+    "off_orders_already_at_bar": 0.8601,
+    "orders_off": 479,
+    "orders_live": 164,
+    "accounts": 23,
+    "happen_anyway": {
+     "value": 0.801,
+     "low": 0.631,
+     "high": 0.969
+    },
+    "sales_lift": {
+     "value": 0.547,
+     "low": 0.165,
+     "high": 1.188
+    }
+   },
+   {
+    "product": "Monta 5L",
+    "era": "after",
+    "bar_bottles": 22,
+    "usual_order_bottles": 12.0,
+    "usual_order_all_orders_bottles": 20.0,
+    "bar_over_usual": 1.8333,
+    "bar_over_usual_all_orders": 1.1,
+    "off_orders_already_at_bar": 0.1054,
+    "orders_off": 294,
+    "orders_live": 162,
+    "accounts": 23,
+    "happen_anyway": {
+     "value": 0.147,
+     "low": 0.067,
+     "high": 0.223
+    },
+    "sales_lift": {
+     "value": 0.513,
+     "low": 0.199,
+     "high": 1.095
+    }
+   },
+   {
+    "product": "Perlis 1L",
+    "era": "before",
+    "bar_bottles": 60,
+    "usual_order_bottles": 18.0,
+    "usual_order_all_orders_bottles": 24.0,
+    "bar_over_usual": 3.3333,
+    "bar_over_usual_all_orders": 2.5,
+    "off_orders_already_at_bar": 0.1353,
+    "orders_off": 133,
+    "orders_live": 140,
+    "accounts": 23,
+    "happen_anyway": {
+     "value": 0.289,
+     "low": 0.13,
+     "high": 0.485
+    },
+    "sales_lift": {
+     "value": 1.075,
+     "low": 0.465,
+     "high": 2.16
+    }
+   },
+   {
+    "product": "Perlis 1L",
+    "era": "after",
+    "bar_bottles": 60,
+    "usual_order_bottles": 12.0,
+    "usual_order_all_orders_bottles": 12.0,
+    "bar_over_usual": 5.0,
+    "bar_over_usual_all_orders": 5.0,
+    "off_orders_already_at_bar": 0.0629,
+    "orders_off": 334,
+    "orders_live": 109,
+    "accounts": 23,
+    "happen_anyway": {
+     "value": 0.162,
+     "low": 0.066,
+     "high": 0.26
+    },
+    "sales_lift": {
+     "value": 1.369,
+     "low": 0.834,
+     "high": 1.973
+    }
+   }
+  ],
+  "change": {
+   "Bryza 5L": {
+    "happen_anyway": {
+     "value": -0.325,
+     "low": -0.477,
+     "high": -0.203
+    },
+    "sales_lift": {
+     "value": -0.035,
+     "low": -0.443,
+     "high": 0.499
+    }
+   },
+   "Bryza 5L minus Perlis 1L": {
+    "happen_anyway": {
+     "value": -0.198,
+     "low": -0.428,
+     "high": 0.003
+    },
+    "sales_lift": {
+     "value": -0.329,
+     "low": -1.039,
+     "high": 0.862
+    }
+   },
+   "Monta 5L": {
+    "happen_anyway": {
+     "value": -0.654,
+     "low": -0.782,
+     "high": -0.527
+    },
+    "sales_lift": {
+     "value": -0.034,
+     "low": -0.287,
+     "high": 0.175
+    }
+   },
+   "Monta 5L minus Perlis 1L": {
+    "happen_anyway": {
+     "value": -0.527,
+     "low": -0.753,
+     "high": -0.291
+    },
+    "sales_lift": {
+     "value": -0.327,
+     "low": -1.133,
+     "high": 0.698
+    }
+   },
+   "Perlis 1L": {
+    "happen_anyway": {
+     "value": -0.127,
+     "low": -0.318,
+     "high": 0.056
+    },
+    "sales_lift": {
+     "value": 0.293,
+     "low": -0.7,
+     "high": 1.039
+    }
+   }
+  }
+ },
+ "placebo_fake_date_1_march_2016": {
+  "Bryza 5L": {
+   "happen_anyway": {
+    "value": -0.077,
+    "low": -0.268,
+    "high": 0.125
+   },
+   "sales_lift": {
+    "value": -0.079,
+    "low": -0.856,
+    "high": 0.43
+   }
+  },
+  "Bryza 5L minus Perlis 1L": {
+   "happen_anyway": {
+    "value": -0.143,
+    "low": -0.435,
+    "high": 0.146
+   },
+   "sales_lift": {
+    "value": 0.557,
+    "low": -0.551,
+    "high": 1.776
+   }
+  },
+  "Monta 5L": {
+   "happen_anyway": {
+    "value": 0.218,
+    "low": 0.057,
+    "high": 0.417
+   },
+   "sales_lift": {
+    "value": -0.293,
+    "low": -0.919,
+    "high": 0.068
+   }
+  },
+  "Monta 5L minus Perlis 1L": {
+   "happen_anyway": {
+    "value": 0.152,
+    "low": -0.076,
+    "high": 0.411
+   },
+   "sales_lift": {
+    "value": 0.343,
+    "low": -0.691,
+    "high": 1.465
+   }
+  },
+  "Perlis 1L": {
+   "happen_anyway": {
+    "value": 0.066,
+    "low": -0.14,
+    "high": 0.271
+   },
+   "sales_lift": {
+    "value": -0.636,
+    "low": -1.823,
+    "high": 0.257
+   }
+  }
+ },
+ "discount_the_doubling_saves_a_year": {
+  "BRZ_500": 453,
+  "MNT_500": 704
+ },
+ "year_after_a_raise": [
+  {
+   "product": "BRZ_500",
+   "market": "Mohammedia wholesalers",
+   "accounts": 23,
+   "bar_before": 10,
+   "bar_after": 20,
+   "start": "2016-12-05",
+   "end": "2017-11-30",
+   "sales_before": 80672,
+   "sales_after": 73977,
+   "change_own_past": {
+    "value": -0.083,
+    "low": -0.218,
+    "high": 0.069
+   },
+   "change_vs_other_products": {
+    "value": -0.206,
+    "low": -0.328,
+    "high": -0.04
+   }
+  },
+  {
+   "product": "MNT_500",
+   "market": "Mohammedia wholesalers",
+   "accounts": 23,
+   "bar_before": 10,
+   "bar_after": 22,
+   "start": "2016-12-05",
+   "end": "2017-11-30",
+   "sales_before": 89144,
+   "sales_after": 79525,
+   "change_own_past": {
+    "value": -0.108,
+    "low": -0.249,
+    "high": 0.019
+   },
+   "change_vs_other_products": {
+    "value": -0.227,
+    "low": -0.366,
+    "high": -0.056
+   }
+  },
+  {
+   "product": "BRZ_500",
+   "market": "Direct accounts",
+   "accounts": 30,
+   "bar_before": 12,
+   "bar_after": 20,
+   "start": "2017-07-24",
+   "end": "2018-02-28",
+   "sales_before": 35916,
+   "sales_after": 39478,
+   "change_own_past": {
+    "value": 0.099,
+    "low": -0.203,
+    "high": 0.448
+   },
+   "change_vs_other_products": {
+    "value": 0.186,
+    "low": -0.166,
+    "high": 0.675
+   }
+  },
+  {
+   "product": "MNT_500",
+   "market": "Direct accounts",
+   "accounts": 30,
+   "bar_before": 12,
+   "bar_after": 16,
+   "start": "2017-07-25",
+   "end": "2018-02-28",
+   "sales_before": 52521,
+   "sales_after": 56848,
+   "change_own_past": {
+    "value": 0.082,
+    "low": -0.194,
+    "high": 0.388
+   },
+   "change_vs_other_products": {
+    "value": 0.164,
+    "low": -0.213,
+    "high": 0.66
+   }
+  },
+  {
+   "product": "BRZ_500",
+   "market": "Oujda wholesalers",
+   "accounts": 4,
+   "bar_before": 10,
+   "bar_after": 20,
+   "start": "2016-09-27",
+   "end": "2017-05-31",
+   "sales_before": 29484,
+   "sales_after": 18233,
+   "change_own_past": {
+    "value": -0.382,
+    "low": -0.787,
+    "high": -0.292
+   },
+   "change_vs_other_products": {
+    "value": -0.182,
+    "low": -0.707,
+    "high": -0.138
+   }
+  },
+  {
+   "product": "MNT_500",
+   "market": "Oujda wholesalers",
+   "accounts": 4,
+   "bar_before": 10,
+   "bar_after": 20,
+   "start": "2016-09-27",
+   "end": "2017-05-31",
+   "sales_before": 12399,
+   "sales_after": 4408,
+   "change_own_past": {
+    "value": -0.644,
+    "low": -0.998,
+    "high": -0.634
+   },
+   "change_vs_other_products": {
+    "value": -0.53,
+    "low": -0.998,
+    "high": -0.453
+   }
+  }
+ ],
+ "placebo_sd_log": {
+  "own_past": 0.2868,
+  "vs_other_products": 0.2787,
+  "cases": 27
+ },
+ "one_year_earlier_with_no_raise": {
+  "yearly_mad": {
+   "own_past": {
+    "value": -9054,
+    "low": -37165,
+    "high": 24949
+   },
+   "vs_other_drinks": {
+    "value": -92092,
+    "low": -152088,
+    "high": -24154
+   }
+  },
+  "rows": [
+   {
+    "product": "BRZ_500",
+    "market": "Mohammedia wholesalers",
+    "accounts": 23,
+    "bar_before": 10,
+    "bar_after": 20,
+    "start": "2016-01-05",
+    "end": "2016-11-30",
+    "sales_before": 77767,
+    "sales_after": 74456,
+    "change_own_past": {
+     "value": -0.043,
+     "low": -0.152,
+     "high": 0.099
+    },
+    "change_vs_other_products": {
+     "value": -0.252,
+     "low": -0.383,
+     "high": -0.068
+    }
+   },
+   {
+    "product": "MNT_500",
+    "market": "Mohammedia wholesalers",
+    "accounts": 23,
+    "bar_before": 10,
+    "bar_after": 22,
+    "start": "2016-01-05",
+    "end": "2016-11-30",
+    "sales_before": 69992,
+    "sales_after": 82495,
+    "change_own_past": {
+     "value": 0.179,
+     "low": 0.025,
+     "high": 0.394
+    },
+    "change_vs_other_products": {
+     "value": -0.079,
+     "low": -0.195,
+     "high": 0.094
+    }
+   },
+   {
+    "product": "BRZ_500",
+    "market": "Direct accounts",
+    "accounts": 30,
+    "bar_before": 12,
+    "bar_after": 20,
+    "start": "2016-07-24",
+    "end": "2017-02-28",
+    "sales_before": 47775,
+    "sales_after": 35916,
+    "change_own_past": {
+     "value": -0.248,
+     "low": -0.402,
+     "high": -0.034
+    },
+    "change_vs_other_products": {
+     "value": -0.501,
+     "low": -0.74,
+     "high": 0.006
+    }
+   },
+   {
+    "product": "MNT_500",
+    "market": "Direct accounts",
+    "accounts": 30,
+    "bar_before": 12,
+    "bar_after": 16,
+    "start": "2016-07-25",
+    "end": "2017-02-28",
+    "sales_before": 66421,
+    "sales_after": 52521,
+    "change_own_past": {
+     "value": -0.209,
+     "low": -0.405,
+     "high": 0.102
+    },
+    "change_vs_other_products": {
+     "value": -0.476,
+     "low": -0.748,
+     "high": 0.117
+    }
+   }
+  ]
+ },
+ "reading": "Cannot tell, in either direction. The same calculation in a period with no raise also gives a drop.",
+ "notes": [
+  "Happen-anyway falls partly by construction: fewer full-price orders reach a higher bar.",
+  "Usual order = the middle customer's own median on deal-free days. All-orders medians lean to a few frequent big buyers; they are reported too.",
+  "Perlis 1L is a weak reference: its bar stayed at 60 to 66 bottles on its own deals, but only 12 such lines follow December 2016 and other deals had lower bars.",
+  "Oujda doubled its 5L bar on 27 September 2016. Only 4 customers: its ranges are fragile.",
+  "Direct Monta is not a clean raise: 20 bottles from 25 July to 12 September 2017, then 16 bottles at 11%, plus a 10-bottle tier at 9% from 26 September. Direct Bryza had offers at 16 and 18 bottles between March and July 2017."
+ ]
+}

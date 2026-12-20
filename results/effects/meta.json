@@ -1,0 +1,68 @@
+{
+ "sample": false,
+ "period": {
+  "from": "2017-03-01",
+  "to": "2018-02-28"
+ },
+ "segments": [
+  {
+   "id": "direct",
+   "label": "Direct accounts"
+  },
+  {
+   "id": "wholesale",
+   "label": "Wholesalers"
+  },
+  {
+   "id": "key_account",
+   "label": "Largest account"
+  }
+ ],
+ "brands": [
+  {
+   "id": "selva",
+   "label": "Sel Va"
+  },
+  {
+   "id": "monta",
+   "label": "Monta"
+  },
+  {
+   "id": "bryza",
+   "label": "Bryza"
+  },
+  {
+   "id": "perlis",
+   "label": "Perlis"
+  },
+  {
+   "id": "vivra",
+   "label": "Vivra"
+  },
+  {
+   "id": "zesta",
+   "label": "Zesta"
+  }
+ ],
+ "promo_types": [
+  {
+   "id": "single_free",
+   "label": "Single product, free units"
+  },
+  {
+   "id": "single_pct",
+   "label": "Single product, % off"
+  },
+  {
+   "id": "basket_free",
+   "label": "Basket, free units"
+  },
+  {
+   "id": "basket_pct",
+   "label": "Basket, % off"
+  }
+ ],
+ "lead_deal_id": "wholesale-5l",
+ "net_sales_year": 3871222,
+ "spend_year": 409236
+}

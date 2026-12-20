@@ -1,0 +1,893 @@
+{
+ "base": {
+  "accounts_in_last_year": 13,
+  "water_sales_of_them": 1076976,
+  "accounts_ever": 16,
+  "water_sales_of_all_ever": 1157731
+ },
+ "basket_start": {
+  "basket_orders_first_month_of_data": 8,
+  "accounts_ever": 16,
+  "accounts_with_no_before": 4,
+  "accounts_with_a_visible_start": 12,
+  "reference_accounts": 14,
+  "share_of_last_year_sales_with_no_before": 0.3203,
+  "net_sales": {
+   "6 months": {
+    "own_past": {
+     "value": 3.546,
+     "low": 1.301,
+     "high": 7.22,
+     "resampling_only": {
+      "value": 3.546,
+      "low": 1.301,
+      "high": 7.22
+     },
+     "fake_dates": {
+      "mean": 0.0411,
+      "sd_log": 0.2862,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 2.701,
+     "low": 0.522,
+     "high": 6.43,
+     "resampling_only": {
+      "value": 2.701,
+      "low": 0.522,
+      "high": 6.43
+     },
+     "fake_dates": {
+      "mean": -0.0313,
+      "sd_log": 0.3048,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "12 months": {
+    "own_past": {
+     "value": 2.404,
+     "low": 0.853,
+     "high": 5.485,
+     "resampling_only": {
+      "value": 2.404,
+      "low": 0.853,
+      "high": 5.485
+     },
+     "fake_dates": {
+      "mean": 0.1896,
+      "sd_log": 0.2206,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 1.872,
+     "low": 0.271,
+     "high": 4.713,
+     "resampling_only": {
+      "value": 1.872,
+      "low": 0.271,
+      "high": 4.713
+     },
+     "fake_dates": {
+      "mean": 0.1635,
+      "sd_log": 0.2077,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "6 months, first order counted": {
+    "own_past": {
+     "value": 5.344,
+     "low": 3.0123,
+     "high": 9.777,
+     "resampling_only": {
+      "value": 5.344,
+      "low": 3.013,
+      "high": 9.777
+     },
+     "fake_dates": {
+      "mean": 0.0738,
+      "sd_log": 0.2785,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 4.07,
+     "low": 1.648,
+     "high": 8.695,
+     "resampling_only": {
+      "value": 4.07,
+      "low": 1.648,
+      "high": 8.695
+     },
+     "fake_dates": {
+      "mean": -0.0187,
+      "sd_log": 0.3024,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "6 months, regular users only": {
+    "own_past": {
+     "value": 6.061,
+     "low": 3.018,
+     "high": 12.722,
+     "resampling_only": {
+      "value": 6.061,
+      "low": 3.018,
+      "high": 12.722
+     },
+     "fake_dates": {
+      "mean": 0.0285,
+      "sd_log": 0.3321,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 4.755,
+     "low": 1.503,
+     "high": 12.905,
+     "resampling_only": {
+      "value": 4.755,
+      "low": 1.503,
+      "high": 12.905
+     },
+     "fake_dates": {
+      "mean": -0.0299,
+      "sd_log": 0.3526,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "accounts that began when the minimum was cut on 27 April 2015": {
+    "accounts": 5,
+    "own_past": {
+     "value": 2.603,
+     "low": -0.0747,
+     "high": 13.0289,
+     "resampling_only": {
+      "value": 2.603,
+      "low": 0.811,
+      "high": 9.461
+     },
+     "fake_dates": {
+      "mean": 0.1191,
+      "sd_log": 0.8264,
+      "share_as_large": 0.02
+     }
+    },
+    "vs_other_accounts": {
+     "value": 1.332,
+     "low": -0.4769,
+     "high": 9.3971,
+     "resampling_only": {
+      "value": 1.332,
+      "low": -0.163,
+      "high": 6.039
+     },
+     "fake_dates": {
+      "mean": 0.0511,
+      "sd_log": 0.9087,
+      "share_as_large": 0.5567
+     }
+    }
+   },
+   "6 months, largest account left out": {
+    "accounts": 11,
+    "own_past": {
+     "value": 3.536,
+     "low": 1.169,
+     "high": 7.655,
+     "resampling_only": {
+      "value": 3.536,
+      "low": 1.169,
+      "high": 7.655
+     },
+     "fake_dates": {
+      "mean": 0.0189,
+      "sd_log": 0.3835,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 2.605,
+     "low": 0.485,
+     "high": 6.558,
+     "resampling_only": {
+      "value": 2.605,
+      "low": 0.485,
+      "high": 6.558
+     },
+     "fake_dates": {
+      "mean": -0.0223,
+      "sd_log": 0.4139,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "6 months, began in 2015": {
+    "accounts": 8,
+    "own_past": {
+     "value": 2.692,
+     "low": 1.163,
+     "high": 7.452,
+     "resampling_only": {
+      "value": 2.692,
+      "low": 1.163,
+      "high": 7.452
+     },
+     "fake_dates": {
+      "mean": 0.1142,
+      "sd_log": 0.3209,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 1.564,
+     "low": 0.042,
+     "high": 5.856,
+     "resampling_only": {
+      "value": 1.564,
+      "low": 0.042,
+      "high": 5.856
+     },
+     "fake_dates": {
+      "mean": 0.011,
+      "sd_log": 0.3521,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "6 months, began later": {
+    "accounts": 4,
+    "own_past": {
+     "value": 4.693,
+     "low": 0.115,
+     "high": 15.3391,
+     "resampling_only": {
+      "value": 4.693,
+      "low": 0.115,
+      "high": 12.636
+     },
+     "fake_dates": {
+      "mean": -0.2901,
+      "sd_log": 0.6409,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 5.032,
+     "low": -0.084,
+     "high": 12.7218,
+     "resampling_only": {
+      "value": 5.032,
+      "low": -0.084,
+      "high": 11.691
+     },
+     "fake_dates": {
+      "mean": -0.2717,
+      "sd_log": 0.4996,
+      "share_as_large": 0.0
+     }
+    }
+   }
+  },
+  "same_months_a_year_before": {
+   "accounts": 4,
+   "note": "Only these accounts have a full year before. Fragile.",
+   "6 months": {
+    "vs_year_before": {
+     "value": 2.078,
+     "low": 0.501,
+     "high": 16.739
+    },
+    "vs_other_accounts": {
+     "value": 1.86,
+     "low": 0.023,
+     "high": 14.336
+    }
+   },
+   "12 months": {
+    "vs_year_before": {
+     "value": 2.849,
+     "low": 0.542,
+     "high": 13.666
+    },
+    "vs_other_accounts": {
+     "value": 2.616,
+     "low": 0.352,
+     "high": 11.569
+    }
+   }
+  },
+  "products_outside_the_basket": {
+   "own_past": {
+    "value": 0.172,
+    "low": -0.305,
+    "high": 1.106
+   },
+   "vs_other_accounts": {
+    "value": -0.079,
+    "low": -0.559,
+    "high": 0.738
+   },
+   "water_compared_with_them": {
+    "value": 2.88,
+    "low": 0.762,
+    "high": 7.322
+   }
+  },
+  "mad_in_the_6_months_after": {
+   "own_past": {
+    "value": 252290,
+    "low": 104748,
+    "high": 427123
+   },
+   "vs_other_accounts": {
+    "value": 236054,
+    "low": 75011,
+    "high": 413413
+   }
+  },
+  "list_value": {
+   "6 months": {
+    "own_past": {
+     "value": 3.717,
+     "low": 1.394,
+     "high": 7.687,
+     "resampling_only": {
+      "value": 3.717,
+      "low": 1.394,
+      "high": 7.687
+     },
+     "fake_dates": {
+      "mean": 0.0453,
+      "sd_log": 0.2739,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 2.817,
+     "low": 0.559,
+     "high": 6.869,
+     "resampling_only": {
+      "value": 2.817,
+      "low": 0.559,
+      "high": 6.869
+     },
+     "fake_dates": {
+      "mean": -0.0357,
+      "sd_log": 0.2929,
+      "share_as_large": 0.0
+     }
+    }
+   },
+   "12 months": {
+    "own_past": {
+     "value": 2.531,
+     "low": 0.877,
+     "high": 5.824,
+     "resampling_only": {
+      "value": 2.531,
+      "low": 0.877,
+      "high": 5.824
+     },
+     "fake_dates": {
+      "mean": 0.188,
+      "sd_log": 0.23,
+      "share_as_large": 0.0
+     }
+    },
+    "vs_other_accounts": {
+     "value": 1.956,
+     "low": 0.231,
+     "high": 4.871,
+     "resampling_only": {
+      "value": 1.956,
+      "low": 0.231,
+      "high": 4.871
+     },
+     "fake_dates": {
+      "mean": 0.1608,
+      "sd_log": 0.216,
+      "share_as_large": 0.0
+     }
+    }
+   }
+  },
+  "already_rising_before": {
+   "days_each_side": 59,
+   "own_past": {
+    "value": 0.304,
+    "low": -0.577,
+    "high": 2.693
+   },
+   "vs_other_accounts": {
+    "value": 0.185,
+    "low": -0.632,
+    "high": 2.32
+   }
+  },
+  "same_test_on_accounts_without_the_basket": {
+   "accounts": 14,
+   "growth_after_first_large_order": 0.5442,
+   "gap_days": 30
+  }
+ },
+ "condition_2": {
+  "as_written_threshold": 0.031,
+  "checked_threshold": {
+   "value": 0.0331,
+   "low": 0.0181,
+   "high": 0.0488
+  },
+  "on_list_value": "above",
+  "on_list_value_against_0_031": "above",
+  "on_net_sales_against_zero": "above",
+  "note": "3.1% applies to volume or list value. Net sales already contain the discount, so there the break-even is 0%.",
+  "result_as_written": "Above: the basket pays, do not touch it. The set-windows move fails condition 2.",
+  "trust": "Low. The basket was already there in January 2015, so it has no start in the data. The test uses each account's first basket order, and the account chose that date. A basket order is a large water order by definition, so part of the rise is automatic. Read it as: no support for cutting the basket, not as the size of its effect."
+ },
+ "wholesale_small_formats_start": {
+  "share_of_value_on_deal": {
+   "H1 2016": 0.8136,
+   "H2 2016": 0.9035,
+   "2017": 0.8812
+  },
+  "6 months": {
+   "window_days": 182,
+   "vs_year_before": {
+    "value": 0.109,
+    "low": -0.024,
+    "high": 0.364,
+    "fake_dates": {
+     "tried": 17,
+     "lowest": -0.086,
+     "highest": 0.4512,
+     "sd_log": 0.1495
+    }
+   },
+   "vs_reference": {
+    "value": 0.16,
+    "low": 0.018,
+    "high": 0.416,
+    "fake_dates": {
+     "tried": 17,
+     "lowest": -0.0301,
+     "highest": 0.4586,
+     "sd_log": 0.1308
+    }
+   }
+  },
+  "12 months": {
+   "window_days": 365,
+   "vs_year_before": {
+    "value": 0.176,
+    "low": 0.07,
+    "high": 0.35,
+    "fake_dates": {
+     "tried": 4,
+     "lowest": 0.0936,
+     "highest": 0.1348,
+     "sd_log": 0.0146
+    }
+   },
+   "vs_reference": {
+    "value": 0.238,
+    "low": 0.121,
+    "high": 0.416,
+    "fake_dates": {
+     "tried": 4,
+     "lowest": 0.1096,
+     "highest": 0.1645,
+     "sd_log": 0.0174
+    }
+   }
+  },
+  "verdict": "Cannot tell. The deals had already spread before this date, and fake dates give rises nearly as large or larger."
+ },
+ "no_visible_start": {
+  "direct-vivra-33 and wholesale-vivra-33": "On a deal from the first bottle sold: no before.",
+  "direct-bryza-5l and direct-monta-5l": "On a deal since January 2015: no before.",
+  "direct-monta-small, direct-selva-small, direct-selva-2l": "The codes change, but these drinks were already on one deal or another from January 2015: no clean start."
+ },
+ "deal_dependence": {
+  "change": {
+   "direct": {
+    "points_2015H1_to_2017H1": {
+     "value": 0.013,
+     "low": -0.02,
+     "high": 0.06
+    },
+    "same_accounts_only": 0.0136,
+    "accounts_in_both": 28
+   },
+   "wholesale": {
+    "points_2015H1_to_2017H1": {
+     "value": 0.237,
+     "low": 0.099,
+     "high": 0.36
+    },
+    "same_accounts_only": 0.2392,
+    "accounts_in_both": 28
+   }
+  },
+  "direct": {
+   "2015 H1": {
+    "share_of_value": 0.9306,
+    "median_account": 0.8861
+   },
+   "2015 H2": {
+    "share_of_value": 0.9375,
+    "median_account": 0.8851
+   },
+   "2016 H1": {
+    "share_of_value": 0.9306,
+    "median_account": 0.9
+   },
+   "2016 H2": {
+    "share_of_value": 0.9534,
+    "median_account": 0.9392
+   },
+   "2017 H1": {
+    "share_of_value": 0.9436,
+    "median_account": 0.9112
+   },
+   "2017 H2": {
+    "share_of_value": 0.9293,
+    "median_account": 0.8977
+   },
+   "2018 H1": {
+    "share_of_value": 0.9291,
+    "median_account": 0.9073
+   }
+  },
+  "wholesale": {
+   "2015 H1": {
+    "share_of_value": 0.4206,
+    "median_account": 0.3066
+   },
+   "2015 H2": {
+    "share_of_value": 0.4565,
+    "median_account": 0.3017
+   },
+   "2016 H1": {
+    "share_of_value": 0.5734,
+    "median_account": 0.4381
+   },
+   "2016 H2": {
+    "share_of_value": 0.6662,
+    "median_account": 0.579
+   },
+   "2017 H1": {
+    "share_of_value": 0.6572,
+    "median_account": 0.5432
+   },
+   "2017 H2": {
+    "share_of_value": 0.6474,
+    "median_account": 0.6185
+   },
+   "2018 H1": {
+    "share_of_value": 0.6757,
+    "median_account": 0.6074
+   }
+  }
+ },
+ "waiting_before_a_deal": {
+  "deals_with_pauses": {
+   "BRZ_500": {
+    "value": -0.113,
+    "low": -0.3808,
+    "high": 0.1548,
+    "fake_dates_as_large": 0.4767
+   },
+   "MNT_500": {
+    "value": 0.079,
+    "low": -0.1602,
+    "high": 0.3182,
+    "fake_dates_as_large": 0.6133
+   },
+   "SLV_200": {
+    "value": -0.12,
+    "low": -0.2732,
+    "high": 0.0332,
+    "fake_dates_as_large": 0.22
+   },
+   "PRL_100": {
+    "value": -0.094,
+    "low": -0.7325,
+    "high": 0.5445,
+    "fake_dates_as_large": 0.79
+   }
+  },
+  "basket": "Never paused: the longest time between two basket orders in the market is 13 days. Waiting for it cannot be measured."
+ },
+ "schedule_13_accounts": {
+  "accounts": 13,
+  "best_block_weeks": 2,
+  "table": [
+   {
+    "block_weeks": 2,
+    "weeks": 8,
+    "smallest_change_mad_weighted": 0.9063,
+    "smallest_change_each_account_equal": 0.9669
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 16,
+    "smallest_change_mad_weighted": 0.617,
+    "smallest_change_each_account_equal": 0.6955
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 24,
+    "smallest_change_mad_weighted": 0.4721,
+    "smallest_change_each_account_equal": 0.6609
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 52,
+    "smallest_change_mad_weighted": 0.2955,
+    "smallest_change_each_account_equal": 0.4556
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 104,
+    "smallest_change_mad_weighted": 0.2076,
+    "smallest_change_each_account_equal": 0.2385
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 8,
+    "smallest_change_mad_weighted": 0.8697,
+    "smallest_change_each_account_equal": 0.9631
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 16,
+    "smallest_change_mad_weighted": 0.6322,
+    "smallest_change_each_account_equal": 0.6993
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 24,
+    "smallest_change_mad_weighted": 0.495,
+    "smallest_change_each_account_equal": 0.631
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 52,
+    "smallest_change_mad_weighted": 0.3431,
+    "smallest_change_each_account_equal": 0.4502
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 104,
+    "smallest_change_mad_weighted": 0.2083,
+    "smallest_change_each_account_equal": 0.2535
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 16,
+    "smallest_change_mad_weighted": 0.7984,
+    "smallest_change_each_account_equal": 0.7726
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 24,
+    "smallest_change_mad_weighted": 0.636,
+    "smallest_change_each_account_equal": 0.6358
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 52,
+    "smallest_change_mad_weighted": 0.3776,
+    "smallest_change_each_account_equal": 0.4848
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 104,
+    "smallest_change_mad_weighted": 0.257,
+    "smallest_change_each_account_equal": 0.302
+   }
+  ],
+  "weeks_needed": {
+   "5%": {
+    "weeks_mad_weighted": 1793,
+    "weeks_each_account_equal": 2367
+   },
+   "10%": {
+    "weeks_mad_weighted": 449,
+    "weeks_each_account_equal": 592
+   },
+   "20%": {
+    "weeks_mad_weighted": 113,
+    "weeks_each_account_equal": 148
+   }
+  },
+  "basis": "5% one-sided test, 80% power; no carry-over between blocks, so real tests need longer"
+ },
+ "schedule_all_30_accounts": {
+  "accounts": 30,
+  "best_block_weeks": 2,
+  "table": [
+   {
+    "block_weeks": 2,
+    "weeks": 8,
+    "smallest_change_mad_weighted": 0.7046,
+    "smallest_change_each_account_equal": 0.599
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 16,
+    "smallest_change_mad_weighted": 0.4666,
+    "smallest_change_each_account_equal": 0.4688
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 24,
+    "smallest_change_mad_weighted": 0.3873,
+    "smallest_change_each_account_equal": 0.3608
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 52,
+    "smallest_change_mad_weighted": 0.2605,
+    "smallest_change_each_account_equal": 0.2637
+   },
+   {
+    "block_weeks": 2,
+    "weeks": 104,
+    "smallest_change_mad_weighted": 0.164,
+    "smallest_change_each_account_equal": 0.1531
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 8,
+    "smallest_change_mad_weighted": 0.735,
+    "smallest_change_each_account_equal": 0.5918
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 16,
+    "smallest_change_mad_weighted": 0.5014,
+    "smallest_change_each_account_equal": 0.4489
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 24,
+    "smallest_change_mad_weighted": 0.3874,
+    "smallest_change_each_account_equal": 0.3867
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 52,
+    "smallest_change_mad_weighted": 0.2753,
+    "smallest_change_each_account_equal": 0.2586
+   },
+   {
+    "block_weeks": 4,
+    "weeks": 104,
+    "smallest_change_mad_weighted": 0.1806,
+    "smallest_change_each_account_equal": 0.1518
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 16,
+    "smallest_change_mad_weighted": 0.6287,
+    "smallest_change_each_account_equal": 0.5111
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 24,
+    "smallest_change_mad_weighted": 0.4783,
+    "smallest_change_each_account_equal": 0.3952
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 52,
+    "smallest_change_mad_weighted": 0.2913,
+    "smallest_change_each_account_equal": 0.2692
+   },
+   {
+    "block_weeks": 8,
+    "weeks": 104,
+    "smallest_change_mad_weighted": 0.2253,
+    "smallest_change_each_account_equal": 0.1694
+   }
+  ],
+  "weeks_needed": {
+   "5%": {
+    "weeks_mad_weighted": 1119,
+    "weeks_each_account_equal": 959
+   },
+   "10%": {
+    "weeks_mad_weighted": 280,
+    "weeks_each_account_equal": 240
+   },
+   "20%": {
+    "weeks_mad_weighted": 70,
+    "weeks_each_account_equal": 60
+   }
+  },
+  "basis": "5% one-sided test, 80% power; no carry-over between blocks, so real tests need longer"
+ },
+ "money": {
+  "extra_cost_full_time": {
+   "value": 35626,
+   "low": 19469,
+   "high": 52563
+  },
+  "saving_at_half_the_time_before_reaction": {
+   "value": 17813,
+   "low": 9735,
+   "high": 26282
+  },
+  "share_of_net_sales": {
+   "value": 0.0046,
+   "low": 0.0025,
+   "high": 0.0068
+  },
+  "break_even_drop_of_basket_orders_when_off": 0.043,
+  "break_even_drop_of_their_water_sales": 0.0165,
+  "note": "The most it can save. If accounts move their orders into the on weeks, the saving goes to zero."
+ },
+ "test1_candidate": {
+  "recommendation": "Keep the 13% basket as it is",
+  "alternative": "Accounts took the basket because they were already growing, so the rise is not the deal.",
+  "assumption": "Net sales in the 6 months after the first basket order (first 30 days left out), against the same accounts before, then also against direct accounts without the basket.",
+  "comparisons": [
+   {
+    "label": "Same accounts, before",
+    "nir": {
+     "value": 252290,
+     "low": 104748,
+     "high": 427123
+    },
+    "decision": "Keep the basket"
+   },
+   {
+    "label": "Minus direct accounts without the basket",
+    "nir": {
+     "value": 236054,
+     "low": 75011,
+     "high": 413413
+    },
+    "decision": "Keep the basket"
+   }
+  ],
+  "outcome": "holds",
+  "sentence": "Both comparisons show a rise, but both share the same weakness: accounts chose when to start.",
+  "caution": "Not a causal estimate: a discount worth about 4% more is not a believable reason for sales to multiply."
+ },
+ "test1_5l_deal_days_or_all": {
+  "recommendation": "Keep the Bryza and Monta 5L deals for wholesalers",
+  "alternative": "The sales were only moved from later weeks and from Sel Va 2L.",
+  "assumption": "Count the five weeks after and the sister brand, not only the deal days.",
+  "comparisons": [
+   {
+    "label": "Deal days only",
+    "nir": {
+     "value": 37438,
+     "low": 21129,
+     "high": 55534
+    },
+    "decision": "Keep"
+   },
+   {
+    "label": "Deal days, weeks after and Sel Va 2L",
+    "nir": {
+     "value": -11588,
+     "low": -47432,
+     "high": 24255
+    },
+    "decision": "Cannot tell"
+   }
+  ],
+  "outcome": "uncertain",
+  "sentence": "On deal days the 5L deals add sales. Count the weeks after and Sel Va 2L, and the gain can no longer be told from zero.",
+  "caution": "The first line is the sales lift, only one part of NIR. This shows what a wider count changes; it is not one KPI under two references."
+ }
+}

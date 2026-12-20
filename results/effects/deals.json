@@ -1,0 +1,423 @@
+[
+ {
+  "id": "direct-basket",
+  "name": "Mixed water basket, 13%",
+  "segment": "direct",
+  "brands": [
+   "bryza",
+   "monta",
+   "selva"
+  ],
+  "promo_type": "basket_pct",
+  "no_code": true,
+  "offer": "13% off from 140 packs of Sel Va, Monta and Bryza, 5L excluded; 14% from 400 packs",
+  "bar": {
+   "value": 140,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 119509,
+  "sales": 792000,
+  "orders": 175,
+  "accounts": 13,
+  "deal_days_share": 1.0,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it, and leave its minimum alone: a higher one saves little.",
+  "why": "These orders would fall back on the standing 9% deals. The basket costs 119,509 MAD on paper, but only about 35,626 more than those deals.",
+  "overturn": "Accounts that lose the 13% do not take up the 9% deals."
+ },
+ {
+  "id": "wholesale-selva-small",
+  "name": "Sel Va 1.5L, 50cl and 33cl",
+  "segment": "wholesale",
+  "brands": [
+   "selva"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "9% off from 11 packs, 11% from 16; 10+1 free for distributors",
+  "bar": {
+   "value": 11,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 59253,
+  "sales": 553892,
+  "orders": 653,
+  "accounts": 29,
+  "deal_days_share": 0.9175,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "Customers order to the minimum: 43% of orders on the deal are 10, 11, 20 or 22 packs. 4,170 MAD a year goes to orders below 12 packs.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "key-account-50cl",
+  "name": "Sel Va 50cl, largest account",
+  "segment": "key_account",
+  "brands": [
+   "selva"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "9% off from 10 packs, permanent, one account",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 37569,
+  "sales": 375736,
+  "orders": 39,
+  "accounts": 1,
+  "deal_days_share": 1.0,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "weak",
+  "action": "Settle it in the yearly contract, not as a promotion.",
+  "why": "One account gets 9% on every order since February 2017. It works as a price, not as a deal.",
+  "overturn": "The account buys less without it."
+ },
+ {
+  "id": "direct-monta-small",
+  "name": "Monta 1.5L, 50cl and 33cl",
+  "segment": "direct",
+  "brands": [
+   "monta"
+  ],
+  "promo_type": "single_pct",
+  "no_code": true,
+  "offer": "12.5% off from 7 to 15 packs, 16.7% from 20 to 60 packs",
+  "bar": {
+   "value": 7,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 33709,
+  "sales": 174449,
+  "orders": 218,
+  "accounts": 28,
+  "deal_days_share": 0.866,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "weak",
+  "action": "Replace the overlapping tiers with one clear list of minimums.",
+  "why": "Several tiers overlap, from 7 to 80 packs, at 12.5% to 21%.",
+  "overturn": "Accounts on the high tiers turn out to buy clearly more in total."
+ },
+ {
+  "id": "direct-selva-small",
+  "name": "Sel Va 1.5L, 50cl and 33cl",
+  "segment": "direct",
+  "brands": [
+   "selva"
+  ],
+  "promo_type": "single_pct",
+  "no_code": true,
+  "offer": "9% off from 5 to 11 packs, or 20 packs mixed",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 20477,
+  "sales": 204339,
+  "orders": 400,
+  "accounts": 26,
+  "deal_days_share": 0.9948,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "Customers order to the minimum: 64% of orders on the deal are exactly 11 or 22 packs. 3,460 MAD a year goes to orders below 12 packs.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "wholesale-monta-small",
+  "name": "Monta 1.5L, 50cl and 33cl",
+  "segment": "wholesale",
+  "brands": [
+   "monta"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "11% off from 9 packs, 12.5% to 16.7% from 16 to 24; 10+1 free for distributors",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 20354,
+  "sales": 151692,
+  "orders": 253,
+  "accounts": 28,
+  "deal_days_share": 0.8358,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "Customers order to the minimum: 28% of orders on the deal are exactly 10 or 20 packs. 1,622 MAD a year goes to orders below 12 packs.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "wholesale-vivra-33",
+  "name": "Vivra 33cl, permanent 24%",
+  "segment": "wholesale",
+  "brands": [
+   "vivra"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "24% off, no minimum",
+  "bar": null,
+  "usual_order": null,
+  "spend": 19197,
+  "sales": 60016,
+  "orders": 153,
+  "accounts": 15,
+  "deal_days_share": 0.9118,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "It is a permanent 24% price cut with no condition.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "direct-selva-2l",
+  "name": "Sel Va 2L, 10+1 free",
+  "segment": "direct",
+  "brands": [
+   "selva"
+  ],
+  "promo_type": "single_free",
+  "no_code": false,
+  "offer": "1 free for every 10 packs",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 13232,
+  "sales": 132710,
+  "orders": 442,
+  "accounts": 29,
+  "deal_days_share": 1.0,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "Customers order to the minimum: 80% of orders on the deal are exactly 10 or 20 packs. 5,706 MAD a year goes to orders below 12 packs.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "direct-monta-5l",
+  "name": "Monta 5L",
+  "segment": "direct",
+  "brands": [
+   "monta"
+  ],
+  "promo_type": "single_pct",
+  "no_code": true,
+  "offer": "11% off from 8 packs (16 bottles); 9% from 5 packs",
+  "bar": {
+   "value": 8,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 11339,
+  "sales": 104337,
+  "orders": 350,
+  "accounts": 30,
+  "deal_days_share": 0.9969,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "Customers order to the minimum: 60% of orders on the deal are exactly 11 or 22 packs. 5,534 MAD a year goes to orders below 12 packs.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "wholesale-range",
+  "name": "Whole-range basket in MAD",
+  "segment": "wholesale",
+  "brands": [
+   "monta",
+   "perlis",
+   "selva",
+   "zesta"
+  ],
+  "promo_type": "basket_pct",
+  "no_code": true,
+  "offer": "11% off from 7,000 MAD; 2,500 MAD for some weeks",
+  "bar": {
+   "value": 7000,
+   "unit": "MAD"
+  },
+  "usual_order": null,
+  "spend": 10853,
+  "sales": 86830,
+  "orders": 12,
+  "accounts": 10,
+  "deal_days_share": null,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "weak",
+  "action": "Run it again only if some accounts do not get it, to compare.",
+  "why": "It ran for a few short windows, and few orders used it.",
+  "overturn": "A repeat shows extra sales against the accounts without it."
+ },
+ {
+  "id": "wholesale-5l",
+  "name": "Bryza 5L and Monta 5L",
+  "segment": "wholesale",
+  "brands": [
+   "bryza",
+   "monta"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "9% off from 10 packs (20 bottles) of Bryza or 11 packs (22 bottles) of Monta",
+  "bar": {
+   "value": 11,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 10477,
+  "sales": 96876,
+  "orders": 302,
+  "accounts": 28,
+  "deal_days_share": 0.7463,
+  "happen_anyway": null,
+  "nir": {
+   "value": -11588,
+   "low": -47432,
+   "high": 24255
+  },
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "weak",
+  "action": "Cut the wholesalers' Bryza and Monta 5L deals to half as many days: both together, 2 weeks on, then 7 weeks off.",
+  "why": "They add +37,400 MAD while they run. Count the weeks after (-22,800) and Sel Va 2L (-26,200), and we cannot tell. Other drinks also sold less on those days, so the deal may not be the cause.",
+  "overturn": "Total water sales drop in weeks without the deal."
+ },
+ {
+  "id": "direct-vivra-33",
+  "name": "Vivra 33cl, permanent 24%",
+  "segment": "direct",
+  "brands": [
+   "vivra"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "24% off, no minimum",
+  "bar": null,
+  "usual_order": null,
+  "spend": 9959,
+  "sales": 31331,
+  "orders": 139,
+  "accounts": 22,
+  "deal_days_share": 0.9671,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "It is a permanent 24% price cut with no condition.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "direct-bryza-5l",
+  "name": "Bryza 5L",
+  "segment": "direct",
+  "brands": [
+   "bryza"
+  ],
+  "promo_type": "single_pct",
+  "no_code": true,
+  "offer": "9% off from 10 packs (20 bottles); 11% from 16 packs",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": null,
+  "spend": 8096,
+  "sales": 68414,
+  "orders": 234,
+  "accounts": 28,
+  "deal_days_share": 0.9995,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep it for now. Plan one break, so its effect can be measured.",
+  "why": "Customers order to the minimum: 48% of orders on the deal are exactly 11 or 22 packs. 2,612 MAD a year goes to orders below 12 packs.",
+  "overturn": "Sales hold during the break: the deal then adds nothing."
+ },
+ {
+  "id": "wholesale-perlis-1l",
+  "name": "Perlis 1L sparkling",
+  "segment": "wholesale",
+  "brands": [
+   "perlis"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "9% off from 10 to 11 packs",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": {
+   "value": 2.0,
+   "unit": "packs"
+  },
+  "spend": 1812,
+  "sales": 15855,
+  "orders": 37,
+  "accounts": 19,
+  "deal_days_share": 0.2071,
+  "happen_anyway": {
+   "value": 0.162,
+   "low": 0.066,
+   "high": 0.26
+  },
+  "nir": {
+   "value": 38286,
+   "low": -27023,
+   "high": 123859
+  },
+  "kind": "unclear",
+  "verdict": "keep",
+  "evidence": "weak",
+  "action": "Keep the offer as it is. Do not add days yet.",
+  "why": "It adds +13,200 MAD while it runs, then sales move by -14,800 in the next five weeks.",
+  "overturn": "Extra days bring sales that do not come back as a dip."
+ }
+]

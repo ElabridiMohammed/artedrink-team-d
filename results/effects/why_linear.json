@@ -1,0 +1,74 @@
+{
+ "poisson_mad_a_year": {
+  "deal_days_only": {
+   "value": 29553.905875677,
+   "low": 16847.19475732808,
+   "high": 42104.20241300921
+  },
+  "plus_weeks_after": {
+   "value": 13935.257828809421,
+   "low": -5718.473555745755,
+   "high": 31717.755829341564
+  },
+  "plus_sel_va_2l": {
+   "value": -14039.919573946014,
+   "low": -50010.50511043162,
+   "high": 18007.14569059746
+  },
+  "move_half_the_days": {
+   "value": 7019.959786973007,
+   "low": -9003.57284529873,
+   "high": 25005.25255521581
+  }
+ },
+ "poisson_deal_day_effect_percent": {
+  "BRZ_500": 28.934601615688216,
+  "MNT_500": 26.540975462201445
+ },
+ "draws": 1000,
+ "published_linear": {
+  "deal_days_only": [
+   37438,
+   21129,
+   55534
+  ],
+  "plus_weeks_after": [
+   14629,
+   -12668,
+   41926
+  ],
+  "plus_sel_va_2l": [
+   -11588,
+   -47432,
+   24255
+  ],
+  "move_half_the_days": [
+   5794,
+   -12128,
+   23716
+  ]
+ },
+ "facts": {
+  "overlap_last_year": {
+   "either": 0.7462775461584277,
+   "both": 0.12829064919594996,
+   "both_as_share_of_either": 0.17190742218675176,
+   "bryza": 0.5055390113162597,
+   "monta": 0.3690291840381179
+  },
+  "overlap_all_years": {
+   "either": 0.5329727641491211,
+   "both": 0.09097933165926213,
+   "both_as_share_of_either": 0.1707016526529429,
+   "bryza": 0.34757581610971605,
+   "monta": 0.2763762796986672
+  },
+  "daily_correlation_of_the_two_calendars": -0.010148632289662587,
+  "customer_weeks_partly_on": {
+   "all_years": 0.367170626349892,
+   "last_year": 0.23327759197324416
+  },
+  "customer_days_with_no_5l_sale": 0.9344794282402936,
+  "plain_average_deal_days_against_other_days_mad_last_year": 24458.316499997858
+ }
+}

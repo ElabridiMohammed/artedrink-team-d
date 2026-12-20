@@ -1,0 +1,32 @@
+{
+ "mad_per_wholesaler_per_deal_day": {
+  "Jan 2015 to Feb 2016": {
+   "value": 5.230223089354185,
+   "low": 2.220086793784698,
+   "high": 8.289852705252652,
+   "deal_customer_days": 4647.0
+  },
+  "Mar 2016 to Feb 2017": {
+   "value": 5.662382517856114,
+   "low": 3.0718965986108517,
+   "high": 8.478906403718604,
+   "deal_customer_days": 4162.0
+  },
+  "Mar 2017 to Feb 2018 (last year)": {
+   "value": 3.8702177156817843,
+   "low": 2.018068968984494,
+   "high": 5.78332565614024,
+   "deal_customer_days": 7342.0
+  }
+ },
+ "last_year_minus_earlier": {
+  "value": -1.5641883162793961,
+  "low": -4.104122072514835,
+  "high": 1.3498589098862697
+ },
+ "deal_day_gain_last_year_with_its_own_value": {
+  "value": 28415.13846853566,
+  "low": 14816.662370284153,
+  "high": 42461.17696738165
+ }
+}

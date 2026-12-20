@@ -1,0 +1,108 @@
+{
+ "order_size_from_percentile_10": {
+  "runs_50_percent_of_days": 84.17088532905555,
+  "runs_60_percent_of_days": 81.55953470739067,
+  "runs_70_percent_of_days": 75.66439066614006,
+  "runs_80_percent_of_days": 73.5866101706193,
+  "runs_90_percent_of_days": 61.0428300000524,
+  "runs_95_percent_of_days": 53.21826221304873
+ },
+ "order_size_from_percentile_25": {
+  "runs_50_percent_of_days": 83.58811910558485,
+  "runs_60_percent_of_days": 81.77563127711511,
+  "runs_70_percent_of_days": 79.59519286270942,
+  "runs_80_percent_of_days": 78.09713754117317,
+  "runs_90_percent_of_days": 74.91675103290247,
+  "runs_95_percent_of_days": 67.8991933608772
+ },
+ "order_size_from_percentile_50": {
+  "runs_50_percent_of_days": 84.3953690202472,
+  "runs_60_percent_of_days": 82.34112076089781,
+  "runs_70_percent_of_days": 81.77654474987727,
+  "runs_80_percent_of_days": 80.7034387637255,
+  "runs_90_percent_of_days": 79.10404364021943,
+  "runs_95_percent_of_days": 72.89204322820197
+ },
+ "total": 406989.694062,
+ "split_at_80_percent": {
+  "all": 317847.30115,
+  "direct_13_percent_basket": 119508.548,
+  "largest_account": 37569.4245,
+  "everything_else": 160769.32865000004
+ },
+ "at_least_20_judged_days_percent": 72.24966730145387,
+ "biggest": [
+  {
+   "market": "DIRECT_CASA",
+   "offer": "BASKET",
+   "mad": 119508.54800000001,
+   "customers": 13
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "MNT_150|17",
+   "mad": 15663.056600000002,
+   "customers": 9
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_50|9",
+   "mad": 15615.7109,
+   "customers": 11
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "SLV_200|9",
+   "mad": 12805.50572,
+   "customers": 28
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "VVR_33|24",
+   "mad": 12729.600000000002,
+   "customers": 11
+  },
+  {
+   "market": "INDIRECT_MOH",
+   "offer": "SLV_150|9",
+   "mad": 12674.88324,
+   "customers": 22
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "VVR_33|24",
+   "mad": 9959.051519999999,
+   "customers": 22
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "SLV_150|9",
+   "mad": 9009.301360000001,
+   "customers": 22
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "MNT_500|9",
+   "mad": 6426.0019999999995,
+   "customers": 30
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "SLV_33|9",
+   "mad": 6398.9310399999995,
+   "customers": 26
+  },
+  {
+   "market": "INDIRECT_OUJDA",
+   "offer": "VVR_33|24",
+   "mad": 6051.456,
+   "customers": 3
+  },
+  {
+   "market": "DIRECT_CASA",
+   "offer": "MNT_50|17",
+   "mad": 5701.135,
+   "customers": 5
+  }
+ ]
+}

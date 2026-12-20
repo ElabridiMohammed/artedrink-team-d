@@ -1,0 +1,95 @@
+{
+ "level": "month",
+ "customers": 23,
+ "yearly_sales": {
+  "own": 156247.478294,
+  "selva2l": 141956.33352000001,
+  "others": 1055022.5736919998
+ },
+ "results": {
+  "own_during": {
+   "value": 29559.701211332194,
+   "low": 15391.300127373916,
+   "high": 46215.546707325004,
+   "fake_dates_as_large": 0.0
+  },
+  "own_after": {
+   "value": -58982.03660115824,
+   "low": -86482.2266724201,
+   "high": -31481.84652989637,
+   "fake_dates_as_large": 0.0
+  },
+  "selva2l": {
+   "value": -20364.64474282797,
+   "low": -54287.17625336647,
+   "high": 6585.1913355435545,
+   "fake_dates_as_large": 0.2
+  },
+  "total": {
+   "value": -49786.98013265401,
+   "low": -93966.68147961426,
+   "high": -5607.278785693765,
+   "fake_dates_as_large": 0.05
+  },
+  "others_pct_during": {
+   "value": -0.019405565696877628,
+   "low": -0.09613524484125231,
+   "high": 0.05732411344749706,
+   "fake_dates_as_large": 0.63
+  },
+  "others_pct_after": {
+   "value": 0.1552535657622582,
+   "low": -0.05238010478715524,
+   "high": 0.40266174839656904,
+   "fake_dates_as_large": 0.19
+  },
+  "own_pct_during": {
+   "value": 0.18918514099607908,
+   "low": 0.09979783305463925,
+   "high": 0.30081446619748836,
+   "fake_dates_as_large": 0.0
+  },
+  "own_pct_after": {
+   "value": -0.3774911265459008,
+   "low": -0.5534951835170903,
+   "high": -0.20148706957471132,
+   "fake_dates_as_large": 0.0
+  },
+  "selva2l_pct_during": {
+   "value": -0.06380331957292766,
+   "low": -0.13895727023193474,
+   "high": 0.00027318202818103196,
+   "fake_dates_as_large": 0.03
+  },
+  "selva2l_pct_after": {
+   "value": -0.07965378612893824,
+   "low": -0.31354698162241795,
+   "high": 0.10474078338575575,
+   "fake_dates_as_large": 0.4
+  },
+  "own_during_vs_others": {
+   "value": 32591.77191633787,
+   "low": 15221.259963206767,
+   "high": 52757.84173908779,
+   "fake_dates_as_large": 0.0
+  },
+  "own_after_vs_others": {
+   "value": -83240.01474766278,
+   "low": -137349.06824711792,
+   "high": -37752.53295623817,
+   "fake_dates_as_large": 0.0
+  },
+  "selva2l_vs_others": {
+   "value": -39649.12874813411,
+   "low": -82828.20804110587,
+   "high": -5711.144386375185,
+   "fake_dates_as_large": 0.01
+  },
+  "total_vs_others": {
+   "value": -90297.37157945902,
+   "low": -183292.17572874823,
+   "high": -16342.357182013067,
+   "fake_dates_as_large": 0.04
+  }
+ }
+}

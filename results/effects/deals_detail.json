@@ -1,0 +1,374 @@
+{
+ "totals": {
+  "total": 409236,
+  "covered": 0.9184,
+  "hidden_share_year": 0.4914,
+  "hidden_share_all": 0.5157,
+  "no_promo_record": 1056
+ },
+ "deals": {
+  "direct-basket": {
+   "spend": 119509,
+   "sales": 792000,
+   "orders": 175,
+   "accounts": 13,
+   "hidden_share": 0.9604,
+   "free_units_share": 0.0,
+   "top_account_share": 0.244,
+   "typical_order": 186,
+   "share_of_spend": 0.292,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with. Its minimum moved five times, but the ranges are too wide.",
+   "nir_parts": null
+  },
+  "direct-monta-small": {
+   "spend": 33709,
+   "sales": 174449,
+   "orders": 218,
+   "accounts": 28,
+   "hidden_share": 0.5345,
+   "free_units_share": 0.0719,
+   "top_account_share": 0.2745,
+   "typical_order": 24.0,
+   "share_of_spend": 0.0824,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "direct-selva-small": {
+   "spend": 20477,
+   "sales": 204339,
+   "orders": 400,
+   "accounts": 26,
+   "hidden_share": 0.9616,
+   "free_units_share": 0.0207,
+   "top_account_share": 0.2118,
+   "typical_order": 22.0,
+   "share_of_spend": 0.05,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "direct-selva-2l": {
+   "spend": 13232,
+   "sales": 132710,
+   "orders": 442,
+   "accounts": 29,
+   "hidden_share": 0.2077,
+   "free_units_share": 0.7923,
+   "top_account_share": 0.1079,
+   "typical_order": 10.0,
+   "share_of_spend": 0.0323,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "direct-monta-5l": {
+   "spend": 11339,
+   "sales": 104337,
+   "orders": 350,
+   "accounts": 30,
+   "hidden_share": 0.5639,
+   "free_units_share": 0.1146,
+   "top_account_share": 0.1382,
+   "typical_order": 11.0,
+   "share_of_spend": 0.0277,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "direct-bryza-5l": {
+   "spend": 8096,
+   "sales": 68414,
+   "orders": 234,
+   "accounts": 28,
+   "hidden_share": 0.6059,
+   "free_units_share": 0.096,
+   "top_account_share": 0.1689,
+   "typical_order": 11.0,
+   "share_of_spend": 0.0198,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "direct-vivra-33": {
+   "spend": 9959,
+   "sales": 31331,
+   "orders": 139,
+   "accounts": 22,
+   "hidden_share": 0.0,
+   "free_units_share": 0.0,
+   "top_account_share": 0.168,
+   "typical_order": 13.0,
+   "share_of_spend": 0.0243,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "wholesale-selva-small": {
+   "spend": 59253,
+   "sales": 553892,
+   "orders": 653,
+   "accounts": 29,
+   "hidden_share": 0.1236,
+   "free_units_share": 0.6129,
+   "top_account_share": 0.4059,
+   "typical_order": 20.0,
+   "share_of_spend": 0.1448,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "wholesale-monta-small": {
+   "spend": 20354,
+   "sales": 151692,
+   "orders": 253,
+   "accounts": 28,
+   "hidden_share": 0.1558,
+   "free_units_share": 0.5174,
+   "top_account_share": 0.2042,
+   "typical_order": 20.0,
+   "share_of_spend": 0.0497,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "wholesale-vivra-33": {
+   "spend": 19197,
+   "sales": 60016,
+   "orders": 153,
+   "accounts": 15,
+   "hidden_share": 0.0,
+   "free_units_share": 0.015,
+   "top_account_share": 0.2493,
+   "typical_order": 14.0,
+   "share_of_spend": 0.0469,
+   "why_no_nir": "The deal ran almost every day, so there are no deal-free days to compare with.",
+   "nir_parts": null
+  },
+  "wholesale-range": {
+   "spend": 10853,
+   "sales": 86830,
+   "orders": 12,
+   "accounts": 10,
+   "hidden_share": 0.9095,
+   "free_units_share": 0.0,
+   "top_account_share": 0.4532,
+   "typical_order": 134,
+   "share_of_spend": 0.0265,
+   "why_no_nir": "About a dozen orders used it: too few for a range.",
+   "nir_parts": null
+  },
+  "wholesale-5l": {
+   "spend": 10477,
+   "sales": 96876,
+   "orders": 302,
+   "accounts": 28,
+   "hidden_share": 0.2017,
+   "free_units_share": 0.3702,
+   "top_account_share": 0.1568,
+   "typical_order": 11.0,
+   "share_of_spend": 0.0256,
+   "why_no_nir": null,
+   "nir_parts": {
+    "during": {
+     "value": 37438,
+     "low": 21129,
+     "high": 55534
+    },
+    "after": {
+     "value": -22809,
+     "low": -49078,
+     "high": 2632
+    },
+    "sister_brands": {
+     "value": -26217,
+     "low": -50126,
+     "high": -5133
+    },
+    "total": {
+     "value": -11588,
+     "low": -47432,
+     "high": 24255
+    },
+    "total_vs_reference": {
+     "value": 131987,
+     "low": 12464,
+     "high": 251509
+    },
+    "own_brand": {
+     "value": 14629,
+     "low": -12668,
+     "high": 41926
+    },
+    "total_vs_oujda": {
+     "value": 2921,
+     "low": -143090,
+     "high": 148931
+    }
+   }
+  },
+  "wholesale-perlis-1l": {
+   "spend": 1812,
+   "sales": 15855,
+   "orders": 37,
+   "accounts": 19,
+   "hidden_share": 0.1507,
+   "free_units_share": 0.775,
+   "top_account_share": 0.1722,
+   "typical_order": 11.0,
+   "share_of_spend": 0.0044,
+   "why_no_nir": null,
+   "nir_parts": {
+    "during": {
+     "value": 13216,
+     "low": 7026,
+     "high": 19946
+    },
+    "after": {
+     "value": -14789,
+     "low": -34638,
+     "high": 5060
+    },
+    "sister_brands": {
+     "value": 39859,
+     "low": -27390,
+     "high": 127105
+    },
+    "total": {
+     "value": 38286,
+     "low": -27023,
+     "high": 123859
+    },
+    "total_vs_reference": {
+     "value": 38506,
+     "low": -26818,
+     "high": 127023
+    },
+    "own_brand": {
+     "value": -1573,
+     "low": -23153,
+     "high": 20008
+    }
+   }
+  },
+  "key-account-50cl": {
+   "spend": 37569,
+   "sales": 375736,
+   "orders": 39,
+   "accounts": 1,
+   "hidden_share": 0.0,
+   "free_units_share": 0.0,
+   "top_account_share": 1.0,
+   "typical_order": 300,
+   "share_of_spend": 0.0918,
+   "why_no_nir": "One account, always on: nothing to compare with.",
+   "nir_parts": null
+  },
+  "wholesale-bryza-5l": {
+   "spend": 6095,
+   "sales": 54534,
+   "orders": 191,
+   "accounts": 27,
+   "hidden_share": 0.1868,
+   "free_units_share": 0.4575,
+   "top_account_share": 0.182,
+   "typical_order": 11.0,
+   "share_of_spend": 0.0149,
+   "shown_as": "wholesale-5l",
+   "usual_order_packs": 7.5,
+   "happen_anyway": {
+    "value": 0.477,
+    "low": 0.331,
+    "high": 0.589
+   },
+   "deal_days_share": 0.5055,
+   "why_no_nir": null,
+   "nir_parts": {
+    "during": {
+     "value": 28331,
+     "low": 17567,
+     "high": 41040
+    },
+    "after": {
+     "value": -18799,
+     "low": -33332,
+     "high": -4265
+    },
+    "sister_brands": {
+     "value": -27861,
+     "low": -51315,
+     "high": -5805
+    },
+    "total": {
+     "value": -18329,
+     "low": -51526,
+     "high": 14868
+    },
+    "total_vs_reference": {
+     "value": -26770,
+     "low": -156651,
+     "high": 112853
+    },
+    "own_brand": {
+     "value": 9532,
+     "low": -5952,
+     "high": 25016
+    },
+    "total_vs_oujda": {
+     "value": 43735,
+     "low": -108872,
+     "high": 196342
+    }
+   }
+  },
+  "wholesale-monta-5l": {
+   "spend": 4382,
+   "sales": 42342,
+   "orders": 122,
+   "accounts": 26,
+   "hidden_share": 0.2223,
+   "free_units_share": 0.2488,
+   "top_account_share": 0.1381,
+   "typical_order": 11.0,
+   "share_of_spend": 0.0107,
+   "shown_as": "wholesale-5l",
+   "usual_order_packs": 6.0,
+   "happen_anyway": {
+    "value": 0.147,
+    "low": 0.067,
+    "high": 0.223
+   },
+   "deal_days_share": 0.369,
+   "why_no_nir": null,
+   "nir_parts": {
+    "during": {
+     "value": 17471,
+     "low": 9741,
+     "high": 27058
+    },
+    "after": {
+     "value": 272,
+     "low": -11104,
+     "high": 11648
+    },
+    "sister_brands": {
+     "value": -11002,
+     "low": -32882,
+     "high": 10374
+    },
+    "total": {
+     "value": 6741,
+     "low": -18436,
+     "high": 31918
+    },
+    "total_vs_reference": {
+     "value": 158757,
+     "low": 6793,
+     "high": 289066
+    },
+    "own_brand": {
+     "value": 17743,
+     "low": 5418,
+     "high": 31291
+    },
+    "total_vs_oujda": {
+     "value": -40815,
+     "low": -183779,
+     "high": 102150
+    }
+   }
+  }
+ }
+}

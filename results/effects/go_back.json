@@ -1,0 +1,11 @@
+{
+ "three_products_sales_last_year": 295715.60381400003,
+ "bad_case_share_of_three_products": -0.06330068403077548,
+ "weeks": 18,
+ "limit": 15,
+ "windows": 96,
+ "low_5_percent": -13.501988805926647,
+ "median": -1.388419170564259,
+ "share_of_windows_beyond_limit": 0.020833333333333332,
+ "scope": "Mohammedia wholesalers, 23 customers, against the same weeks a year before, 2015 to 2018. Windows overlap."
+}
