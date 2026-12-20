@@ -1,0 +1,15 @@
+{
+ "status": "Gate 1, 19 December 12:55: lead confirmed. Chosen after seeing results. It did not pass the first choice rule.",
+ "lead_deal_id": "wholesale-5l",
+ "deal_text": {
+  "action": "Cut the wholesalers' Bryza and Monta 5L deals to half as many days: both together, 2 weeks on, then 7 weeks off.",
+  "overturn": "After two cycles (18 weeks), wholesalers' total sales of Bryza 5L, Monta 5L and Sel Va 2L are more than 15% below the same weeks of last year."
+ },
+ "why_note": "Average effect 2015 to 2018, applied to last year's deal days.",
+ "test1": "test1_5l_half_days",
+ "change_our_mind": [
+  "After two cycles (18 weeks), wholesalers' total sales of Bryza 5L, Monta 5L and Sel Va 2L are more than 15% below the same weeks of last year.",
+  "Sel Va 2L does not recover during the breaks.",
+  "The weeks after a deal show no dip once real breaks exist."
+ ]
+}

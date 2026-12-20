@@ -1,0 +1,965 @@
+{
+ "_note": "The only source of figures. Built by src.effects.run. Never edit a value by hand. Entries in % are in points: 52 means 52%.",
+ "status": "ready",
+ "replaced_ids": {
+  "lead_bar_now": "lead_days_bryza, lead_days_monta",
+  "lead_bar_new": "lead_days_new",
+  "test2_model_error": "test2_boosting_error",
+  "test2_model_bias": "test2_boosting_bias"
+ },
+ "numbers": {
+  "net_sales_year": {
+   "value": 3871222,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Net sales, last 12 months, VAT included",
+   "source": "results/effects/moves.json"
+  },
+  "spend_year": {
+   "value": 409236,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts given, last 12 months",
+   "source": "results/effects/deals_detail.json"
+  },
+  "hidden_share": {
+   "value": 52,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Discount value with no promo code in the sales file, all years",
+   "source": "results/effects/deals_detail.json"
+  },
+  "hidden_share_year": {
+   "value": 49,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "The same, last 12 months",
+   "source": "results/effects/deals_detail.json"
+  },
+  "always_on_share": {
+   "value": 78,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Discount money on offers (same product, same rate) that run at least 80% of days",
+   "source": "results/effects/never_stops.json"
+  },
+  "count_deal_days": {
+   "value": 37438,
+   "low": 21129,
+   "high": 55534,
+   "unit": "MAD",
+   "label": "5L deals, wholesalers: counting deal days only",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "count_deal_days_last_year": {
+   "value": 11766,
+   "low": -5723,
+   "high": 29255,
+   "unit": "MAD",
+   "label": "5L deals, wholesalers: counting deal days only",
+   "basis": "Last 12 months alone",
+   "source": "results/effects/lead.json"
+  },
+  "count_weeks_after": {
+   "value": 14629,
+   "low": -12668,
+   "high": 41926,
+   "unit": "MAD",
+   "label": "The same, plus the 5 weeks after",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "count_weeks_after_last_year": {
+   "value": -17666,
+   "low": -71761,
+   "high": 36429,
+   "unit": "MAD",
+   "label": "The same, plus the 5 weeks after",
+   "basis": "Last 12 months alone",
+   "source": "results/effects/lead.json"
+  },
+  "count_sister": {
+   "value": -11588,
+   "low": -47432,
+   "high": 24255,
+   "unit": "MAD",
+   "label": "The same, plus Sel Va 2L",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "count_sister_last_year": {
+   "value": -15379,
+   "low": -100360,
+   "high": 74769,
+   "unit": "MAD",
+   "label": "The same, plus Sel Va 2L",
+   "basis": "Last 12 months alone",
+   "source": "results/effects/lead.json"
+  },
+  "part_after": {
+   "value": -22809,
+   "low": -49078,
+   "high": 2632,
+   "unit": "MAD",
+   "label": "5L deals: change in the 5 weeks after",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "part_sister": {
+   "value": -26217,
+   "low": -50126,
+   "high": -5133,
+   "unit": "MAD",
+   "label": "5L deals: change on Sel Va 2L",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_impact": {
+   "value": 5794,
+   "low": -12128,
+   "high": 23716,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days: change in net sales a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_impact_share": {
+   "value": 0.15,
+   "low": -0.31,
+   "high": 0.61,
+   "unit": "%",
+   "label": "The same, as a share of net sales",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_impact_last_year": {
+   "value": 7690,
+   "low": -37384,
+   "high": 50180,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days: change in net sales a year",
+   "basis": "Last 12 months alone",
+   "source": "results/effects/lead.json"
+  },
+  "lead_stop": {
+   "value": 11588,
+   "low": -24255,
+   "high": 47432,
+   "unit": "MAD",
+   "label": "Stopping the 5L deals completely: change in net sales a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_stop_share": {
+   "value": 0.3,
+   "low": -0.63,
+   "high": 1.23,
+   "unit": "%",
+   "label": "The same, as a share of net sales",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_if_wrong": {
+   "value": -18719,
+   "low": -27767,
+   "high": -10565,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, if no sales come back",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_break_even": {
+   "value": 76,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Share of the estimated dip and Sel Va 2L drop that must come back for the move to pay",
+   "source": "results/effects/lead.json"
+  },
+  "lead_discount_given": {
+   "value": 7157,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts on the two 5L deals, Mohammedia wholesalers, last 12 months",
+   "source": "results/effects/lead.json"
+  },
+  "lead_discount_saved": {
+   "value": 3578,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Most that half the days can save in discounts. Already inside the net sales figure",
+   "source": "results/effects/lead.json"
+  },
+  "lead_days_bryza": {
+   "value": 51,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Days with the Bryza 5L deal, last 12 months",
+   "source": "results/effects/lead.json"
+  },
+  "lead_days_monta": {
+   "value": 37,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Days with the Monta 5L deal, last 12 months",
+   "source": "results/effects/lead.json"
+  },
+  "lead_days_either": {
+   "value": 75,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Days with at least one of the two 5L deals, last 12 months",
+   "source": "results/effects/lead.json"
+  },
+  "lead_days_new": {
+   "value": 22,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Deal days in the example calendar: 2 weeks on, 7 weeks off",
+   "source": "results/effects/lead.json"
+  },
+  "free_days": {
+   "value": 0,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Customer-days clear of both 5L deals and of the 5 weeks after, last 12 months",
+   "source": "results/effects/lead.json"
+  },
+  "longest_break": {
+   "value": 32,
+   "low": null,
+   "high": null,
+   "unit": "days",
+   "label": "Longest break with neither 5L deal, last 12 months",
+   "source": "results/effects/lead.json"
+  },
+  "one_year_test": {
+   "value": 44631,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Smallest yearly total that one year on the new calendar could show",
+   "source": "results/effects/lead.json"
+  },
+  "bryza_total": {
+   "value": -18329,
+   "low": -44170,
+   "high": 7000,
+   "unit": "MAD",
+   "label": "Bryza 5L deal alone, wholesalers: deal days, weeks after and Sel Va 2L, a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/nir.json"
+  },
+  "monta_total": {
+   "value": 6741,
+   "low": -15599,
+   "high": 29822,
+   "unit": "MAD",
+   "label": "Monta 5L deal alone, wholesalers: deal days, weeks after and Sel Va 2L, a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/nir.json"
+  },
+  "monta_minus_bryza": {
+   "value": 25070,
+   "low": -25585,
+   "high": 75725,
+   "unit": "MAD",
+   "label": "Monta 5L minus Bryza 5L, everything counted",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "case_own_brand": {
+   "value": 281,
+   "low": -244,
+   "high": 806,
+   "unit": "MAD",
+   "label": "5L deals: weekly effect on Bryza and Monta 5L, weeks after included",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "case_sister_brand": {
+   "value": -504,
+   "low": -964,
+   "high": -99,
+   "unit": "MAD",
+   "label": "5L deals: weekly effect on Sel Va 2L",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "test1_first": {
+   "value": -10234,
+   "low": -16529,
+   "high": -3940,
+   "unit": "MAD",
+   "label": "Test 1, half as many 5L deal days. Against any day without the deal",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/test1.json"
+  },
+  "test1_second": {
+   "value": 5794,
+   "low": -12128,
+   "high": 23716,
+   "unit": "MAD",
+   "label": "Test 1, half as many 5L deal days. Against days clear of the deal and the five weeks after",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/test1.json"
+  },
+  "reset_bar_before": {
+   "value": 10,
+   "low": null,
+   "high": null,
+   "unit": "bottles",
+   "label": "Monta 5L, wholesalers: minimum before December 2016",
+   "source": "results/effects/bar_changes.json"
+  },
+  "reset_anyway_before": {
+   "value": 80,
+   "low": 63,
+   "high": 97,
+   "unit": "%",
+   "label": "Monta 5L: orders that would happen anyway, before",
+   "source": "results/effects/bar_changes.json"
+  },
+  "reset_bar_after": {
+   "value": 22,
+   "low": null,
+   "high": null,
+   "unit": "bottles",
+   "label": "Monta 5L, wholesalers: minimum after December 2016",
+   "source": "results/effects/bar_changes.json"
+  },
+  "reset_anyway_after": {
+   "value": 15,
+   "low": 7,
+   "high": 22,
+   "unit": "%",
+   "label": "Monta 5L: orders that would happen anyway, after",
+   "source": "results/effects/bar_changes.json"
+  },
+  "dependence_direct": {
+   "value": 90,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Median direct account: share of value bought on a deal",
+   "source": "results/effects/answers.json"
+  },
+  "dependence_wholesale": {
+   "value": 62,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Median wholesaler: share of value bought on a deal",
+   "source": "results/effects/answers.json"
+  },
+  "basket_cost_on_paper": {
+   "value": 119509,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "13% basket: discount invoiced",
+   "source": "results/effects/moves.json"
+  },
+  "basket_extra_cost": {
+   "value": 35626,
+   "low": 19469,
+   "high": 52563,
+   "unit": "MAD",
+   "label": "13% basket: cost above the standing deals",
+   "source": "results/effects/moves.json"
+  },
+  "others_pct_during": {
+   "value": -5,
+   "low": -12,
+   "high": 1,
+   "unit": "%",
+   "label": "All other drinks on 5L deal days: change against normal days",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/versus_others_quarter.json"
+  },
+  "selva_pct_during": {
+   "value": -6,
+   "low": -14,
+   "high": 0,
+   "unit": "%",
+   "label": "Sel Va 2L on 5L deal days: change against normal days",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/versus_others_quarter.json"
+  },
+  "own_pct_during": {
+   "value": 24,
+   "low": 14,
+   "high": 37,
+   "unit": "%",
+   "label": "Bryza 5L and Monta 5L on deal days: change against normal days",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/versus_others_quarter.json"
+  },
+  "own_during_vs_others": {
+   "value": 45929,
+   "low": 27313,
+   "high": 66672,
+   "unit": "MAD",
+   "label": "5L deals, deal days only, next to all other drinks",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/versus_others_quarter.json"
+  },
+  "selva_vs_others": {
+   "value": -6534,
+   "low": -28054,
+   "high": 14986,
+   "unit": "MAD",
+   "label": "Change on Sel Va 2L next to all other drinks",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/versus_others_quarter.json"
+  },
+  "lead_vs_others": {
+   "value": -14880,
+   "low": -38760,
+   "high": 9000,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, next to all other drinks: change in net sales a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "go_back_drop": {
+   "value": 15,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Go back if the three products together fall by more than this, against the same weeks of last year",
+   "source": "results/effects/go_back.json"
+  },
+  "go_back_weeks": {
+   "value": 18,
+   "low": null,
+   "high": null,
+   "unit": "weeks",
+   "label": "Weeks to wait before judging the new calendar: two cycles",
+   "source": "results/effects/go_back.json"
+  },
+  "go_back_rare": {
+   "value": 2,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "How often 18 weeks fell that much without any change of plan",
+   "source": "results/effects/go_back.json"
+  },
+  "next_break_sales": {
+   "value": 560102,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Small Sel Va bottles (1.5L, 50cl, 33cl), Mohammedia wholesalers: net sales, last 12 months",
+   "source": "results/effects/next_break.json"
+  },
+  "next_break_discounts": {
+   "value": 52956,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "The same products and customers: discounts given, last 12 months",
+   "source": "results/effects/next_break.json"
+  },
+  "next_break_even": {
+   "value": 10,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "On their discounted orders: fall in volume that leaves net sales unchanged if the discount stops. Arithmetic, not a forecast",
+   "source": "results/effects/next_break.json"
+  },
+  "lead_without_sister": {
+   "value": -7314,
+   "low": -20963,
+   "high": 6334,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, Sel Va 2L left out: change in net sales a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_vs_perlis": {
+   "value": -65993,
+   "low": -125755,
+   "high": -6232,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, next to Perlis drinks only: change in net sales a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_after_28_days": {
+   "value": -4443,
+   "low": -18462,
+   "high": 10465,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, counting 4 weeks after a deal instead of 5",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_after_42_days": {
+   "value": 8890,
+   "low": -8390,
+   "high": 25444,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, counting 6 weeks after a deal instead of 5",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/lead.json"
+  },
+  "lead_if_wrong_share": {
+   "value": -6,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "The same loss if nothing comes back, as a share of the yearly sales of the three products",
+   "source": "results/effects/go_back.json"
+  },
+  "spend_never_stops": {
+   "value": 317847,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts a year on offers that run at least 80% of days",
+   "source": "results/effects/never_stops.json"
+  },
+  "never_stops_basket": {
+   "value": 119509,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Of the discounts on offers that never stop: the big mixed basket of the direct accounts",
+   "source": "results/effects/never_stops.json"
+  },
+  "never_stops_key": {
+   "value": 37569,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Of the discounts on offers that never stop: the largest account's 50cl discount",
+   "source": "results/effects/never_stops.json"
+  },
+  "rule_scope": {
+   "value": 160769,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Of the discounts on offers that never stop: everything else, which the rule covers",
+   "source": "results/effects/never_stops.json"
+  },
+  "rest_spend": {
+   "value": 91389,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts a year not on offers that never stop: offers that stop and start, offers too rare to judge, lines with no paid pack",
+   "source": "results/effects/never_stops.json and deals_detail.json"
+  },
+  "judged_spend": {
+   "value": 406990,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts a year on lines with paid packs: the base of the never-stops share",
+   "source": "results/effects/never_stops.json"
+  },
+  "rest_offers": {
+   "value": 191,
+   "low": null,
+   "high": null,
+   "unit": "offers",
+   "label": "Offers (same product, same rate) that share the discounts not on offers that never stop",
+   "source": "results/effects/why_rest.json"
+  },
+  "rest_offers_big": {
+   "value": 13,
+   "low": null,
+   "high": null,
+   "unit": "offers",
+   "label": "Of those, offers with more than 2,000 MAD of discounts a year",
+   "source": "results/effects/why_rest.json"
+  },
+  "rest_small_money": {
+   "value": 37069,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts a year on those offers with 2,000 MAD or less each",
+   "source": "results/effects/why_rest.json"
+  },
+  "raise_vs_other": {
+   "value": -31,
+   "low": -64,
+   "high": 30,
+   "unit": "%",
+   "label": "Past changes of the basket minimum (five, pooled): sales change against other products",
+   "source": "results/effects/moves.json"
+  },
+  "raise_own_past": {
+   "value": 18,
+   "low": -16,
+   "high": 63,
+   "unit": "%",
+   "label": "Past changes of the basket minimum (five, pooled): sales change against the same accounts before",
+   "source": "results/effects/moves.json"
+  },
+  "basket_half_saving": {
+   "value": 17813,
+   "low": 9735,
+   "high": 26282,
+   "unit": "MAD",
+   "label": "13% basket on half the time: the most it can save a year, before accounts react",
+   "source": "results/effects/always_on.json"
+  },
+  "basket_cancel_drop": {
+   "value": 1.7,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Fall in the 13 accounts' water sales that cancels that saving",
+   "source": "results/effects/always_on.json"
+  },
+  "perlis_total": {
+   "value": 38286,
+   "low": -27023,
+   "high": 123859,
+   "unit": "MAD",
+   "label": "Perlis 1L deal, wholesalers: deal days, weeks after and other brands, a year",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/deals.json"
+  },
+  "checked_spend": {
+   "value": 12289,
+   "low": null,
+   "high": null,
+   "unit": "MAD",
+   "label": "Discounts a year on the only two deals with a measured effect: the wholesalers' 5L deals and Perlis 1L",
+   "source": "results/effects/deals.json"
+  },
+  "checked_share": {
+   "value": 3,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "The same, as a share of all discounts of the last 12 months",
+   "source": "results/effects/deals.json"
+  },
+  "spend_share_list": {
+   "value": 9.6,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Discounts as a share of list value (net sales plus discounts), last 12 months",
+   "source": "results/effects/deals_detail.json and moves.json"
+  },
+  "lead_if_wrong_net_share": {
+   "value": -0.5,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Half as many 5L deal days, if no sales come back, as a share of ArteDrink's net sales",
+   "source": "results/effects/lead.json"
+  },
+  "lead_after_14_days": {
+   "value": -3239,
+   "low": -11007,
+   "high": 4776,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, counting 2 weeks after a deal instead of 5 (wholesalers resampled)",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/why_after.json"
+  },
+  "lead_after_21_days": {
+   "value": -11009,
+   "low": -22077,
+   "high": 1032,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, counting 3 weeks after a deal instead of 5 (wholesalers resampled)",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/why_after.json"
+  },
+  "reorder_within_35_days": {
+   "value": 94,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Next 5L orders of a wholesaler, after an order on the deal, that come within 35 days",
+   "source": "results/effects/choices.json"
+  },
+  "reorder_days_three_in_four": {
+   "value": 15,
+   "low": null,
+   "high": null,
+   "unit": "days",
+   "label": "Days within which 3 in 4 of those next orders come",
+   "source": "results/effects/choices.json"
+  },
+  "poisson_move": {
+   "value": 7020,
+   "low": -9004,
+   "high": 25005,
+   "unit": "MAD",
+   "label": "Half as many 5L deal days, measured with a percent (Poisson) model instead of a straight line",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/why_linear.json"
+  },
+  "second_step_week": {
+   "value": 19,
+   "low": null,
+   "high": null,
+   "unit": "",
+   "label": "Week the second step starts: right after the review of two 5L cycles",
+   "source": "results/effects/go_back.json"
+  },
+  "weeks_all_years": {
+   "value": 164,
+   "low": null,
+   "high": null,
+   "unit": "weeks",
+   "label": "Weeks from January 2015 to February 2018 in the check",
+   "source": "results/model/deal_check.json"
+  },
+  "normal_weeks_all_years": {
+   "value": 1,
+   "low": null,
+   "high": null,
+   "unit": "weeks",
+   "label": "Of those, weeks free of both 5L deals and of the 5 weeks after",
+   "source": "results/model/deal_check.json"
+  },
+  "test2_rule_error": {
+   "value": 117.9,
+   "low": 112.6,
+   "high": 124.3,
+   "unit": "%",
+   "label": "Test 2, 13-week average (fixed rule): average error, as a share of average sales",
+   "source": "results/model/scores.json"
+  },
+  "test2_rule_bias": {
+   "value": -1.8,
+   "low": -9.2,
+   "high": 6.7,
+   "unit": "%",
+   "label": "Test 2, 13-week average (fixed rule): too high or too low in total",
+   "source": "results/model/scores.json"
+  },
+  "test2_boosting_error": {
+   "value": 113.8,
+   "low": 107.6,
+   "high": 120.6,
+   "unit": "%",
+   "label": "Test 2, Gradient boosting: average error, as a share of average sales",
+   "source": "results/model/scores.json"
+  },
+  "test2_boosting_bias": {
+   "value": -6.7,
+   "low": -14.3,
+   "high": 1.9,
+   "unit": "%",
+   "label": "Test 2, Gradient boosting: too high or too low in total",
+   "source": "results/model/scores.json"
+  },
+  "test2_tabicl_error": {
+   "value": 121.4,
+   "low": 112.9,
+   "high": 131.3,
+   "unit": "%",
+   "label": "Test 2, TabICL v2 (stored score, not rerun): average error, as a share of average sales",
+   "source": "results/model/scores.json"
+  },
+  "test2_tabicl_bias": {
+   "value": 8.4,
+   "low": -1.3,
+   "high": 18.9,
+   "unit": "%",
+   "label": "Test 2, TabICL v2 (stored score, not rerun): too high or too low in total",
+   "source": "results/model/scores.json"
+  },
+  "test2_cases": {
+   "value": 4752,
+   "low": null,
+   "high": null,
+   "unit": "cases",
+   "label": "Test 2: customer, product and week cases scored",
+   "source": "results/model/scores.json"
+  },
+  "test2_gap": {
+   "value": -4.2,
+   "low": -7.6,
+   "high": -0.8,
+   "unit": "points",
+   "label": "Test 2: error of boosting minus error of the 13-week average, same cases (below zero: boosting closer)",
+   "source": "results/model/scores.json"
+  },
+  "test2_rule_bias_bryza": {
+   "value": 18,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2, 13-week average: too high or too low in total, Bryza 5L",
+   "source": "results/model/scores.json"
+  },
+  "test2_boosting_bias_bryza": {
+   "value": 11,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2, gradient boosting: too high or too low in total, Bryza 5L",
+   "source": "results/model/scores.json"
+  },
+  "test2_rule_bias_monta": {
+   "value": 10,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2, 13-week average: too high or too low in total, Monta 5L",
+   "source": "results/model/scores.json"
+  },
+  "test2_boosting_bias_monta": {
+   "value": 3,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2, gradient boosting: too high or too low in total, Monta 5L",
+   "source": "results/model/scores.json"
+  },
+  "model_check_during": {
+   "value": 33034,
+   "low": 17274,
+   "high": 53387,
+   "unit": "MAD",
+   "label": "5L deals, second measure (boosting): deal days only",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/model/deal_check.json"
+  },
+  "model_check_sister": {
+   "value": -26611,
+   "low": -50658,
+   "high": -4079,
+   "unit": "MAD",
+   "label": "5L deals, second measure (boosting): Sel Va 2L",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/model/deal_check.json"
+  },
+  "model_check_total": {
+   "value": -6396,
+   "low": -41654,
+   "high": 28863,
+   "unit": "MAD",
+   "label": "5L deals, second measure (boosting): everything counted",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/model/deal_check.json"
+  },
+  "rule_check_during": {
+   "value": 32921,
+   "low": 17643,
+   "high": 52059,
+   "unit": "MAD",
+   "label": "5L deals, second measure (fixed rule): deal days only",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/model/deal_check.json"
+  },
+  "rule_check_sister": {
+   "value": -33508,
+   "low": -58064,
+   "high": -10332,
+   "unit": "MAD",
+   "label": "5L deals, second measure (fixed rule): Sel Va 2L",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/model/deal_check.json"
+  },
+  "rule_check_total": {
+   "value": -9369,
+   "low": -38594,
+   "high": 21504,
+   "unit": "MAD",
+   "label": "5L deals, second measure (fixed rule): everything counted",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/model/deal_check.json"
+  },
+  "test2_bias_limit": {
+   "value": 5,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2: limit on the total bias (too high or too low), fixed before the test, either way",
+   "source": "src/model/score.py"
+  },
+  "test2_zero_guess_error": {
+   "value": 100,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2: the error of always guessing zero, 100% by the definition of the error",
+   "source": "src/model/score.py (definition of the error)"
+  },
+  "test2_rule_bias_fold_low": {
+   "value": -8.6,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2, 13-week average: lowest bias of the three parts of the test year",
+   "source": "results/model/scores.json"
+  },
+  "test2_rule_bias_fold_high": {
+   "value": 11.6,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Test 2, 13-week average: highest bias of the three parts of the test year",
+   "source": "results/model/scores.json"
+  },
+  "lead_if_wrong_calendar": {
+   "value": -18560,
+   "low": -27167,
+   "high": -10273,
+   "unit": "MAD",
+   "label": "The real calendar (both 5L deals together, 2 weeks on, 7 off), if no sales come back",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/why_calendar.json"
+  },
+  "lead_break_even_no_selva": {
+   "value": 164,
+   "low": null,
+   "high": null,
+   "unit": "%",
+   "label": "Share of the estimated dip alone (Sel Va 2L left out) that must come back for the move to pay",
+   "source": "results/effects/lead.json"
+  },
+  "perlis_total_fixed_bar": {
+   "value": 44198,
+   "low": -1382,
+   "high": 109984,
+   "unit": "MAD",
+   "label": "Perlis 1L deal, with the minimum order of the promo file (120 bottles before December 2016): deal days, weeks after and other brands",
+   "basis": "Average effect 2015 to 2018, applied to last year's deal days",
+   "source": "results/effects/why_days.json"
+  }
+ },
+ "words": {
+  "lead_action": {
+   "value": "Cut the wholesalers' Bryza and Monta 5L deals to half as many days: both together, 2 weeks on, then 7 weeks off.",
+   "label": "The recommendation in one sentence"
+  },
+  "test1_outcome": {
+   "value": "uncertain",
+   "label": "holds, reverses or uncertain"
+  },
+  "test2_winner": {
+   "value": "13-week average (fixed rule)",
+   "label": "Name of the winner of Test 2"
+  }
+ }
+}
