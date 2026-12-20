@@ -1,0 +1,4 @@
+{
+ "what_it_does": "The model looks at each customer's past weeks, how often they order and how much, and guesses what they would have bought in a week with no deal.",
+ "why_the_simple_rule": "We trust the simple rule, the average of the last 13 weeks, because on no-deal weeks its total is about 2% too low, while the model's is about 7% too low and would make deals look better than they are."
+}

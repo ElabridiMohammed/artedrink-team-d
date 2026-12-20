@@ -1,0 +1,135 @@
+{
+  "cases": 4752,
+  "weeks": 51,
+  "models": {
+    "pred_rule": {
+      "name": "13-week average (fixed rule)",
+      "error": 1.1794,
+      "error_90": [
+        1.1256,
+        1.2428
+      ],
+      "bias": -0.0183,
+      "bias_90": [
+        -0.0918,
+        0.0669
+      ],
+      "by_fold": {
+        "1": [
+          1.1353,
+          -0.0864
+        ],
+        "2": [
+          1.1084,
+          -0.0491
+        ],
+        "3": [
+          1.3515,
+          0.1163
+        ]
+      }
+    },
+    "pred_boosting": {
+      "name": "Gradient boosting",
+      "error": 1.1375,
+      "error_90": [
+        1.0756,
+        1.2056
+      ],
+      "bias": -0.0671,
+      "bias_90": [
+        -0.1427,
+        0.0187
+      ],
+      "by_fold": {
+        "1": [
+          1.1024,
+          -0.1896
+        ],
+        "2": [
+          1.1227,
+          0.0589
+        ],
+        "3": [
+          1.2053,
+          -0.1252
+        ]
+      },
+      "error_minus_rule_90": [
+        -0.0757,
+        -0.0084
+      ]
+    },
+    "pred_tabicl": {
+      "name": "TabICL v2 (stored score, not rerun)",
+      "error": 1.2142,
+      "error_90": [
+        1.1289,
+        1.3126
+      ],
+      "bias": 0.0844,
+      "bias_90": [
+        -0.0126,
+        0.1893
+      ],
+      "by_fold": {
+        "1": [
+          1.121,
+          -0.1057
+        ],
+        "2": [
+          1.1185,
+          0.0441
+        ],
+        "3": [
+          1.4876,
+          0.3851
+        ]
+      },
+      "error_minus_rule_90": [
+        -0.013,
+        0.0891
+      ],
+      "stored": true
+    }
+  },
+  "winner": "pred_rule",
+  "coverage_80": 0.815,
+  "totals": {
+    "note": "Extra information. The winner is chosen on single customer-weeks, as fixed before. Weeks with no deal only, so totals hold fewer customers when more deals run.",
+    "all_customers_one_week": {
+      "totals": 51,
+      "pred_rule": 0.2585,
+      "pred_boosting": 0.2631
+    },
+    "all_customers_four_weeks": {
+      "totals": 12,
+      "pred_rule": 0.165,
+      "pred_boosting": 0.1325
+    },
+    "one_customer_all_products_four_weeks": {
+      "totals": 323,
+      "pred_rule": 0.5056,
+      "pred_boosting": 0.4991
+    },
+    "one_customer_one_product_four_weeks": {
+      "totals": 1679,
+      "pred_rule": 0.8208,
+      "pred_boosting": 0.8158
+    },
+    "bias_by_product": {
+      "BRZ_500": {
+        "pred_rule": 0.1848,
+        "pred_boosting": 0.1061
+      },
+      "MNT_500": {
+        "pred_rule": 0.1026,
+        "pred_boosting": 0.0267
+      },
+      "SLV_200": {
+        "pred_rule": -0.0243,
+        "pred_boosting": -0.1124
+      }
+    }
+  }
+}

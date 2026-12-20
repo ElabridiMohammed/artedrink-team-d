@@ -1,0 +1,516 @@
+{
+ "question": "What did the Bryza 5L and Monta 5L deals add, against what each customer would have bought without them?",
+ "scope": "Mohammedia wholesalers, 23 customers, largest account apart. MAD with VAT, for the 51 full weeks of the last 12 months.",
+ "reading": "during = Bryza and Monta 5L in deal weeks; after = the same products in the 5 weeks after; sister_brands = Sel Va 2L in both; total = the sum.",
+ "range": "90%: the wider of whole customers resampled 2,000 times and shifted calendars.",
+ "weeks": {
+  "all": 164,
+  "with_a_5l_deal": 125,
+  "free_of_deal_and_after_window": 1,
+  "last_12_months_free_of_both": 0
+ },
+ "sales": {
+  "five_litre": 142791,
+  "sel_va_2l": 139121
+ },
+ "methods": {
+  "rule": {
+   "name": "13-week average (fixed rule)",
+   "all_years_effect_on_last_year_days": {
+    "during": {
+     "value": 32921,
+     "low": 17643,
+     "high": 52059,
+     "customers_only": [
+      17643,
+      52059
+     ],
+     "shifted_calendars_as_large": 0.0
+    },
+    "after": {
+     "value": -8782,
+     "low": -27301,
+     "high": 10320,
+     "customers_only": [
+      -27301,
+      10320
+     ],
+     "shifted_calendars_as_large": 0.46
+    },
+    "sister_brands": {
+     "value": -33508,
+     "low": -58064,
+     "high": -10332,
+     "customers_only": [
+      -58064,
+      -10332
+     ],
+     "shifted_calendars_as_large": 0.0
+    },
+    "total": {
+     "value": -9369,
+     "low": -38594,
+     "high": 21504,
+     "customers_only": [
+      -38594,
+      21504
+     ],
+     "shifted_calendars_as_large": 0.64
+    }
+   },
+   "last_12_months_alone": {
+    "during": {
+     "value": 24085,
+     "low": 9696,
+     "high": 38475,
+     "customers_only": [
+      10354,
+      38265
+     ],
+     "shifted_calendars_as_large": 0.02
+    },
+    "after": {
+     "value": 20867,
+     "low": -18778,
+     "high": 60512,
+     "customers_only": [
+      -6757,
+      52730
+     ],
+     "shifted_calendars_as_large": 0.34
+    },
+    "sister_brands": {
+     "value": -43176,
+     "low": -88732,
+     "high": -3943,
+     "customers_only": [
+      -88732,
+      -3943
+     ],
+     "shifted_calendars_as_large": 0.04
+    },
+    "total": {
+     "value": 1777,
+     "low": -58944,
+     "high": 62498,
+     "customers_only": [
+      -57208,
+      60067
+     ],
+     "shifted_calendars_as_large": 0.98
+    }
+   },
+   "no_correction": {
+    "last_12_months": {
+     "during": 9569,
+     "after": -10468,
+     "sister_brands": 565,
+     "total": -334
+    },
+    "all_years": {
+     "during": 30320,
+     "after": -32184,
+     "sister_brands": 2566,
+     "total": 702
+    }
+   },
+   "by_deal": {
+    "bryza_5l": {
+     "during": {
+      "value": 16821,
+      "low": 7205,
+      "high": 26856
+     },
+     "after": {
+      "value": 5414,
+      "low": -5297,
+      "high": 15501
+     },
+     "sister_brands": {
+      "value": -14675,
+      "low": -28720,
+      "high": -210
+     },
+     "total": {
+      "value": 7560,
+      "low": -15805,
+      "high": 32044
+     }
+    },
+    "monta_5l": {
+     "during": {
+      "value": 16100,
+      "low": 7339,
+      "high": 27202
+     },
+     "after": {
+      "value": -14196,
+      "low": -29983,
+      "high": 1195
+     },
+     "sister_brands": {
+      "value": -18833,
+      "low": -39035,
+      "high": -363
+     },
+     "total": {
+      "value": -16929,
+      "low": -39689,
+      "high": 6171
+     }
+    }
+   },
+   "check_on_no_deal_weeks": {
+    "all_years": {
+     "bryza_and_monta_5l": {
+      "weeks": 114,
+      "cases": 2668,
+      "bias_as_is": 0.184,
+      "bias_after_correction": -0.01
+     },
+     "sel_va_2l": {
+      "weeks": 103,
+      "cases": 2102,
+      "bias_as_is": 0.02,
+      "bias_after_correction": -0.011
+     }
+    },
+    "last_12_months": {
+     "bryza_and_monta_5l": {
+      "weeks": 37,
+      "cases": 806,
+      "bias_as_is": 0.22,
+      "bias_after_correction": -0.067
+     },
+     "sel_va_2l": {
+      "weeks": 33,
+      "cases": 726,
+      "bias_as_is": -0.027,
+      "bias_after_correction": -0.103
+     }
+    }
+   },
+   "stress_total": {
+    "after-window 4 weeks": {
+     "value": -7058,
+     "low": -34604,
+     "high": 20190
+    },
+    "after-window 6 weeks": {
+     "value": -18860,
+     "low": -47960,
+     "high": 11442
+    },
+    "largest customer out": {
+     "value": -5448,
+     "low": -34386,
+     "high": 24564
+    },
+    "before December 2016": {
+     "value": 2937,
+     "low": -39836,
+     "high": 43018
+    },
+    "from December 2016": {
+     "value": -13879,
+     "low": -67437,
+     "high": 41518
+    }
+   },
+   "against_causal_analyst": {
+    "during": "same direction",
+    "after": "cannot tell",
+    "sister_brands": "same direction",
+    "total": "cannot tell"
+   },
+   "cases": 8630,
+   "no_deal_check_passed": {
+    "all_years": true,
+    "last_12_months": false
+   }
+  },
+  "boosting": {
+   "name": "Gradient boosting, no-deal weeks only",
+   "all_years_effect_on_last_year_days": {
+    "during": {
+     "value": 33034,
+     "low": 17274,
+     "high": 53387,
+     "customers_only": [
+      17274,
+      53387
+     ],
+     "shifted_calendars_as_large": 0.0
+    },
+    "after": {
+     "value": -12818,
+     "low": -36305,
+     "high": 10008,
+     "customers_only": [
+      -36305,
+      9468
+     ],
+     "shifted_calendars_as_large": 0.4
+    },
+    "sister_brands": {
+     "value": -26611,
+     "low": -50658,
+     "high": -4079,
+     "customers_only": [
+      -50658,
+      -4079
+     ],
+     "shifted_calendars_as_large": 0.04
+    },
+    "total": {
+     "value": -6396,
+     "low": -41654,
+     "high": 28863,
+     "customers_only": [
+      -39205,
+      25632
+     ],
+     "shifted_calendars_as_large": 0.7
+    }
+   },
+   "last_12_months_alone": {
+    "during": {
+     "value": 27029,
+     "low": 9545,
+     "high": 44465,
+     "customers_only": [
+      9545,
+      44465
+     ],
+     "shifted_calendars_as_large": 0.0
+    },
+    "after": {
+     "value": 35270,
+     "low": -8946,
+     "high": 76642,
+     "customers_only": [
+      -8946,
+      74466
+     ],
+     "shifted_calendars_as_large": 0.1
+    },
+    "sister_brands": {
+     "value": 2525,
+     "low": -66106,
+     "high": 58333,
+     "customers_only": [
+      -66106,
+      58333
+     ],
+     "shifted_calendars_as_large": 0.94
+    },
+    "total": {
+     "value": 64824,
+     "low": -46231,
+     "high": 157933,
+     "customers_only": [
+      -46231,
+      157933
+     ],
+     "shifted_calendars_as_large": 0.08
+    }
+   },
+   "no_correction": {
+    "last_12_months": {
+     "during": 21179,
+     "after": -2409,
+     "sister_brands": 11449,
+     "total": 30219
+    },
+    "all_years": {
+     "during": 83944,
+     "after": 2832,
+     "sister_brands": 38968,
+     "total": 125744
+    }
+   },
+   "by_deal": {
+    "bryza_5l": {
+     "during": {
+      "value": 16817,
+      "low": 6899,
+      "high": 27638
+     },
+     "after": {
+      "value": -3392,
+      "low": -16815,
+      "high": 9044
+     },
+     "sister_brands": {
+      "value": -28990,
+      "low": -47391,
+      "high": -10090
+     },
+     "total": {
+      "value": -15565,
+      "low": -42386,
+      "high": 12689
+     }
+    },
+    "monta_5l": {
+     "during": {
+      "value": 16217,
+      "low": 7825,
+      "high": 27282
+     },
+     "after": {
+      "value": -9426,
+      "low": -25515,
+      "high": 6403
+     },
+     "sister_brands": {
+      "value": 2379,
+      "low": -16206,
+      "high": 19770
+     },
+     "total": {
+      "value": 9170,
+      "low": -13344,
+      "high": 31415
+     }
+    }
+   },
+   "check_on_no_deal_weeks": {
+    "all_years": {
+     "bryza_and_monta_5l": {
+      "weeks": 116,
+      "cases": 2739,
+      "bias_as_is": -0.02,
+      "bias_after_correction": 0.036
+     },
+     "sel_va_2l": {
+      "weeks": 105,
+      "cases": 2158,
+      "bias_as_is": -0.039,
+      "bias_after_correction": 0.018
+     }
+    },
+    "last_12_months": {
+     "bryza_and_monta_5l": {
+      "weeks": 37,
+      "cases": 806,
+      "bias_as_is": 0.073,
+      "bias_after_correction": -0.019
+     },
+     "sel_va_2l": {
+      "weeks": 33,
+      "cases": 726,
+      "bias_as_is": -0.084,
+      "bias_after_correction": -0.052
+     }
+    }
+   },
+   "stress_total": {
+    "after-window 4 weeks": {
+     "value": -2554,
+     "low": -34534,
+     "high": 27682
+    },
+    "after-window 6 weeks": {
+     "value": -15652,
+     "low": -45843,
+     "high": 14270
+    },
+    "largest customer out": {
+     "value": -1906,
+     "low": -34538,
+     "high": 29114
+    },
+    "before December 2016": {
+     "value": -38831,
+     "low": -87936,
+     "high": 5957
+    },
+    "from December 2016": {
+     "value": 59725,
+     "low": -5116,
+     "high": 122840
+    }
+   },
+   "against_causal_analyst": {
+    "during": "same direction",
+    "after": "cannot tell",
+    "sister_brands": "same direction",
+    "total": "cannot tell"
+   },
+   "cases": 8933,
+   "no_deal_check_passed": {
+    "all_years": true,
+    "last_12_months": false
+   },
+   "without_control_columns": {
+    "all_years": {
+     "during": {
+      "value": 31796,
+      "low": 16258,
+      "high": 50943
+     },
+     "after": {
+      "value": -21678,
+      "low": -44577,
+      "high": 769
+     },
+     "sister_brands": {
+      "value": -23775,
+      "low": -43630,
+      "high": -4131
+     },
+     "total": {
+      "value": -13657,
+      "low": -41293,
+      "high": 14119
+     }
+    },
+    "last_12_months_alone": {
+     "during": {
+      "value": 19402,
+      "low": 5035,
+      "high": 33521
+     },
+     "after": {
+      "value": 24165,
+      "low": -2426,
+      "high": 53645
+     },
+     "sister_brands": {
+      "value": -6132,
+      "low": -42431,
+      "high": 27657
+     },
+     "total": {
+      "value": 37435,
+      "low": -10603,
+      "high": 90888
+     }
+    }
+   }
+  }
+ },
+ "causal_analyst": {
+  "during": {
+   "value": 37438,
+   "low": 21129,
+   "high": 55534
+  },
+  "after": {
+   "value": -22809,
+   "low": -49078,
+   "high": 2632
+  },
+  "sister_brands": {
+   "value": -26217,
+   "low": -50126,
+   "high": -5133
+  },
+  "total": {
+   "value": -11588,
+   "low": -47432,
+   "high": 24255
+  }
+ }
+}

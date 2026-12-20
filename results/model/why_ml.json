@@ -1,0 +1,46 @@
+{
+ "winner_by_limit": {
+  "3%": {
+   "inside": [
+    "pred_rule"
+   ],
+   "winner": "pred_rule"
+  },
+  "5%": {
+   "inside": [
+    "pred_rule"
+   ],
+   "winner": "pred_rule"
+  },
+  "7%": {
+   "inside": [
+    "pred_boosting",
+    "pred_rule"
+   ],
+   "winner": "pred_boosting"
+  },
+  "10%": {
+   "inside": [
+    "pred_boosting",
+    "pred_rule",
+    "pred_tabicl"
+   ],
+   "winner": "pred_boosting"
+  }
+ },
+ "zero_weeks_share": 0.7051767676767676,
+ "forecast_of_zero": {
+  "error": 1.0,
+  "bias": -1.0
+ },
+ "root_mean_squared_error_mad": {
+  "pred_rule": 238.01446670720046,
+  "pred_boosting": 232.37760709064463,
+  "boosting_minus_rule": -5.6368596165558245,
+  "boosting_minus_rule_90": [
+   -35.41052966870487,
+   21.950215893816946
+  ],
+  "mean_weekly_sale_mad": 80.78916454566499
+ }
+}
