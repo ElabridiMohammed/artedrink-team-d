@@ -1,0 +1,230 @@
+[
+ {
+  "id": "basket-mix",
+  "name": "Mixed water basket",
+  "segment": "direct",
+  "brands": [
+   "b0",
+   "b1",
+   "b2"
+  ],
+  "promo_type": "basket_pct",
+  "no_code": true,
+  "offer": "12% off from 100 packs",
+  "bar": {
+   "value": 100,
+   "unit": "packs"
+  },
+  "usual_order": {
+   "value": 130,
+   "unit": "packs"
+  },
+  "spend": 150000,
+  "sales": 1100000,
+  "orders": 210,
+  "accounts": 15,
+  "deal_days_share": 0.9,
+  "happen_anyway": {
+   "value": 0.7,
+   "low": 0.5,
+   "high": 0.85
+  },
+  "nir": {
+   "value": 22000,
+   "low": -9000,
+   "high": 61000
+  },
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "medium",
+  "action": "Raise the minimum order, then review after eight weeks.",
+  "why": "Made-up reason: most orders that get this deal are already above the minimum.",
+  "overturn": "Made-up condition: the affected orders shrink by more than the break-even."
+ },
+ {
+  "id": "a-5l",
+  "name": "Brand A 5L",
+  "segment": "wholesale",
+  "brands": [
+   "b0"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "10% off from 12 packs",
+  "bar": {
+   "value": 12,
+   "unit": "packs"
+  },
+  "usual_order": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "spend": 9000,
+  "sales": 85000,
+  "orders": 140,
+  "accounts": 20,
+  "deal_days_share": 0.35,
+  "happen_anyway": {
+   "value": 0.45,
+   "low": 0.3,
+   "high": 0.6
+  },
+  "nir": {
+   "value": 7000,
+   "low": 1500,
+   "high": 13000
+  },
+  "kind": "investment",
+  "verdict": "extend",
+  "evidence": "strong",
+  "action": "Keep the same minimum and run the offer on more days.",
+  "why": "Made-up reason: most orders that get this deal are already above the minimum.",
+  "overturn": "Made-up condition: the affected orders shrink by more than the break-even."
+ },
+ {
+  "id": "b-5l",
+  "name": "Brand B 5L",
+  "segment": "wholesale",
+  "brands": [
+   "b1"
+  ],
+  "promo_type": "single_free",
+  "no_code": false,
+  "offer": "1 free for every 10 packs",
+  "bar": {
+   "value": 10,
+   "unit": "packs"
+  },
+  "usual_order": {
+   "value": 16,
+   "unit": "packs"
+  },
+  "spend": 12000,
+  "sales": 115000,
+  "orders": 190,
+  "accounts": 21,
+  "deal_days_share": 0.4,
+  "happen_anyway": {
+   "value": 0.82,
+   "low": 0.7,
+   "high": 0.93
+  },
+  "nir": {
+   "value": -8000,
+   "low": -14000,
+   "high": -2500
+  },
+  "kind": "expense",
+  "verdict": "end",
+  "evidence": "strong",
+  "action": "Stop the offer when the current window closes.",
+  "why": "Made-up reason: most orders that get this deal are already above the minimum.",
+  "overturn": "Made-up condition: the affected orders shrink by more than the break-even."
+ },
+ {
+  "id": "c-1l",
+  "name": "Brand C sparkling 1L",
+  "segment": "wholesale",
+  "brands": [
+   "b2"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "10% off from 5 packs",
+  "bar": {
+   "value": 5,
+   "unit": "packs"
+  },
+  "usual_order": {
+   "value": 2,
+   "unit": "packs"
+  },
+  "spend": 4000,
+  "sales": 42000,
+  "orders": 95,
+  "accounts": 18,
+  "deal_days_share": 0.2,
+  "happen_anyway": {
+   "value": 0.2,
+   "low": 0.08,
+   "high": 0.33
+  },
+  "nir": {
+   "value": 18000,
+   "low": 3000,
+   "high": 36000
+  },
+  "kind": "investment",
+  "verdict": "extend",
+  "evidence": "medium",
+  "action": "Keep the same minimum and run the offer on more days.",
+  "why": "Made-up reason: most orders that get this deal are already above the minimum.",
+  "overturn": "Made-up condition: the affected orders shrink by more than the break-even."
+ },
+ {
+  "id": "d-33",
+  "name": "Brand D flavoured 33cl, permanent offer with a deliberately long name to test the layout",
+  "segment": "direct",
+  "brands": [
+   "b3"
+  ],
+  "promo_type": "single_pct",
+  "no_code": false,
+  "offer": "25% off, no minimum",
+  "bar": null,
+  "usual_order": null,
+  "spend": 30000,
+  "sales": 92000,
+  "orders": 480,
+  "accounts": 28,
+  "deal_days_share": 1.0,
+  "happen_anyway": null,
+  "nir": null,
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "weak",
+  "action": "Raise the minimum order, then review after eight weeks.",
+  "why": "Made-up reason: most orders that get this deal are already above the minimum.",
+  "overturn": "Made-up condition: the affected orders shrink by more than the break-even."
+ },
+ {
+  "id": "e-free",
+  "name": "Brand E family pack",
+  "segment": "direct",
+  "brands": [
+   "b4"
+  ],
+  "promo_type": "basket_free",
+  "no_code": true,
+  "offer": "2 free for every 20 packs",
+  "bar": {
+   "value": 20,
+   "unit": "packs"
+  },
+  "usual_order": {
+   "value": 21,
+   "unit": "packs"
+  },
+  "spend": 16000,
+  "sales": 150000,
+  "orders": 75,
+  "accounts": 12,
+  "deal_days_share": 0.6,
+  "happen_anyway": {
+   "value": 0.6,
+   "low": 0.2,
+   "high": 0.95
+  },
+  "nir": {
+   "value": 1000,
+   "low": -40000,
+   "high": 45000
+  },
+  "kind": "unclear",
+  "verdict": "modify",
+  "evidence": "weak",
+  "action": "Raise the minimum order, then review after eight weeks.",
+  "why": "Made-up reason: most orders that get this deal are already above the minimum.",
+  "overturn": "Made-up condition: the affected orders shrink by more than the break-even."
+ }
+]
