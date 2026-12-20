@@ -1,0 +1,17 @@
+{
+ "checks": [
+  {"title": "Discounts without a promo code", "assumed": "Every promotion has a code in the sales file.", "found": "{hidden_share}% of the discount value has none, all years together. We count a promotion when a discount was given, code or not."},
+  {"title": "Pack sizes", "assumed": "A pack always holds the same quantity.", "found": "Packs changed size in 2016. We compare value at list price, or bottles, never packs over time."},
+  {"title": "Recorded deal days", "assumed": "The file says when each deal ran.", "found": "A deal is recorded only on orders that used it. We work out its days from the orders of the other customers."},
+  {"title": "VAT", "assumed": "Invoice amounts exclude VAT.", "found": "They include it. Every amount here is in MAD with VAT."},
+  {"title": "Missing invoices", "assumed": "The sales file holds every invoice.", "found": "1,256 of 12,313 invoices are missing from it, 12.7% of the value. Putting them back changes no decision."}
+ ],
+ "gaps": [
+  "There are no costs in the data, so nothing here is profit.",
+  "We could measure what {with_nir} of the {deals} deals added. The others almost never stop, or have too few orders: shown as not known.",
+  "Extra net sales are average effects from 2015 to 2018, applied to last year's deal days. They cover the Mohammedia wholesalers only.",
+  "Other drinks also sold less on the 5L deal days. Sel Va 2L may have dropped for the same reason, not because of the deal. Our data cannot separate the two.",
+  "An offer that nobody used leaves no trace in the data.",
+  "March 2018 is incomplete, so the year stops on 28 February 2018."
+ ]
+}
