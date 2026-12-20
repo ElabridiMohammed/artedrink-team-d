@@ -1,0 +1,90 @@
+{
+ "test1": {
+  "recommendation": "Raise the minimum order of the mixed basket",
+  "alternative": "Big orders come from the summer season, not from the deal.",
+  "assumption": "Compare with the same weeks at accounts without the deal, instead of the weeks before.",
+  "comparisons": [
+   {
+    "label": "Same accounts, weeks before",
+    "nir": {
+     "value": 31000,
+     "low": 6000,
+     "high": 58000
+    },
+    "decision": "Modify"
+   },
+   {
+    "label": "Similar accounts, same weeks",
+    "nir": {
+     "value": 9000,
+     "low": -15000,
+     "high": 34000
+    },
+    "decision": "Modify, as a pilot"
+   }
+  ],
+  "outcome": "uncertain",
+  "sentence": "Made-up result: the gain stays positive, but the second comparison cannot rule out zero."
+ },
+ "test2": {
+  "question": "Can a model predict a week with no deal better than a 13-week average?",
+  "cases": 4200,
+  "contenders": [
+   {
+    "name": "13-week average",
+    "kind": "rule",
+    "error": {
+     "value": 0.86,
+     "low": 0.83,
+     "high": 0.9
+    },
+    "bias": 0.02,
+    "chosen": false
+   },
+   {
+    "name": "Gradient boosting",
+    "kind": "model",
+    "error": {
+     "value": 0.8,
+     "low": 0.77,
+     "high": 0.84
+    },
+    "bias": -0.03,
+    "chosen": true
+   },
+   {
+    "name": "TabICL",
+    "kind": "model",
+    "error": {
+     "value": 0.79,
+     "low": 0.75,
+     "high": 0.83
+    },
+    "bias": -0.11,
+    "chosen": false
+   }
+  ],
+  "sentence": "Made-up result: boosting is a little closer. TabICL guesses too low, so we do not use it."
+ },
+ "checks": [
+  {
+   "title": "Discounts without a promo code",
+   "assumed": "Every promotion has a code in the sales file.",
+   "found": "Made-up: a large share of the discount value has none."
+  },
+  {
+   "title": "Pack sizes",
+   "assumed": "One pack is always the same quantity.",
+   "found": "Made-up: some packs changed size, so we compare value, not packs."
+  }
+ ],
+ "gaps": [
+  "There are no costs, so nothing here is profit.",
+  "Offers that nobody used are not recorded.",
+  "The last month is incomplete."
+ ],
+ "change_our_mind": [
+  "The affected orders shrink by more than 12%.",
+  "Sister brands lose more than the deal gains."
+ ]
+}
