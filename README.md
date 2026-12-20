@@ -8,7 +8,7 @@ Should ArteDrink renew its Bryza and Monta 5L promotions? We propose testing bot
 
 From this directory, run `python3 demo.py` (Windows users can run `py demo.py`). Use Python 3.11 or later. The browser opens automatically. If it doesn't, copy the local address printed in the terminal. Press Ctrl+C to stop.
 
-No installation or CSV files are required for the demo. The interface and aggregate results are included. Keep this repository private.
+The demo uses the bundled interface and aggregate results. It runs without extra packages or the original CSV files. Raw customer and invoice records are excluded.
 
 ## Follow the 5L example
 
